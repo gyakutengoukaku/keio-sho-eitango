@@ -258,7 +258,7 @@ button.ng{border-color:var(--C)!important;background:color-mix(in srgb,var(--C) 
 </style>
 <div class="study" id="study" role="dialog" aria-label="学習">
 <div class="stop"><button class="xbtn" id="quit" aria-label="やめる">×</button><div class="prog"><i id="progBar"></i></div><small id="progTxt"></small></div>
-<div class="smodes" role="group" aria-label="覚え方"><button data-m="fast" aria-pressed="false">最速</button><button data-m="phrase" aria-pressed="false">例文</button><button data-m="full" aria-pressed="false">派生語まで</button><button data-tg="hide" aria-pressed="false">1.5秒隠す</button></div>
+<div class="smodes" role="group" aria-label="覚え方"><button data-m="fast" aria-pressed="false">最速</button><button data-m="phrase" aria-pressed="false">例文</button><button data-m="full" aria-pressed="false">派生語まで</button><button data-tl="1" aria-pressed="true" id="tlBtn">制限3秒</button><button data-tg="hide" aria-pressed="false">1.5秒隠す</button></div>
 <div class="stage" id="stage"></div>
 <div class="acts" id="acts"></div>
 </div>
@@ -383,7 +383,7 @@ const SZ=20;
 const AREA=[['日吉','協生館'],['日吉','第2校舎'],['日吉','第3校舎'],['日吉','第4校舎A棟'],['日吉','第4校舎B棟'],['日吉','第4校舎独立館'],['日吉','第6校舎'],['日吉','第7校舎'],['日吉','第8校舎'],['日吉','来往舎'],['日吉','藤山記念館'],['日吉','塾生会館'],['日吉','日吉図書館'],['日吉','記念館'],['三田','幻の門'],['三田','東館'],['三田','南校舎'],['三田','西校舎'],['三田','北館'],['三田','三田メディアセンター'],['三田','図書館旧館'],['三田','三田演説館']];
 const FLOORS=AREA.length, MITA=14;
 const an=f=>AREA[Math.max(0,Math.min(FLOORS-1,f))][1], ac=f=>AREA[Math.max(0,Math.min(FLOORS-1,f))][0];
-let W=[], RAW=[], P={}, S={rg:{sel:'b0',tgt:'all',n:'20',ord:'rand',dir:'ej'},order:'freq',test:'ej',voice:'auto',rate:1,mode:'fast',target:.9,maxRev:200,hide:true,engine:'device'}, ST={days:{},bins:{},g:1,stages:{},miss:[],skip:{}};
+let W=[], RAW=[], P={}, S={rg:{sel:'b0',tgt:'all',n:'20',ord:'rand',dir:'ej'},order:'freq',test:'ej',voice:'auto',rate:1,mode:'fast',target:.9,maxRev:200,hide:true,tl:3,engine:'device'}, ST={days:{},bins:{},g:1,stages:{},miss:[],skip:{}};
 let db=null, uid=null, tts=null, sampleFn=null, dirty=new Set(), saving=false, NST=0;
 
 const pad=n=>String(n).padStart(2,'0');
@@ -409,7 +409,7 @@ async function flush(){
   try{
     while(dirty.size){
       const k=[...dirty][0]; dirty.delete(k); let data;
-      if(k==='meta')data={S,ST:{days:trimDays(ST.days),bins:ST.bins,g:ST.g,stages:ST.stages,skip:ST.skip,miss:ST.miss.slice(0,300),fb:ST.fb||null,diag:ST.diag||null},at:Date.now()};
+      if(k==='meta')data={S,ST:{days:trimDays(ST.days),bins:ST.bins,g:ST.g,stages:ST.stages,skip:ST.skip,miss:ST.miss.slice(0,300),fb:ST.fb||null,diag:ST.diag||null,ord:ST.ord||0},at:Date.now()};
       else{const n=parseInt(k.slice(1));data={p:{}};for(let i=n*100;i<n*100+100;i++)if(P[i])data.p[i]=P[i]}
       await db.doc('data/users/'+uid+'/'+k).set(data);
     }
@@ -436,8 +436,8 @@ async function connect(){
         const loc={...S};Object.assign(S,meta.S||{});if((loc.mt||0)>(S.mt||0)){Object.assign(S,loc);dirty.add('meta')}
         const m=meta.ST||{};
         ST.days=Object.assign({},m.days,ST.days);ST.bins=m.bins||ST.bins;ST.g=m.g||ST.g;
-        for(const [k,v] of Object.entries(m.stages||{}))ST.stages[k]=Math.max(ST.stages[k]||0,v);
-        Object.assign(ST.skip,m.skip||{});
+        if((m.ord||0)===(ST.ord||0)){for(const [k,v] of Object.entries(m.stages||{}))ST.stages[k]=Math.max(ST.stages[k]||0,v);
+        Object.assign(ST.skip,m.skip||{})}else dirty.add('meta');
         const mm=new Map();[...(m.miss||[]),...ST.miss].forEach(x=>{const o=mm.get(x.id);if(!o||(x.d||'')>=(o.d||''))mm.set(x.id,x)});
         ST.miss=[...mm.values()].sort((a,b)=>(b.d||'').localeCompare(a.d||'')).slice(0,300);
         if(m.fb&&(!ST.fb||m.fb.d>ST.fb.d))ST.fb=m.fb;if(m.diag&&(!ST.diag||m.diag>ST.diag))ST.diag=m.diag;
@@ -475,7 +475,7 @@ function say(text,btn){
 /* ---------- forgetting model ---------- */
 // s = 記憶率が90%に下がるまでの日数。R(t)=0.9^(t/(s*g))
 const R=(p,t)=>p&&p.l?Math.pow(.9,Math.max(0,daysBetween(p.l,t))/((p.s||1)*ST.g)):0;
-const ivl=p=>Math.max(1,Math.round((p.s||1)*ST.g*Math.log(+S.target||.9)/Math.log(.9)));
+const ivl=p=>{const v=Math.max(1,Math.round((p.s||1)*ST.g*Math.log(+S.target||.9)/Math.log(.9)));const left=Math.round((new Date(...EXAM)-parse(today()))/864e5)-2;return left>=1?Math.min(v,Math.max(1,left)):v};
 const dueDate=p=>{const d=parse(p.l);d.setDate(d.getDate()+ivl(p));return fmt(d)};
 function migrate(){for(const p of Object.values(P)){if(p&&!p.v){p.s=p.r==='A'?Math.max(21,(p.s||1)*.4):p.r==='B'?Math.max(2,(p.s||1)*.4):1;p.v=2}}}
 const binOf=d=>d<=1?'0-1':d<=3?'2-3':d<=7?'4-7':d<=14?'8-14':d<=30?'15-30':'31+';
@@ -483,7 +483,7 @@ function refitG(){let n=0,c=0,pr=0;for(const o of Object.values(ST.bins)){n+=o.n
 function record(id,correct,ms){
   const t=today(),p={...st(id)}; const gap=p.l?daysBetween(p.l,t):null;
   if(gap!==null&&gap>0){const b=binOf(gap);const o=ST.bins[b]||{n:0,c:0,pr:0};o.n++;if(correct)o.c++;o.pr+=R(p,t);ST.bins[b]=o;refitG()}
-  const slow=ms>7000, later=gap!==null&&gap>0, r0=later?R(p,t):1;
+  const slow=ms>(S.tl?S.tl*1000:7000), later=gap!==null&&gap>0, r0=later?R(p,t):1;
   if(correct){p.c=(p.c||0)+1;p.s=Math.min(365,later?(p.s||1)*(slow?1.8:2.6)*(1+Math.max(0,.9-r0)):Math.max(p.s||1,1));p.r=p.s>=21?'A':'B'}
   else{p.w=(p.w||0)+1;p.r='C';p.s=Math.max(1,(p.s||1)*.3)}
   p.v=2;p.l=t;p.t=Date.now();p.ms=Math.round(((p.ms||ms)*.6)+ms*.4);if(!p.f)p.f=t;
@@ -532,9 +532,11 @@ function render(){renderQuote();
   const dg=$('#goDiag'); dg.classList.toggle('main',!ST.diag&&!done); $('#goStage').classList.toggle('main',!!(ST.diag||done));
   dg.innerHTML=ST.diag?`<b>実力診断をやり直す</b><span>前回 ${ST.diag.slice(5).replace('-','/')}。エリアごとに5問、できるエリアは飛ばします</span><em>?</em>`:`<b>まず実力診断</b><span>エリアごとに5問。4問以上正解のエリアはまとめて飛ばして、つまずいた所から始めます</span><em>→</em>`;
   const pl=plan(), rv=$('#goRev'); rv.disabled=!pl.due.length;
-  rv.innerHTML=pl.due.length?`<b>復習</b><span>忘れかけの単語。いま解くと記憶が長持ちします</span><em>${pl.due.length}</em>`:`<b>復習なし</b><span>明日 ${pl.tomorrow}語の予定</span><em>0</em>`;
+  {const first=pl.due.length>=10&&(ST.diag||done);rv.classList.toggle('main',first);if(first){$('#goStage').classList.remove('main');rv.parentNode.insertBefore(rv,dg)}else{rv.parentNode.insertBefore(rv,$('#goStage').nextSibling)}}
+  rv.innerHTML=pl.due.length?`<b>${pl.due.length>=10?'まず復習':'復習'}</b><span>忘れかけの単語。新しい語より先に解くと記憶が長持ちします</span><em>${pl.due.length}</em>`:`<b>復習なし</b><span>明日 ${pl.tomorrow}語の予定</span><em>0</em>`;
   $$('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.mode));
   $$('[data-tg]').forEach(b=>b.setAttribute('aria-pressed',!!S[b.dataset.tg]));
+  {const b=$('#tlBtn');if(b){if(S.tl===undefined)S.tl=3;b.textContent=tlLabel();b.setAttribute('aria-pressed',!!S.tl)}}
   $$('[data-tgv]').forEach(b=>{const [k,v]=b.dataset.tgv.split(':');b.setAttribute('aria-pressed',!!S[k]===!!+v)});
   if($('#v-areas').classList.contains('on'))renderAreas();
   if($('#v-area').classList.contains('on'))renderArea(AF);
@@ -563,7 +565,7 @@ function renderAna(){
   const rows=[500,1000,2000,3000,4000,W.length].map(n=>[n,covOf(byT.slice(0,n))]);
   const me=covOf(knownIds()), kn=known();
   $('#anaCov').innerHTML=`<div class="covtab">${rows.map(([n,c])=>`<div><span>${n===W.length?'全'+n.toLocaleString():'上位'+n.toLocaleString()}語</span><span class="b"><i style="width:${c*100}%"></i></span><em>${Math.round(c*100)}%</em></div>`).join('')}</div><p class="cnt">過去問31年分の英文の延べ${ALLTOT.toLocaleString()}語に対する割合。全語でも100%にならないのは、残りが人名・地名などの固有名詞や数字だからです。出題回数の多い順（＝このアプリのステージ順）に覚えると、少ない語数でも大部分が読めます。</p>`;
-  $('#anaMe').innerHTML=`<div class="covtab">${PJBT.map(([y,v])=>`<div><span>${y}年</span><span class="b"><i style="width:${v}%"></i></span><em>${v}%</em></div>`).join('')}</div><p class="cnt">2027年入試の見込み：各年の英文（固有名詞を除く）を、その前年までの過去問に出た単語だけでどれだけ読めたかを検証。直近5年の平均は<b>${PJ}%</b>。全${W.length.toLocaleString()}語を覚えれば2027年もこの程度が読める見込みで、あなたの今の見込みは<b>${pjOf(knownIds()).toFixed(1)}%</b>です。</p><div class="covtab"><div class="me"><span>あなた ${kn.toLocaleString()}語</span><span class="b"><i style="width:${me*100}%"></i></span><em>${Math.round(me*100)}%</em></div></div><p class="cnt">覚えた語（ランクA・B）が、過去問の英文に出る単語の延べ何%にあたるか。</p>`;
+  $('#anaMe').innerHTML=`<div class="covtab">${PJBT.map(([y,v])=>`<div><span>${y}年</span><span class="b"><i style="width:${v}%"></i></span><em>${v}%</em></div>`).join('')}</div><p class="cnt">2027年入試の見込み：各年の英文（固有名詞を除く）を、その前年までの過去問に出た単語だけでどれだけ読めたかを検証。直近5年の平均は<b>${PJ}%</b>。全${W.length.toLocaleString()}語を覚えれば2027年もこの程度が読める見込みで、あなたの今の見込みは<b>${pjOf(knownIds()).toFixed(1)}%</b>です。</p><div class="covtab"><div class="me"><span>あなた ${kn.toLocaleString()}語</span><span class="b"><i style="width:${me*100}%"></i></span><em>${Math.round(me*100)}%</em></div></div><p class="cnt">覚えた語（ランクA・B）が、過去問の英文に出る単語の延べ何%にあたるか。</p><h3 class="h2" style="margin-top:16px">必要な読む速さ</h3><p class="cnt">2024〜2026年度の英文は1年分で約5,600語（設問の英語を含む）。試験時間90分のうち60分を読むのに使うとしても、毎分約95語が最低ライン。見直しや迷う時間を考えると毎分150語（1語0.4秒）が目安です。単語は「見た瞬間に意味が浮かぶ」状態にするため、4択は既定で3秒の制限時間（慣れたら2秒）にしています。</p>`;
   const lv={};W.forEach(w=>{lv[w.lv]=(lv[w.lv]||0)+1});
   $('#anaLv').innerHTML=`<p class="cnt">このアプリの収録語：${Object.keys(LV).map(k=>`${LV[k]} ${(lv[k]||0).toLocaleString()}語`).join('・')}</p>`;
   const hard=W.filter(w=>w.lv==='C'||w.lv==='D').sort((a,b)=>(b.t||0)-(a.t||0)).slice(0,24);
@@ -711,7 +713,7 @@ function flashEnd(){
 let phase='', RUN=null, CARD=null, shownAt=0, answered=false, hideSeq=0, ACTS=[], FLOW=null;
 function hl(text,w){if(!text)return '';const forms=new Set([w.w,...(w.f||'').split(', ')].filter(Boolean).map(x=>x.toLowerCase()));return esc(text).replace(/[A-Za-z][A-Za-z'-]*/g,m=>forms.has(m.toLowerCase())?`<mark>${m}</mark>`:m)}
 function tags(w){const p=st(w.id);return `<div class="tag"><span class="rk" style="background:${p.r==='N'?'var(--navy)':RC[p.r]}">${p.r==='N'?'新出':RK[p.r]}</span><span>${esc(w.pos||'')}</span><span>${LV[w.lv]||''}</span><span>過去問 ${w.y}年度・${w.t}回</span></div>`}
-function head(w){return `${tags(w)}<div class="word en">${esc(w.w)}</div><div class="ipa">${w.ipa?`<span class="en">/${esc(w.ipa)}/</span>`:''}<button class="spk" data-say="${esc(w.w)}" aria-label="発音を聞く">${SPK}</button></div>`}
+function head(w){return `${tags(w)}<div class="word en${w.w.length>=15?' xl':w.w.length>=11?' lw':''}">${esc(w.w)}</div><div class="ipa">${w.ipa?`<span class="en">/${esc(w.ipa)}/</span>`:''}<button class="spk" data-say="${esc(w.w)}" aria-label="発音を聞く">${SPK}</button></div>`}
 function backHTML(w,mode){
   let h=`<div class="mean">${esc(w.m)}</div>`;
   if(mode!=='fast'){
@@ -769,18 +771,24 @@ function showQ(){
   const w=RAW[RUN.ids[RUN.i]]; phase='test'; setPh('test'); answered=false; progress(RUN.i,RUN.ids.length,RUN.label);
   const dir=RUN.dir=S.test==='mix'?(Math.random()<.5?'ej':'je'):S.test;
   const opts=shuffle([w,...pickDistractors(w)]);
-  $('#stage').innerHTML=`<div class="card tcard">${dir==='ej'?head(w)+'<div class="q">意味として正しいものは？</div>':tags(w)+`<div class="mean" style="margin-top:20px;font-size:25px">${esc(w.m)}</div><div class="q">この意味の英単語は？</div>`}<div class="choices${S.hide?' hid':''}">${opts.map(o=>`<button data-id="${o.id}" class="${dir==='je'?'en':''}">${esc(dir==='ej'?first(o.m):o.w)}</button>`).join('')}</div><div class="idk"><button data-id="-1">わからない</button></div></div>`;
-  $('#acts').innerHTML=''; shownAt=performance.now();
+  $('#stage').innerHTML=`<div class="card tcard">${dir==='ej'?head(w)+'<div class="q">意味として正しいものは？</div>':tags(w)+`<div class="mean" style="margin-top:20px;font-size:25px">${esc(w.m)}</div><div class="q">この意味の英単語は？</div>`}<div class="tbar"><i id="tbarI"></i></div><div class="choices${S.hide?' hid':''}">${opts.map(o=>`<button data-id="${o.id}" class="${dir==='je'?'en':''}">${esc(dir==='ej'?first(o.m):o.w)}</button>`).join('')}</div><div class="idk"><button data-id="-1">わからない</button></div></div>`;
+  $('#acts').innerHTML=''; shownAt=performance.now(); if(!S.hide)startTimer();
   if(dir==='ej'&&S.voice==='auto')say(w.w);
   if(S.hide){const my=++hideSeq;setTimeout(()=>{if(my===hideSeq)revealChoices()},1500)}
 }
-function revealChoices(){const c=$('.choices.hid');if(c){c.classList.remove('hid');shownAt=performance.now()}}
+function revealChoices(){const c=$('.choices.hid');if(c){c.classList.remove('hid');shownAt=performance.now();startTimer()}}
+let tlSeq=0;
+function startTimer(){const my=++tlSeq,b=$('#tbarI');if(!S.tl||!b){if(b)b.parentNode.style.visibility='hidden';return}
+  b.style.transition='none';b.style.width='100%';void b.offsetWidth;b.style.transition=`width ${S.tl}s linear`;b.style.width='0%';
+  setTimeout(()=>{if(my!==tlSeq||answered||phase!=='test')return;const k=$('.idk button');if(k){answer(k);const f=$('.tcard .fb');if(f)f.insertAdjacentHTML('afterbegin','<p class="tout">時間切れ（目標：見た瞬間に意味が浮かぶ）</p>')}},S.tl*1000)}
+function tlLabel(){return S.tl?`制限${S.tl}秒`:'制限なし'}
 function answer(btn){
-  if(answered)return; answered=true; hideSeq++; revealChoices();
+  if(answered)return; answered=true; hideSeq++; tlSeq++; revealChoices(); tlSeq++; {const b=$('#tbarI');if(b){b.style.transition='none';b.style.width=getComputedStyle(b).width}}
   const w=RAW[RUN.ids[RUN.i]], pick=+btn.dataset.id, ok=pick===w.id, ms=performance.now()-shownAt;
   $$('.choices button,.idk button').forEach(b=>{b.disabled=true;if(+b.dataset.id===w.id)b.classList.add('ok')}); if(!ok)btn.classList.add('ng');
   record(w.id,ok,ms);
-  if(ok&&(RUN.kind==='stage'||RUN.kind==='exam'||RUN.kind==='diag')&&ms<4000){P[w.id].r='A';P[w.id].s=Math.max(P[w.id].s||1,21);markDirty(w.id)}
+  if(!ok&&RUN.kind==='rev'){RUN.rq=RUN.rq||new Set();if(!RUN.rq.has(w.id)){RUN.rq.add(w.id);RUN.ids.push(w.id)}}
+  if(ok&&(RUN.kind==='stage'||RUN.kind==='exam'||RUN.kind==='diag')&&ms<(S.tl?S.tl*1000:4000)){P[w.id].r='A';P[w.id].s=Math.max(P[w.id].s||1,21);markDirty(w.id)}
   if(ok)RUN.ok++; else {RUN.wrongs.push(w.id);logMiss(w.id,pick,RUN.dir);saveMeta()}
   if(RUN.dir==='je'&&S.voice==='auto')say(w.w);
   if(ok&&S.mode==='fast'){setTimeout(()=>{RUN.i++;showQ()},550)}
@@ -882,7 +890,7 @@ function stageSheet(k){
   const ids=stageIds(k), s=ST.stages[k]||0, known=ids.filter(id=>{const r=st(id).r;return r==='A'||r==='B'}).length;
   $('#sheetCard').innerHTML=`<div class="shh"><small>${ac(floorOf(k))}・${esc(an(floorOf(k)))} ・ ${lvMix(ids).map(([l,n])=>`${LV[l]} ${n}語`).join('・')}</small><h3>ステージ ${k+1}</h3><div style="color:var(--acc);font-size:22px;margin-top:4px">${starTxt(s)}</div></div>
   <div class="wchips">${ids.map(id=>{const r=st(id).r;return `<span class="en ${r==='A'||r==='B'?'k':r==='C'?'x':''}">${esc(RAW[id].w)}</span>`}).join('')}</div>
-  <p class="note" style="margin:0 0 14px">まず20語を4択テストで仕分け（選択肢は${S.hide?'1.5秒隠れます':'すぐ表示'}）。わからなかった語だけカードで覚えて、確認テストに合格したらクリア。最初のテストの正解率で星が決まります。${known?`いま覚えている語 ${known}/20。`:''}</p>
+  <p class="note" style="margin:0 0 14px">まず20語を4択テストで仕分け（選択肢は${S.hide?'1.5秒隠れます':'すぐ表示'}・${S.tl?'答えは'+S.tl+'秒以内':'制限時間なし'}）。わからなかった語だけカードで覚えて、確認テストに合格したらクリア。最初のテストの正解率で星が決まります。${known?`いま覚えている語 ${known}/20。`:''}</p>
   <div class="sbtns"><button class="gold" data-play="${k}">${s?'もう一度挑戦する':'挑戦する'}</button><button class="ghost" id="closeSheet">閉じる</button></div>`;
   $('#sheet').classList.add('on');
 }
@@ -954,6 +962,7 @@ document.addEventListener('click',e=>{
   if(t.dataset.start){startRange(t.dataset.start);return}
   if(t.id==='fcard'&&phase==='flash'){flipFlash();return}
   if(t.dataset.m){setOpt('mode',t.dataset.m);toast('覚え方：'+({fast:'最速',phrase:'フレーズ・例文',full:'全部（派生語つき）'})[S.mode]);rerenderCard();return}
+  if(t.dataset.tl){const o=[3,2,5,0];S.tl=o[(o.indexOf(S.tl)+1)%o.length];setOpt('tl',S.tl);t.textContent=tlLabel();t.setAttribute('aria-pressed',S.tl?'true':'false');toast(S.tl?`4択の制限時間：${S.tl}秒（${S.tl<=2?'慶應の速読レベル':S.tl<=3?'標準':'ゆっくり'}）`:'制限時間なし');return}
   if(t.dataset.tg){setOpt(t.dataset.tg,!S[t.dataset.tg]);toast('選択肢を1.5秒隠す：'+(S.hide?'オン':'オフ'));return}
   if(t.dataset.tgv){const [k,v]=t.dataset.tgv.split(':');setOpt(k,!!+v);return}
   if(t.dataset.st!==undefined){stageSheet(+t.dataset.st);return}
@@ -1016,7 +1025,8 @@ CTL.forEach(([id,k,f])=>$('#'+id).addEventListener('change',e=>{setOpt(k,f?f(e.t
 loadLocal(); migrate(); syncControls(); render();
 fetch('words.json').then(async r=>{
   RAW=JSON.parse(await r.text()); RAW.forEach((w,i)=>{if(w.id!==i)w.id=i}); W=RAW.filter(w=>!w.ex);
-  NST=Math.ceil(W.length/SZ); initStages(); render();
+  {const LO={A:0,B:1,C:2,D:3};W.sort((a,b)=>(LO[a.lv]??4)-(LO[b.lv]??4)||(b.t||0)-(a.t||0)||a.id-b.id)}
+  NST=Math.ceil(W.length/SZ); if(ST.ord!==2){ST.stages={};ST.skip={};ST.ord=2;initStages();saveMeta()}else initStages(); render();
   setSync(`${W.length}語・${NST}ステージを読み込みました`); connect();
 }).catch(()=>setSync('単語データを読み込めませんでした。再読み込みしてください'));
 }
@@ -1185,6 +1195,23 @@ body:has(#v-home.on) #count{visibility:hidden}
 #v-home .go{padding:10px 14px!important;border-radius:14px!important;margin-bottom:8px!important}
 #v-home .go b{font-size:15px!important}#v-home .go span{font-size:11px!important}#v-home .go em{font-size:24px!important}
 #v-home .sec h2.h2{font-size:14px!important;margin-bottom:6px!important}
+
+/* v8 word center */
+#study .card .tag{justify-content:center}
+#study .card .word{text-align:center;font-size:clamp(46px,14vw,68px)!important;line-height:1.05;margin:14px 0 4px!important;letter-spacing:.005em;overflow-wrap:anywhere}
+#study .card .word.lw{font-size:clamp(36px,10.5vw,52px)!important}
+#study .card .word.xl{font-size:clamp(28px,8vw,40px)!important}
+#study .card .ipa{justify-content:center}
+#study .card .q{text-align:center}
+#study .card.fast:not(.flip) .word{margin-top:auto!important}
+@media (max-height:700px){#study .card .word{font-size:clamp(40px,12vw,56px)!important;margin-top:8px!important}#study .card .word.lw{font-size:clamp(32px,9.5vw,44px)!important}}
+
+/* v10 timer */
+.tbar{height:5px;border-radius:3px;background:var(--line);overflow:hidden;margin-top:auto}
+.tbar i{display:block;height:100%;width:100%;background:linear-gradient(90deg,var(--kr),var(--ky))}
+.tcard .tbar+.choices{margin-top:8px!important}
+.tcard.ans .tbar{display:none}
+.tout{margin:0 0 6px;font-size:12px;color:var(--kr);font-weight:700}
 </style>
 </body>
 </html>

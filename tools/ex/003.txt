@@ -1,0 +1,200 @@
+600|The airline cut costs by selling snacks instead of serving free meals.|その航空会社は無料の食事をやめて軽食を販売することで経費を削減した。
+601|The war pushed up the price of wheat around the world.|その戦争は世界中で小麦の価格を押し上げた。
+602|There is a heated debate over whether to raise the consumption tax.|消費税を上げるべきかどうかをめぐって激しい議論がある。
+603|Technological progress has made many old skills unnecessary.|技術の進歩によって多くの古い技能が不要になった。
+604|Scientific research shows that sleep affects job performance.|科学的研究は睡眠が仕事の成果に影響することを示している。
+605|More than half of young consumers shop online every week.|若い消費者の半数以上が毎週ネットで買い物をする。
+606|A healthy democracy depends on a free press.|健全な民主主義は報道の自由にかかっている。
+607|The company learned a hard lesson from the failed product.|その会社は失敗した製品から苦い教訓を得た。
+608|Online language learning has become a large industry.|オンラインの語学学習は大きな産業になった。
+609|A strong professional network can help you find a better job.|強い仕事上の人脈は、より良い仕事を見つける助けになる。
+610|Prices have stayed high even after the harvest improved.|収穫が改善した後も価格は高いままだ。
+611|Most office work is now done on a computer.|今ではほとんどの事務作業がコンピューターで行われる。
+612|The founder said that trust was everything in business.|創業者はビジネスでは信頼がすべてだと言った。
+613|Prices usually rise toward the end of the year.|物価はたいてい年末に向けて上がる。
+614|Companies whose products are easy to use tend to keep their customers.|製品が使いやすい企業は客をつなぎとめる傾向がある。
+615|In general, consumers prefer products with simple designs.|一般に、消費者は簡素なデザインの製品を好む。
+616|Many workers in their twenties change jobs at least once.|20代の労働者の多くは少なくとも一度は転職する。
+617|The current system makes it hard for small firms to borrow money.|現行の制度では中小企業がお金を借りるのは難しい。
+618|She is a leading researcher in the field of behavioral economics.|彼女は行動経済学の分野の第一線の研究者だ。
+619|On second thought, the manager decided to delay the launch.|考え直して、マネージャーは発売を延期することにした。
+620|Many things went wrong with the new payment system.|新しい決済システムでは多くのことがうまくいかなかった。
+621|The real cause of the problem lies in poor management.|問題の本当の原因はずさんな経営にある。
+622|Applicants usually hear from the company within two weeks.|応募者はたいてい2週間以内に会社から連絡を受ける。
+623|The store was busier than usual because of the sale.|セールのため、店はいつもより混んでいた。
+624|British banks were hit hard by the financial crisis.|イギリスの銀行は金融危機で大きな打撃を受けた。
+625|The new phone is very similar to last year's model.|新しい携帯電話は昨年のモデルにとてもよく似ている。
+626|The store has made a profit every single month this year.|その店は今年、毎月欠かさず利益を出している。
+627|The factory is the largest employer in the small town.|その工場はその小さな町で最大の雇用主だ。
+628|Long working hours can kill creativity.|長時間労働は創造性を奪いかねない。
+629|Many employees work under stress because of heavy workloads.|多くの従業員が重い仕事量のためにストレスを抱えて働いている。
+630|The first paragraph explains the purpose of the report.|最初の段落は報告書の目的を説明している。
+631|An employee blew the whistle on the company's illegal practices.|ある従業員が会社の違法行為を内部告発した。
+632|Many flights were delayed due to bad weather.|悪天候のため多くの便が遅れた。
+633|Imported goods are subject to a ten percent tax.|輸入品には10％の税がかかる。
+634|Higher fuel prices affect almost every industry.|燃料価格の上昇はほとんどすべての産業に影響を与える。
+635|Until recently, few people paid for apps on their phones.|最近まで、携帯電話のアプリにお金を払う人はほとんどいなかった。
+636|Upon arriving in Tokyo, the CEO held a press conference.|東京に到着するとすぐに、CEOは記者会見を開いた。
+637|Many consumers avoid buying products with too much packaging.|多くの消費者は包装が過剰な製品を買うのを避けている。
+638|The government took measures to control rising rents.|政府は上昇する家賃を抑えるための対策を講じた。
+639|Some firms take advantage of cheap labor overseas.|海外の安い労働力を利用する企業もある。
+640|New shops opened along the main street near the station.|駅近くの大通り沿いに新しい店が開いた。
+641|Researchers studied the buying patterns of young consumers.|研究者たちは若い消費者の購買パターンを調べた。
+642|Machines now handle many routine tasks in offices.|今では機械が事務所の多くの定型業務をこなしている。
+643|Above all, a business must keep its promises to customers.|何よりも、企業は客との約束を守らなければならない。
+644|Fierce competition has driven down the price of smartphones.|激しい競争がスマートフォンの価格を押し下げた。
+645|The firm was established in Osaka in 1920.|その会社は1920年に大阪で設立された。
+646|Many students need financial support to attend university.|多くの学生が大学に通うために経済的支援を必要としている。
+647|Poor management led to the company's decline.|ずさんな経営がその会社の衰退を招いた。
+648|The survey found that most customers had a positive view of the brand.|調査によると、ほとんどの客がそのブランドに好意的な見方をしていた。
+649|Costs rose sharply, and thus the company had to raise prices.|コストが急上昇し、そのため会社は値上げせざるを得なかった。
+650|Energy consumption falls when people work from home.|人々が在宅勤務をするとエネルギー消費が減る。
+651|For many people, work gives meaning to their lives.|多くの人にとって、仕事は人生に意味を与える。
+652|The firm won a large contract with the government.|その会社は政府との大型契約を獲得した。
+653|The offer sounds attractive, but there are hidden costs.|その申し出は魅力的に聞こえるが、隠れた費用がある。
+654|Several company executives resigned after the scandal.|不祥事の後、数人の重役が辞任した。
+655|The company is moving step by step toward renewable energy.|その会社は一歩ずつ再生可能エネルギーへと移行している。
+656|Many offices are trying to use less paper.|多くの事務所が紙の使用を減らそうとしている。
+657|Most adults in Japan now use cashless payments.|今では日本の大人の大半がキャッシュレス決済を使っている。
+658|A high salary is not the only reason people choose a job.|高い給料だけが人が仕事を選ぶ理由ではない。
+659|Companies have a moral duty to treat workers fairly.|企業には労働者を公平に扱う道徳的義務がある。
+660|Japan exports cars and machinery to many countries.|日本は多くの国に車や機械を輸出している。
+661|Coffeehouses in seventeenth-century London served as places to trade information.|17世紀ロンドンのコーヒーハウスは情報を交換する場の役割を果たした。
+662|Genealogical websites let users trace their family history.|系譜サイトを使えば利用者は家族の歴史をたどることができる。
+663|About a third of the workforce is employed part-time.|労働人口の約3分の1がパートタイムで雇用されている。
+664|Customers will pay almost anything for a product they love.|客は大好きな製品になら、ほとんどいくらでも払う。
+665|The scandal had a negative effect on the company's sales.|その不祥事は会社の売り上げに悪影響を及ぼした。
+666|Young people in particular are spending less on cars.|特に若者は車にお金を使わなくなっている。
+667|The new store will open soon in front of the station.|新しい店がまもなく駅前に開店する。
+668|Some banks charge a fee for every cash withdrawal.|現金を引き出すたびに手数料を請求する銀行もある。
+669|International students are an important source of income for universities.|留学生は大学にとって重要な収入源だ。
+670|The decision to expand into Asia proved to be wise.|アジアに進出するという決定は賢明だったと判明した。
+671|The company is worth more than 50 billion dollars.|その会社は500億ドル以上の価値がある。
+672|Recent data indicate that consumer spending is slowing down.|最近のデータは個人消費が鈍化していることを示している。
+673|Thousands of workers lost their jobs when the factory closed.|工場が閉鎖されたとき何千人もの労働者が職を失った。
+674|Nearly half of the company's sales come from overseas.|その会社の売り上げの半分近くは海外からだ。
+675|Japan is trying to attract more students to science and technology.|日本は科学技術の分野にもっと学生を引きつけようとしている。
+676|Small conversations with customers can build loyalty.|客とのちょっとした会話が愛着を生むことがある。
+677|Many European countries have introduced a tax on plastic.|多くのヨーロッパ諸国がプラスチックへの課税を導入した。
+678|The company set a goal of cutting emissions in half by 2030.|その会社は2030年までに排出量を半減させる目標を設定した。
+679|The news of the merger surprised the market.|合併の知らせは市場を驚かせた。
+680|Investors are watching the central bank's next move closely.|投資家は中央銀行の次の一手を注意深く見守っている。
+681|Workers who take regular breaks are often more productive.|定期的に休憩を取る労働者の方が生産性が高いことが多い。
+682|Experts on the economy disagree about the risk of a recession.|経済の専門家たちは景気後退のリスクについて意見が分かれている。
+683|The product was recalled for safety reasons.|その製品は安全上の理由で回収された。
+684|She asked a colleague to check the figures before the meeting.|彼女は会議の前に同僚に数字を確認するよう頼んだ。
+685|Taxes can change the distribution of income in society.|税金は社会における所得の分配を変えることができる。
+686|Applicants with high test scores are not always the best workers.|試験の点数が高い応募者が最良の働き手とは限らない。
+687|Many young people avoid using credit cards.|多くの若者はクレジットカードを使うのを避けている。
+688|Trust is essential for any successful partnership.|信頼はどんな提携が成功するためにも不可欠だ。
+689|The recession caused deep cuts in public spending.|不況は公共支出の大幅な削減を引き起こした。
+690|The firm has changed its logo several times.|その会社は何度かロゴを変えた。
+691|The number of farmers decreased by twenty percent in ten years.|農家の数は10年で20％減少した。
+692|The new service is available to all customers from April.|新サービスは4月から全顧客が利用できる。
+693|The company claims that its products are environmentally friendly.|その会社は自社製品が環境に優しいと主張している。
+694|The firm hopes to double its sales within five years.|その会社は5年以内に売り上げを倍増させたいと考えている。
+695|As a consequence of the strike, many trains were canceled.|ストライキの結果、多くの列車が運休した。
+696|Marketers need a deep understanding of their customers.|マーケティング担当者は客を深く理解する必要がある。
+697|Customers stood in line for hours to buy the new phone.|客は新しい携帯電話を買うために何時間も列に並んだ。
+698|The government must address the problem of rising housing costs.|政府は住居費の上昇という問題に取り組まなければならない。
+699|All stores are open every day except for New Year's Day.|全店舗が元日を除いて毎日営業している。
+700|Companies store large amounts of customer data in the cloud.|企業は大量の顧客データをクラウドに保存している。
+701|The union represents more than 10,000 workers.|その組合は1万人以上の労働者を代表している。
+702|Small businesses play a central role in the local economy.|中小企業は地域経済で中心的な役割を果たしている。
+703|Many young people have lost interest in politics.|多くの若者が政治への関心を失っている。
+704|Customers can now order on the phone or through the app.|客は今では電話でもアプリでも注文できる。
+705|Companies are under pressure to help save the planet.|企業は地球を守るのに貢献するよう圧力を受けている。
+706|The owner of the restaurant decided to raise prices.|そのレストランの店主は値上げすることに決めた。
+707|Consumers want companies to tell the truth about their products.|消費者は企業に製品について本当のことを言ってほしいと思っている。
+708|Rich countries have cut their foreign aid budgets.|豊かな国々は対外援助の予算を削減した。
+709|Making money is not a goal in itself for some entrepreneurs.|一部の起業家にとって、お金を稼ぐことはそれ自体が目的ではない。
+710|Second-hand clothing is becoming increasingly popular.|古着がますます人気になっている。
+711|Many workers live outside the city because rents are cheaper.|家賃が安いので、多くの労働者は市外に住んでいる。
+712|The firm plans to replace its old machines with robots.|その会社は古い機械をロボットに取り替える計画だ。
+713|Rising costs pushed many small shops out of business.|コストの上昇で多くの小さな店が廃業に追い込まれた。
+714|The report did not mention the risks of the investment.|その報告書は投資のリスクに言及していなかった。
+715|It is necessary to compare several offers before signing a contract.|契約に署名する前にいくつかの提示を比べる必要がある。
+716|The new bank will serve customers in rural areas.|新しい銀行は農村部の客に対応する。
+717|Analysts noted that sales had slowed in the second half.|アナリストは下半期に売り上げが鈍化したことを指摘した。
+718|She built a successful business selling organic food.|彼女は有機食品を販売して事業を成功させた。
+719|Most goods are shipped by sea rather than by air.|ほとんどの貨物は空路より海路で輸送される。
+720|Several years passed before the company made a profit.|その会社が利益を出すまでに数年が過ぎた。
+721|A recent trend is for workers to have more than one job.|最近の傾向は労働者が複数の仕事を持つことだ。
+722|The company gained new customers by offering free delivery.|その会社は配送無料にすることで新しい客を獲得した。
+723|The company trains new staff for three months.|その会社は新しいスタッフを3か月間訓練する。
+724|Online platforms connect sellers with buyers around the world.|オンラインの基盤は世界中の売り手と買い手をつなぐ。
+725|Cultural differences can cause problems in international business.|文化の違いは国際ビジネスで問題を引き起こすことがある。
+726|Well-educated workers tend to earn higher wages.|十分な教育を受けた労働者はより高い賃金を得る傾向がある。
+727|Many employees go to the office only twice a week.|多くの従業員は週に2回しか出社しない。
+728|Private companies now run some public services.|今では一部の公共サービスを民間企業が運営している。
+729|Wealthy families spend a smaller share of their income on food.|裕福な家庭は収入に占める食費の割合が小さい。
+730|A key feature of the new car is its long battery life.|新しい車の主な特徴は電池の寿命の長さだ。
+731|Many workers worry about their pensions.|多くの労働者が年金について心配している。
+732|Basic computer skills are required for most jobs.|ほとんどの仕事で基本的なコンピューター技能が求められる。
+733|Many artists struggle to make a living from their work.|多くの芸術家は作品で生計を立てるのに苦労している。
+734|The small company managed to survive the recession.|その小さな会社はなんとか不況を乗り切った。
+735|Managers must communicate clearly with their teams.|管理職はチームと明確に意思疎通しなければならない。
+736|The research findings surprised many economists.|その研究結果は多くの経済学者を驚かせた。
+737|The town's historical buildings attract many tourists.|その町の歴史的な建物は多くの観光客を引きつける。
+738|The CEO is responsible for the company's overall strategy.|CEOは会社の全体的な戦略に責任がある。
+739|The new model is currently in stock at all stores.|新モデルは現在全店舗に在庫がある。
+740|Hotels near the beach raised their prices in summer.|浜辺の近くのホテルは夏に値上げした。
+741|Customers can make a payment with their phones.|客は携帯電話で支払いができる。
+742|The company bought a site near the port for its new factory.|その会社は新工場のために港の近くの用地を買った。
+743|Investors are paying more attention to sustainability.|投資家は持続可能性にますます注目している。
+744|Even a conservative estimate puts the loss at one billion yen.|控えめに見積もっても、損失は10億円にのぼる。
+745|Some companies offer genealogy tests based on DNA.|DNAに基づく家系調査を提供する会社もある。
+746|Compared with last year, sales have risen by ten percent.|昨年と比べて、売り上げは10％増えた。
+747|The government must take action to reduce poverty.|政府は貧困を減らすために行動しなければならない。
+748|Many office workers sit at their desks for eight hours a day.|多くの会社員は1日8時間机に向かって座っている。
+749|The store sells various kinds of imported food.|その店はさまざまな種類の輸入食品を売っている。
+750|Customers can easily compare prices on their phones.|客は携帯電話で簡単に価格を比べることができる。
+751|The Industrial Revolution changed the way goods were produced.|産業革命は商品の生産方法を変えた。
+752|Prices of fresh food rose particularly fast this year.|今年は生鮮食品の価格が特に急速に上がった。
+753|Online banking saves customers time and money.|ネットバンキングは客の時間とお金を節約する。
+754|Make sure that you read the contract carefully.|契約書を必ず注意深く読むようにしなさい。
+755|Price cuts are an effective way to attract new customers.|値下げは新しい客を引きつける効果的な方法だ。
+756|Millions of children still live in poverty.|今なお何百万人もの子どもたちが貧困の中で暮らしている。
+757|Online reviews provide useful information for shoppers.|ネットの口コミは買い物客に役立つ情報を提供する。
+758|Workers joined together to fight against unfair pay.|労働者たちは不公平な賃金と戦うために団結した。
+759|There has been a shift in consumer demand toward healthy food.|消費者の需要が健康的な食品へと移り変わっている。
+760|Small firms have little chance of competing with large chains.|小さな会社が大手チェーンと競争できる見込みはほとんどない。
+761|Pay the bill on time, or else you will be charged a fee.|期限通りに請求書を支払いなさい。さもないと手数料を取られる。
+762|The company introduced a four-day work week last year.|その会社は昨年、週4日勤務制を導入した。
+763|Rising debt is a serious problem for many households.|増える借金は多くの家計にとって深刻な問題だ。
+764|The firm needs a clear strategy for growth in Asia.|その会社にはアジアで成長するための明確な戦略が必要だ。
+765|In this respect, the new plan is better than the old one.|この点において、新しい計画は古い計画より優れている。
+766|Critical thinking is one of the most valued skills at work.|批判的思考は職場で最も重視される技能の一つだ。
+767|Labor productivity in Japan is lower than in the United States.|日本の労働生産性はアメリカより低い。
+768|More young people are leaving stable jobs to pursue their dreams.|夢を追うために安定した仕事を辞める若者が増えている。
+769|The founder had a strong belief that quality matters most.|創業者は品質が最も重要だという強い信念を持っていた。
+770|Police arrested three managers in connection with the fraud.|警察は詐欺事件に関連して3人の管理職を逮捕した。
+771|The company's performance improved in the second half of the year.|その会社の業績は下半期に改善した。
+772|This type of investment carries a high risk.|この種の投資には高いリスクが伴う。
+773|The company stopped testing its products on animals.|その会社は製品の動物実験をやめた。
+774|The local authorities approved the plan for a new shopping mall.|地元当局は新しいショッピングモールの計画を承認した。
+775|In the digital age, data is a valuable asset.|デジタル時代には、データは価値ある資産だ。
+776|Strict regulations limit how banks can use customer data.|厳しい規制が銀行による顧客データの利用方法を制限している。
+777|The app now has more than ten million users.|そのアプリは今や1,000万人を超える利用者がいる。
+778|She booked the trip through a travel agency.|彼女は旅行代理店を通じて旅行を予約した。
+779|His father ran a small shop that sold rice.|彼の父は米を売る小さな店を営んでいた。
+780|Their only daughter took over the family business.|彼らの一人娘が家業を継いだ。
+781|Fast reading is essential for the long passages on the Keio exam.|慶應の試験の長文には速読が不可欠だ。
+782|The term “gig economy” refers to short-term, flexible work.|「ギグ・エコノミー」という用語は短期で柔軟な仕事を指す。
+783|The company decided to close its stores in rural areas.|その会社は農村部の店舗を閉鎖することに決めた。
+784|The firm's attempt to enter the Chinese market failed.|中国市場に参入しようというその会社の試みは失敗した。
+785|Many students earn money by working part-time.|多くの学生がアルバイトでお金を稼いでいる。
+786|The company is not in a position to raise wages this year.|その会社は今年、賃上げできる立場にない。
+787|Data centers consume huge amounts of electricity.|データセンターは膨大な量の電力を消費する。
+788|Shopping habits changed greatly during the pandemic.|パンデミック中に買い物の習慣は大きく変わった。
+789|The manager was happy to answer questions from customers.|店長は客からの質問に喜んで答えた。
+790|The campaign aims to attract younger customers.|その宣伝活動は若い客を引きつけることを狙っている。
+791|News of the scandal spread rapidly on social media.|不祥事のニュースはソーシャルメディアで急速に広がった。
+792|Many consumers associate the brand with high quality.|多くの消費者はそのブランドを高品質と結びつけている。
+793|Many small farms struggle to compete with large producers.|多くの小規模農家は大規模生産者と競うのに苦労している。
+794|The new manager is highly respected by her team.|新しいマネージャーはチームから非常に尊敬されている。
+795|House prices in big cities have doubled in ten years.|大都市の住宅価格は10年で倍になった。
+796|The company publishes a report on its environmental impact every year.|その会社は毎年、環境への影響に関する報告書を公表している。
+797|The main purpose of advertising is to increase sales.|広告の主な目的は売り上げを増やすことだ。
+798|Small suppliers are under pressure to cut their prices.|小規模な供給業者は値下げの圧力を受けている。
+799|Consumer tastes shape the products that companies make.|消費者の好みが企業の作る製品を形作る。
