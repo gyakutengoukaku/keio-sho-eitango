@@ -9,7 +9,7 @@ for f in sorted(glob.glob('gen/*.txt')):
     if p[1]=='-': G[p[0]]=None; continue
     assert len(p)==8,(f,l)
     G[p[0]]=dict(zip(['m','ph','phj','e','ej','rel','n'],p[1:]))
-REN={'specie':'species','politic':'politics','gdp':'GDP','greek':'Greek','dutch':'Dutch','scottish':'Scottish','olympic':'Olympic','americanization':'Americanization','ethic':'ethics','logistic':'logistics'}
+REN={'i':'I','american':'American','japanese':'Japanese','british':'British','european':'European','ceo':'CEO','chinese':'Chinese','asian':'Asian','tv':'TV','indian':'Indian','vietnamese':'Vietnamese','african':'African','ai':'AI','french':'French','protestant':'Protestant','german':'German','fao':'FAO','christian':'Christian','dna':'DNA','swedish':'Swedish','caucasian':'Caucasian','arab':'Arab','atlantic':'Atlantic','beethoven':'Beethoven','copernican':'Copernican','englishman':'Englishman','grecian':'Grecian','hawaiian':'Hawaiian','hindu':'Hindu','italian':'Italian','latin':'Latin','mafia':'Mafia','mexican':'Mexican','montreal':'Montreal','roman':'Roman','tory':'Tory','bali':'Bali','ngo':'NGO','burmese':'Burmese','australian':'Australian','euro':'euro','specie':'species','politic':'politics','gdp':'GDP','greek':'Greek','dutch':'Dutch','scottish':'Scottish','olympic':'Olympic','americanization':'Americanization','ethic':'ethics','logistic':'logistics'}
 V={'aa':'ɑ','ae':'æ','ah':'ə','ao':'ɔ','aw':'aʊ','ay':'aɪ','eh':'ɛ','er':'ər','ey':'eɪ','ih':'ɪ','iy':'i','ow':'oʊ','oy':'ɔɪ','uh':'ʊ','uw':'u'}
 C={'b':'b','ch':'ʧ','d':'d','dh':'ð','f':'f','g':'g','hh':'h','jh':'ʤ','k':'k','l':'l','m':'m','n':'n','ng':'ŋ','p':'p','r':'r','s':'s','sh':'ʃ','t':'t','th':'θ','v':'v','w':'w','y':'j','z':'z','zh':'ʒ'}
 def ipa(w):

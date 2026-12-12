@@ -1,0 +1,14 @@
+# 公開版(GitHub Pages)を作る: 過去問の文(ke,ky)を除き、注意書きを入れる
+import json,sys,os
+out=sys.argv[1]; os.makedirs(out,exist_ok=True)
+w=json.load(open('words.json'))
+for x in w: x.pop('ke',None); x.pop('ky',None)
+json.dump(w,open(f'{out}/words.json','w'),ensure_ascii=False,separators=(',',':'))
+h=open('index.html').read()
+h=h.replace('すべて収録した、自分用の英単語アプリ','すべて収録した英単語アプリ')
+note='<p style="margin:0;font-size:12px;color:var(--sub)">慶應義塾大学とは関係のない、個人が作った受験用の学習アプリです。単語の選定は商学部の英語の過去問（1996〜2026年度）の出題回数をもとにしていますが、例文はすべてオリジナルです。学習記録はこの端末のブラウザに保存されます。</p>\n'
+k='<button class="danger" id="reset">'
+assert h.count(k)==1
+h=h.replace(k,note+k)
+open(f'{out}/index.html','w').write(h)
+print(len(w))
