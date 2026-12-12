@@ -11,3 +11,6 @@
   - `gen/*.txt` 意味・例文など（`単語|意味|フレーズ|フレーズ訳|例文|例文訳|関連語|注`、`単語|-` は除外）
   - `build.py` base.json + gen → words.json
   - `patch.py` / `v2.py` / `v2js.py` 明治版 index.html を慶應版に書き換える
+
+## 音声
+単語・例文の音声は [Piper](https://github.com/rhasspy/piper)（音声モデル en-us-lessac-medium）で生成したものです。音声モデルの元データ（Blizzard 2013 / Lessac）は非商用利用に限られるため、この音声は個人の学習用です。
