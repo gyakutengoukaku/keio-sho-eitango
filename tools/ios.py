@@ -36,6 +36,7 @@ document.addEventListener('click',e=>{
   const blob=new Blob([JSON.stringify({app:LS,at:new Date().toISOString(),P,S,ST})],{type:'application/json'});
   const name='keiosho_backup_'+new Date().toISOString().slice(0,10)+'.json';
   const file=new File([blob],name,{type:'application/json'});
+  if(window.claude&&claude.use){claude.use('downloads').then(dl=>{if(dl)return dl.save({filename:name,data:blob}).then(()=>{$('#setMsg').textContent='保存しました。'},()=>{});throw 0}).catch(()=>{$('#setMsg').textContent='この画面ではファイル保存が使えません（クラウドに自動保存されています）。'});return}
   if(navigator.canShare&&navigator.canShare({files:[file]})){navigator.share({files:[file],title:name}).catch(()=>{});return}
   const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);
 });
