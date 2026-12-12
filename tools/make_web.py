@@ -10,5 +10,11 @@ note='<p style="margin:0;font-size:12px;color:var(--sub)">慶應義塾大学と�
 k='<button class="danger" id="reset">'
 assert h.count(k)==1
 h=h.replace(k,note+k)
+h=h.replace('<link rel="apple-touch-icon"','<link rel="manifest" href="manifest.webmanifest">\n<link rel="apple-touch-icon"',1)
+ios='''<div class="grp" id="a2hs" hidden>iPhoneで使うとき<span>Safariの共有ボタン →「ホーム画面に追加」でアプリのように全画面で使えます。ホーム画面から開くと、学習記録がブラウザの自動削除の対象になりにくくなります。音が出ないときは本体の消音スイッチを確認してください。</span></div>\n'''
+h=h.replace('<div class="grp">記録のバックアップ',ios+'<div class="grp">記録のバックアップ',1)
+h=h.replace('</body>','''<script>(function(){var ios=/iP(hone|ad|od)/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1);var sa=navigator.standalone||matchMedia('(display-mode: standalone)').matches;if(ios){document.getElementById('a2hs').hidden=false;if(!sa&&!localStorage.getItem('a2hs_shown')){localStorage.setItem('a2hs_shown','1');setTimeout(function(){try{toast('ホーム画面に追加するとアプリのように使えます')}catch(e){}},1500)}}})();</script>\n</body>''',1)
 open(f'{out}/index.html','w').write(h)
+import shutil
+for f in ('icon-180.png','icon-512.png','manifest.webmanifest'): shutil.copy(f,f'{out}/{f}')
 print(len(w))

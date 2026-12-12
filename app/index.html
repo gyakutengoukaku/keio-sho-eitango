@@ -2,7 +2,15 @@
 <html lang="ja">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#001E62">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="慶應商英単語">
+<meta name="format-detection" content="telephone=no">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" type="image/png" href="icon-180.png">
 <title>慶應商 英単語</title>
 <meta name="claude:search" content="慶應義塾大学商学部の英語過去問31年分に出た英単語をすべて収録した、自分用の英単語アプリ。ホームで学習モードと範囲を選び、日吉から三田へ進むステージ攻略、フラッシュカード、4択テスト、忘却曲線の復習、ミス帳で覚える。慶應のブランドカラーの濃紺・黄・赤と明朝体を使った落ち着いたデザイン。単語帳、間隔反復、ターゲットやmikanのような受験用英単語アプリ。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -330,6 +338,7 @@ button.ng{border-color:var(--C)!important;background:color-mix(in srgb,var(--C) 
 <label>読み上げの速さ<select id="sRate"><option value="0.85">ゆっくり</option><option value="1">ふつう</option><option value="1.15">はやめ</option></select></label>
 <div class="msg" id="setMsg"></div>
 <p id="sync" style="margin:0">データを読み込み中…</p>
+<div class="grp">記録のバックアップ<span>機種変更やブラウザのデータ削除に備えて、学習記録をファイルに保存・復元できます。</span><div class="bkup"><button id="bkOut">ファイルに保存</button><button id="bkIn">ファイルから復元</button></div><input type="file" id="bkFile" accept="application/json,.json" hidden></div>
 <button class="danger" id="reset">学習記録をすべて消す</button>
 </div></div></section>
 </main>
@@ -862,8 +871,27 @@ document.addEventListener('click',e=>{
     missTest2:()=>{const ms=ST.miss.filter(m=>RAW[m.id]).map(m=>m.id),cs=W.filter(w=>st(w.id).r==='C').map(w=>w.id);const ids=shuffle([...new Set([...ms,...cs])]).slice(0,30);if(ids.length)quiz(ids,'miss','苦手つぶし',r=>afterTest(r,'苦手',null));else toast('まだ苦手な語はありません')},
     coachGo:()=>aiFeedback(ST.miss.filter(m=>RAW[m.id]).map(m=>m.id),$('#coachT')),
     missTest:()=>{const ids=ST.miss.filter(m=>RAW[m.id]).slice(0,30).map(m=>m.id);if(ids.length)quiz(ids,'miss','ミス帳テスト',r=>afterTest(r,'ミス帳',null))},
-    reset:()=>{const b=$('#reset');if(b.dataset.c){P={};ST.days={};ST.bins={};ST.g=1;ST.stages={};ST.skip={};ST.miss=[];ST.fb=null;ST.diag=null;for(let i=0;i<40;i++)dirty.add('c'+pad(i));saveMeta();b.textContent='学習記録をすべて消す';delete b.dataset.c;$('#setMsg').textContent='記録を消しました。';render()}else{b.dataset.c=1;b.textContent='本当に消す場合はもう一度押してください'}}};
+    reset:()=>{const b=$('#reset');if(b.dataset.c){P={};ST.days={};ST.bins={};ST.g=1;ST.stages={};ST.skip={};ST.miss=[];ST.fb=null;ST.diag=null;for(let i=0;i<Math.ceil(RAW.length/100);i++)dirty.add('c'+pad(i));saveMeta();b.textContent='学習記録をすべて消す';delete b.dataset.c;$('#setMsg').textContent='記録を消しました。';render()}else{b.dataset.c=1;b.textContent='本当に消す場合はもう一度押してください'}}};
   if(a[t.id])a[t.id]();
+});
+// iPhone: 最初のタップで読み上げを有効化（iOSは操作なしの発話を止めるため）
+(function(){let u=false;const f=()=>{if(u)return;u=true;try{const x=new SpeechSynthesisUtterance(' ');x.volume=0;speechSynthesis.speak(x)}catch(e){}};document.addEventListener('touchend',f,{once:true,passive:true});document.addEventListener('click',f,{once:true})})();
+// 記録のバックアップ
+document.addEventListener('click',e=>{
+  const t=e.target.closest('#bkOut,#bkIn');if(!t)return;
+  if(t.id==='bkIn'){$('#bkFile').click();return}
+  const blob=new Blob([JSON.stringify({app:LS,at:new Date().toISOString(),P,S,ST})],{type:'application/json'});
+  const name='keiosho_backup_'+new Date().toISOString().slice(0,10)+'.json';
+  const file=new File([blob],name,{type:'application/json'});
+  if(navigator.canShare&&navigator.canShare({files:[file]})){navigator.share({files:[file],title:name}).catch(()=>{});return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.appendChild(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},1000);
+});
+document.addEventListener('change',e=>{
+  if(e.target.id!=='bkFile'||!e.target.files[0])return;
+  e.target.files[0].text().then(tx=>{const o=JSON.parse(tx);if(!o||o.app!==LS||!o.P)throw 0;
+    P=o.P;Object.assign(S,o.S||{});Object.assign(ST,o.ST||{});S.mt=Date.now();
+    for(let i=0;i<Math.ceil(RAW.length/100);i++)dirty.add('c'+pad(i));saveMeta();$('#setMsg').textContent='記録を復元しました。';render()})
+  .catch(()=>{$('#setMsg').textContent='このファイルは読み込めませんでした。'});e.target.value='';
 });
 document.addEventListener('keydown',e=>{
   if(!$('#study').classList.contains('on'))return;
@@ -893,5 +921,16 @@ fetch('words.json').then(async r=>{
 }).catch(()=>setSync('単語データを読み込めませんでした。再読み込みしてください'));
 }
 </script>
+<style>
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{-webkit-tap-highlight-color:transparent;overscroll-behavior-y:none;padding-left:env(safe-area-inset-left);padding-right:env(safe-area-inset-right)}
+button,a,label,select{touch-action:manipulation}
+.study{padding-top:env(safe-area-inset-top)}
+header{padding-top:env(safe-area-inset-top)}
+.toast{top:calc(16px + env(safe-area-inset-top))!important}
+.sheet .card{max-height:calc(100dvh - 40px - env(safe-area-inset-top))!important}
+.bkup{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.bkup button{min-height:48px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;font-weight:700;font-size:15px}
+</style>
 </body>
 </html>
