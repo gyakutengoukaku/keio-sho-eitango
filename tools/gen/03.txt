@@ -1,0 +1,306 @@
+predecessor|前任者；前身|one's predecessor|前任者|The new CEO reversed his predecessor's policy.|新CEOは前任者の方針を覆した。|反 successor 後継者|
+prison|刑務所|go to prison|刑務所に入る|He was sent to prison for fraud.|彼は詐欺で刑務所に送られた。|prisoner 名 囚人|
+profitability|収益性|improve profitability|収益性を高める|The firm focused on profitability over growth.|その会社は成長より収益性を重視した。|profitable 形|
+progressive|進歩的な；累進的な|progressive tax|累進課税|A progressive tax takes more from the rich.|累進課税は富裕層からより多く取る。|progress 名 進歩|
+protester|抗議者|anti-war protesters|反戦の抗議者|Protesters gathered outside the factory.|抗議者たちが工場の外に集まった。|protest 動 抗議する|
+quantity|量|in large quantities|大量に|Quality matters more than quantity.|量より質が大切だ。|反 quality 質|
+rationale|根拠；理論的説明|the rationale behind|〜の根拠|The rationale behind the decision was unclear.|その決定の根拠ははっきりしなかった。||
+reconsider|再考する|reconsider a decision|決定を考え直す|The board reconsidered the plan.|取締役会は計画を考え直した。||
+regret|後悔（する）；遺憾|to one's regret|残念なことに|He has no regrets about quitting his job.|彼は仕事を辞めたことを後悔していない。|regrettable 形|regret to do（残念ながら〜する）／regret doing（〜したことを後悔する）
+rejection|拒絶|fear of rejection|拒絶されることへの恐れ|Fear of rejection stops many from starting a business.|拒絶への恐れが多くの人の起業を妨げる。|reject 動|
+seaside|海辺|seaside resort|海辺の行楽地|The seaside town relies on tourism.|その海辺の町は観光に頼っている。||
+severely|厳しく；ひどく|be severely damaged|ひどく損傷する|The economy was severely affected.|経済は深刻な影響を受けた。|severe 形|
+sharpen|研ぐ；鋭くする|sharpen one's skills|技能を磨く|Training sharpens employees' skills.|研修は社員の技能を磨く。|sharp 形|
+specifically|特に；具体的に|more specifically|より具体的に言えば|The program is designed specifically for beginners.|その講座は特に初心者向けに作られている。|specific 形 具体的な|
+spur|拍車をかける；刺激|on the spur of the moment|その場の思いつきで|Low interest rates spurred investment.|低金利が投資に拍車をかけた。||
+steady|着実な；安定した|steady growth|着実な成長|The firm has shown steady growth.|その会社は着実に成長している。|steadily 副|
+stone|石|Stone Age|石器時代|The building is made of stone.|その建物は石造りだ。||
+strategic|戦略的な|strategic planning|戦略的計画|The merger was a strategic decision.|その合併は戦略的な決定だった。|strategy 名 戦略|
+subsequently|その後|subsequently became|その後〜になった|The firm was subsequently sold.|その会社はその後売却された。|subsequent 形 その後の|
+superiority|優越；優位|a sense of superiority|優越感|The firm's technological superiority is clear.|その会社の技術的優位は明らかだ。|superior 形 より優れた|superior to（than ではない）
+supposedly|たぶん；（真偽はともかく）〜とされている|supposedly safe|安全だとされている|The product is supposedly eco-friendly.|その製品は環境に優しいとされている。|suppose 動|
+teenage|10代の|teenage consumers|10代の消費者|Teenage girls drive fashion trends.|10代の少女が流行を作る。|teenager 名|
+telecommunications|電気通信|telecommunications industry|通信業界|The telecommunications industry is highly competitive.|通信業界は競争が激しい。||
+temptation|誘惑|resist temptation|誘惑に抵抗する|Shoppers give in to the temptation to buy more.|買い物客はもっと買いたい誘惑に負ける。|tempt 動 誘惑する|
+terribly|ひどく；とても|terribly sorry|大変申し訳ない|The plan went terribly wrong.|計画はひどくうまくいかなかった。|terrible 形|
+theoretical|理論的な|theoretical framework|理論的枠組み|The idea is purely theoretical.|その考えは純粋に理論上のものだ。|theory 名|
+thoroughly|徹底的に|thoroughly check|徹底的に調べる|The data were thoroughly analyzed.|データは徹底的に分析された。|thorough 形|
+underlie|根底にある|the underlying cause|根本原因|Several factors underlie the decline.|いくつかの要因がその衰退の根底にある。|underlying 形 根本的な|
+uneven|不均一な；でこぼこの|uneven distribution|不均等な分配|Economic growth has been uneven.|経済成長は不均等だった。|反 even|
+unheard|聞いたことのない|unheard of|前代未聞の|Such low prices were unheard of.|そんな安値は前代未聞だった。||
+unproductive|非生産的な|unproductive meetings|非生産的な会議|Long meetings are often unproductive.|長い会議は非生産的なことが多い。|反 productive|
+variation|変化；変動|regional variation|地域差|There is wide variation in prices.|価格には大きなばらつきがある。|vary 動 異なる|
+vice|悪徳；副〜|vice president|副社長|Greed was seen as a vice.|貪欲は悪徳とみなされた。|反 virtue 美徳|
+virtually|事実上；ほとんど|virtually impossible|事実上不可能な|Virtually everyone owns a smartphone.|ほとんど全員がスマホを持っている。|virtual 形 事実上の；仮想の|
+whatsoever|少しも（〜ない）|no ... whatsoever|まったく〜ない|There is no evidence whatsoever.|証拠はまったくない。|否定の強調|
+worthless|価値のない|worthless paper|紙くず|The shares became worthless.|その株は紙くずになった。|worth 形 価値がある|
+abstract|抽象的な；要旨|abstract concept|抽象的な概念|Money is an abstract concept.|お金は抽象的な概念だ。|反 concrete 具体的な|
+affirm|断言する；支持する|affirm that|〜と断言する|The court affirmed the decision.|裁判所はその判断を支持した。|affirmative 形 肯定の|
+bubble|泡；バブル|economic bubble|バブル経済|The housing bubble burst in 2008.|住宅バブルは2008年にはじけた。||
+burst|破裂（する）；突然〜し出す|burst into tears|わっと泣き出す|The bubble finally burst.|バブルはついにはじけた。|burst-burst-burst|
+conjure|（魔法のように）呼び起こす|conjure up|思い起こさせる|The brand conjures up images of luxury.|そのブランドはぜいたくなイメージを呼び起こす。||
+convincing|説得力のある|a convincing argument|説得力のある議論|The author gives a convincing argument.|著者は説得力のある議論をしている。|convince 動 納得させる|
+cultivate|耕す；育む|cultivate relationships|関係を築く|Companies cultivate loyal customers.|企業は忠実な顧客を育てる。|cultivation 名|
+endorse|支持する；推奨する|endorse a product|製品を推奨する|Celebrities are paid to endorse products.|有名人は製品を推奨して報酬を受ける。|endorsement 名|
+frighten|怖がらせる|be frightened of|〜を怖がる|The news frightened investors.|そのニュースは投資家をおびえさせた。|fright 名|
+intrude|押し入る；侵害する|intrude on|〜を侵害する|Ads intrude on our privacy.|広告は私たちのプライバシーを侵害する。|intrusion 名|
+memorize|暗記する|memorize words|単語を暗記する|Students memorize vocabulary for exams.|学生は試験のために単語を暗記する。|memory 名|
+notable|注目に値する|a notable exception|注目すべき例外|There are notable exceptions to the rule.|その規則には注目すべき例外がある。|notably 副 特に|
+outweigh|〜より重要である；上回る|outweigh the costs|費用を上回る|The benefits outweigh the risks.|利益がリスクを上回る。||
+pioneer|先駆者；開拓する|pioneer a new market|新市場を開拓する|The firm pioneered online banking.|その会社はネットバンキングの先駆けとなった。||
+redistribute|再分配する|redistribute wealth|富を再分配する|Taxes redistribute income.|税は所得を再分配する。|redistribution 名|
+safeguard|保護する；保護策|safeguard against|〜に対する保護策|Laws safeguard consumers' rights.|法律は消費者の権利を守る。||
+senior|年上の；上級の；高齢者|senior citizens|高齢者|She was promoted to a senior position.|彼女は上級職に昇進した。|反 junior；senior to 〜より年上の|senior to（than ではない）
+shallow|浅い；浅はかな|shallow thinking|浅はかな考え|The analysis was shallow.|その分析は浅かった。|反 deep|
+shout|叫び；叫ぶ|shout at|〜に怒鳴る|We heard a shout from the street.|通りから叫び声が聞こえた。||
+supplement|補う；補足|supplement one's income|収入を補う|Many people supplement their income with side jobs.|多くの人が副業で収入を補っている。|supplementary 形|
+surplus|余剰；黒字|trade surplus|貿易黒字|Japan had a large trade surplus.|日本は大きな貿易黒字を抱えていた。|反 deficit 赤字|
+tap|蛇口；軽くたたく；利用する|tap into|〜を利用する|The firm tapped into a new market.|その会社は新市場を開拓した。||tap into（資源・市場を活用する）
+thrill|ぞくぞくさせる；スリル|be thrilled to do|〜してわくわくする|Shoppers are thrilled by bargains.|買い物客は掘り出し物にわくわくする。|thrilling 形|
+undergraduate|学部生（の）|undergraduate students|学部生|Undergraduate students must take English.|学部生は英語を履修しなければならない。|graduate 名 卒業生；大学院生|
+visionary|先見の明のある人|a visionary leader|先見性のある指導者|Steve Jobs was seen as a visionary.|スティーブ・ジョブズは先見の明のある人物とみなされた。|vision 名|
+wire|針金；電線；送金する|wire money|送金する|He wired money to his family.|彼は家族に送金した。|wireless 形 無線の|
+withhold|差し控える；保留する|withhold information|情報を隠す|The firm withheld key information from investors.|その会社は投資家に重要な情報を隠した。|withhold-withheld-withheld|
+witness|目撃する；目撃者|witness a change|変化を目の当たりにする|We are witnessing a revolution in retail.|私たちは小売業の革命を目の当たりにしている。||
+divine|神の；神聖な|divine right|王権神授|Kings once claimed a divine right to rule.|王はかつて神から授かった統治権を主張した。||
+lest|〜しないように|lest S (should) V|〜しないように|Save money lest you need it later.|後で必要になるといけないから貯金しなさい。|= for fear that|lest の後は should＋原形 または原形
+mine|鉱山；私のもの|coal mine|炭鉱|The town grew up around a coal mine.|その町は炭鉱を中心に発展した。|miner 名 鉱夫|
+absurd|ばかげた|an absurd idea|ばかげた考え|It is absurd to pay so much for water.|水にそれほど払うのはばかげている。||
+accountable|責任がある|be held accountable for|〜の責任を問われる|Managers must be held accountable for losses.|管理者は損失の責任を問われるべきだ。|accountability 名 説明責任|
+acquisition|獲得；買収|mergers and acquisitions|合併・買収（M&A）|The acquisition made the firm a market leader.|その買収で会社は市場の首位になった。|acquire 動 獲得する|language acquisition（言語習得）
+adaptable|適応できる|adaptable to change|変化に適応できる|Workers must be adaptable.|労働者は適応力がなければならない。|adapt 動|
+analogy|類推；たとえ|by analogy|類推によって|The author draws an analogy between the brain and a computer.|著者は脳とコンピューターをたとえている。||
+annually|毎年；年1回|twice annually|年2回|The report is published annually.|その報告書は毎年発行される。|annual 形 年1回の|
+archaeological|考古学の|archaeological site|遺跡|Archaeological evidence shows early trade.|考古学的証拠は初期の交易を示している。|archaeology 名|
+assemble|組み立てる；集まる|assemble cars|車を組み立てる|The cars are assembled in Mexico.|その車はメキシコで組み立てられる。|assembly 名|
+banana|バナナ|banana republic|バナナ共和国（政情不安な小国）|Bananas are one of the most traded fruits.|バナナは最も取引される果物の一つだ。||
+banker|銀行家|investment banker|投資銀行家|Bankers were blamed for the crisis.|銀行家が危機の責任を問われた。||
+bean|豆|coffee beans|コーヒー豆|Brazil exports coffee beans.|ブラジルはコーヒー豆を輸出する。|spill the beans 秘密を漏らす|
+billionaire|億万長者|tech billionaire|IT長者|The number of billionaires has grown.|億万長者の数が増えた。||
+breath|呼吸；息|take a deep breath|深呼吸する|Take a deep breath before the exam.|試験の前に深呼吸しなさい。|breathe 動 呼吸する|breath（名）と breathe（動）の区別
+brick|れんが|bricks and mortar|実店舗の|Bricks-and-mortar stores compete with online shops.|実店舗はネット店と競争している。||
+brilliance|輝き；才気|technical brilliance|技術的なすばらしさ|Her brilliance impressed investors.|彼女の才気は投資家を感心させた。|brilliant 形|
+button|ボタン|push a button|ボタンを押す|You can order food at the push of a button.|ボタンひとつで食べ物を注文できる。||
+captain|船長；主将|team captain|チームの主将|The captain led the team to victory.|主将がチームを勝利に導いた。||
+childlike|子どものような（無邪気な）|childlike curiosity|子どものような好奇心|Great inventors keep a childlike curiosity.|偉大な発明家は子どものような好奇心を持ち続ける。|childish 形 子どもっぽい（悪い意味）|childlike（良い意味）と childish（悪い意味）
+circuit|回路；巡回|electric circuit|電気回路|The chip contains millions of circuits.|そのチップには何百万もの回路がある。||
+cliff|がけ|fiscal cliff|財政の崖|The car fell off a cliff.|車はがけから落ちた。||
+cohesion|結束|social cohesion|社会的結束|Inequality weakens social cohesion.|格差は社会の結束を弱める。|cohesive 形|
+compass|羅針盤；範囲|moral compass|道徳的指針|The company lost its moral compass.|その会社は道徳的な指針を失った。||
+conception|概念；考え；受胎|a clear conception of|〜の明確な考え|People have different conceptions of success.|人によって成功の考え方は異なる。|conceive 動 考え出す；concept 名|
+council|議会；評議会|city council|市議会|The city council approved the plan.|市議会はその計画を承認した。||counsel（助言）と区別
+crust|（パンの）皮；地殻|the earth's crust|地殻|The pizza has a thin crust.|そのピザは生地が薄い。||
+curb|抑制する；縁石|curb inflation|インフレを抑える|The bank raised rates to curb inflation.|中央銀行はインフレを抑えるために利上げした。|= restrain|
+demographic|人口統計の；（ある）層|demographic change|人口動態の変化|Demographic change affects the labor market.|人口構成の変化は労働市場に影響する。|demography 名|
+designer|デザイナー|fashion designer|ファッションデザイナー|Designers shape what we buy.|デザイナーが私たちの買う物を形作る。||
+devastation|荒廃；壊滅|cause devastation|壊滅的な被害をもたらす|The war left devastation everywhere.|戦争はいたる所に荒廃を残した。|devastate 動；devastating 形|
+diffusion|普及；拡散|the diffusion of technology|技術の普及|The diffusion of the internet was rapid.|インターネットの普及は急速だった。|diffuse 動|
+disciplinary|規律の；懲戒の|disciplinary action|懲戒処分|He faced disciplinary action.|彼は懲戒処分を受けた。|discipline 名|
+diversify|多様化する|diversify risk|リスクを分散する|The firm diversified into new businesses.|その会社は新事業に多角化した。|diversification 名|
+driving|運転；推進する|driving force|原動力|Technology is the driving force of growth.|技術は成長の原動力だ。||
+emitter|排出者|carbon emitter|二酸化炭素の排出国|China is the largest carbon emitter.|中国は最大の二酸化炭素排出国だ。|emit 動 出す；emission 名|
+endless|終わりのない|endless possibilities|無限の可能性|The internet offers endless choices.|インターネットは無限の選択肢を提供する。||
+equation|方程式；同一視|the equation of A with B|AとBの同一視|Happiness is not a simple equation.|幸福は単純な方程式ではない。|equate 動 同一視する|
+explicitly|明白に|explicitly state|明言する|The contract explicitly bans resale.|契約は転売を明確に禁じている。|反 implicitly 暗に；explicit 形|
+footprint|足跡|carbon footprint|二酸化炭素排出量|Firms try to reduce their carbon footprint.|企業は二酸化炭素排出量を減らそうとしている。||
+gasp|息をのむ；あえぐ|gasp for breath|あえぐ|Investors gasped at the losses.|投資家は損失に息をのんだ。||
+geographical|地理的な|geographical location|地理的位置|Japan's geographical position shapes its trade.|日本の地理的位置が貿易を形作っている。|geography 名|
+glue|接着剤；くっつける|be glued to|〜にくぎ付けである|People are glued to their screens.|人々は画面にくぎ付けだ。||
+grader|〜年生；採点者|a fifth grader|5年生|Even third graders use tablets in class.|3年生でさえ授業でタブレットを使う。|grade 名 学年|
+greedy|貪欲な|greedy bankers|強欲な銀行家|Greedy investors caused the bubble.|貪欲な投資家がバブルを生んだ。|greed 名 貪欲|
+ideology|イデオロギー|political ideology|政治的イデオロギー|Ideology often shapes economic policy.|イデオロギーはしばしば経済政策を左右する。|ideological 形|
+imbalance|不均衡|trade imbalance|貿易不均衡|The trade imbalance caused tension.|貿易不均衡が緊張を生んだ。||
+inaccurate|不正確な|inaccurate information|不正確な情報|The report was based on inaccurate data.|その報告は不正確なデータに基づいていた。|反 accurate|
+inclined|傾向がある；〜したい|be inclined to do|〜しがちである|People are inclined to trust experts.|人は専門家を信頼しがちだ。|inclination 名|
+incomplete|不完全な|incomplete information|不完全な情報|Buyers often act on incomplete information.|買い手はしばしば不完全な情報で行動する。||
+injure|けがをさせる；傷つける|be injured in|〜でけがをする|Two workers were injured in the accident.|その事故で2人の労働者がけがをした。|injury 名|
+insecurity|不安；不安定|job insecurity|雇用の不安定|Job insecurity is growing among young people.|若者の間で雇用不安が高まっている。|secure 形|
+intentional|意図的な|intentional or accidental|故意か偶然か|The error was not intentional.|その誤りは故意ではなかった。|intention 名|
+invisible|目に見えない|the invisible hand|見えざる手|Adam Smith spoke of the invisible hand of the market.|アダム・スミスは市場の見えざる手について語った。|反 visible|
+knock|たたく；ノック|knock on the door|ドアをノックする|Opportunity knocks only once.|好機は一度しか訪れない。||
+lawmaker|立法者；議員|US lawmakers|米議会議員|Lawmakers passed a new tax law.|議員たちは新しい税法を可決した。||
+lifelong|生涯の|lifelong learning|生涯学習|Lifelong learning is essential in a changing economy.|変化する経済では生涯学習が不可欠だ。||
+mentor|指導者；助言者|act as a mentor|指導役を務める|A good mentor helps young workers grow.|よい指導者は若い社員の成長を助ける。||
+milk|牛乳；搾り取る|milk the market|市場から搾り取る|Milk prices have risen.|牛乳の価格が上がった。||
+misguided|誤った|misguided policy|見当違いの政策|The plan was well-meant but misguided.|その計画は善意だが見当違いだった。||
+misleading|誤解を招く|misleading advertising|誤解を招く広告|The ad was banned as misleading.|その広告は誤解を招くとして禁止された。|mislead 動|
+port|港|port city|港町|Yokohama grew as a port city.|横浜は港町として発展した。||
+pour|注ぐ；殺到する|pour into|〜に流れ込む|Money poured into tech stocks.|資金がハイテク株に流れ込んだ。||
+presentation|発表；提示|give a presentation|発表する|She gave a presentation to investors.|彼女は投資家に発表をした。|present 動 提示する|
+prevention|予防；防止|crime prevention|防犯|Prevention is better than cure.|予防は治療に勝る。|prevent 動|
+propaganda|宣伝；プロパガンダ|political propaganda|政治宣伝|The war was supported by propaganda.|その戦争はプロパガンダによって支えられた。||
+rebuild|再建する|rebuild the economy|経済を立て直す|The country rebuilt its economy after the war.|その国は戦後経済を再建した。||
+reconciliation|和解；調和|national reconciliation|国民の和解|Reconciliation between the two firms took years.|2社の和解には何年もかかった。|reconcile 動|
+reluctantly|しぶしぶ|reluctantly agree|しぶしぶ同意する|The union reluctantly accepted the deal.|組合はしぶしぶその合意を受け入れた。|reluctant 形|
+scary|怖い|a scary thought|恐ろしい考え|Losing your job is scary.|職を失うのは怖いことだ。|scare 動|
+secretary|秘書；長官|Secretary of State|国務長官|The secretary arranged the meeting.|秘書が会議を手配した。||
+sensation|感覚；大評判|create a sensation|センセーションを巻き起こす|The new phone caused a sensation.|新しい電話は大評判になった。|sensational 形|
+sincere|誠実な；心からの|sincere apology|心からの謝罪|The firm issued a sincere apology.|その会社は心からの謝罪を発表した。|sincerely 副；sincerity 名|
+skepticism|懐疑心|healthy skepticism|健全な懐疑心|Investors view the plan with skepticism.|投資家はその計画を疑いの目で見ている。|skeptical 形|
+soy|大豆|soy sauce|しょうゆ|Soy is a key crop in Brazil.|大豆はブラジルの主要作物だ。|= soybean|
+statistical|統計の|statistical data|統計データ|There is no statistical evidence for that claim.|その主張には統計的根拠がない。|statistics 名 統計|
+string|ひも；一続き|a string of|一連の|The firm faced a string of scandals.|その会社は相次ぐ不祥事に直面した。|no strings attached 無条件で|
+tailor|仕立て屋；合わせる|tailor A to B|AをBに合わせる|Ads are tailored to each user.|広告は利用者ごとに合わせて作られる。|tailor-made 形 オーダーメイドの|
+taxi|タクシー|take a taxi|タクシーに乗る|Ride-sharing apps compete with taxis.|配車アプリはタクシーと競合している。||
+thrifty|倹約な|thrifty shoppers|倹約家の買い物客|Thrifty consumers look for discounts.|倹約家の消費者は割引を探す。|thrift 名 倹約|
+tourism|観光（業）|tourism industry|観光業|Tourism is vital to the local economy.|観光は地域経済に不可欠だ。|tourist 名 観光客|
+treasure|宝；大切にする|national treasure|国宝|The temple is a national treasure.|その寺は国宝だ。||
+turning|曲がり角；転換|turning point|転換点|The invention was a turning point in history.|その発明は歴史の転換点だった。||
+unlimited|無制限の|unlimited data|データ無制限|The plan offers unlimited calls.|そのプランは通話無制限だ。||
+volcanic|火山の|volcanic eruption|火山の噴火|Japan has many volcanic islands.|日本には多くの火山島がある。|volcano 名|
+weekly|毎週の；週刊誌|weekly magazine|週刊誌|The store holds weekly sales.|その店は毎週セールを行う。||
+wholesome|健全な；健康によい|wholesome food|健康によい食べ物|Parents want wholesome entertainment.|親は健全な娯楽を望む。||
+wishful|願望の|wishful thinking|希望的観測|That idea is just wishful thinking.|その考えは希望的観測にすぎない。||
+yellow|黄色の|yellow card|イエローカード|Yellow taxis are a symbol of New York.|黄色いタクシーはニューヨークの象徴だ。||
+algorithm|アルゴリズム|search algorithm|検索アルゴリズム|Algorithms decide what we see online.|アルゴリズムがネットで私たちが見るものを決める。|algorithmic 形|
+bid|入札（する）；試み|in a bid to do|〜しようとして|The firm cut prices in a bid to win customers.|その会社は客を獲得しようと値下げした。||
+bore|退屈させる|be bored with|〜に飽きる|Long speeches bore the audience.|長いスピーチは聴衆を退屈させる。|boring 形 退屈な；bored 形 退屈した|boring（物）と bored（人）の区別
+distrust|不信（感）|distrust of|〜への不信|Public distrust of banks grew.|銀行に対する世間の不信が強まった。|= mistrust|
+flavor|風味；味わい|add flavor to|〜に風味を加える|The café offers many coffee flavors.|そのカフェは多くの風味のコーヒーを出す。|英 flavour|
+instant|瞬間；即時の|instant noodles|インスタント麺|Instant noodles were invented in Japan.|インスタントラーメンは日本で発明された。|instantly 副|
+staple|主要な；主食|staple food|主食|Rice is a staple food in Asia.|米はアジアの主食だ。||
+blur|ぼやけさせる；境界をあいまいにする|blur the line between|〜の境界をあいまいにする|Smartphones blur the line between work and leisure.|スマホは仕事と余暇の境をあいまいにする。||
+contentment|満足|a sense of contentment|満足感|Money does not guarantee contentment.|お金が満足を保証するわけではない。|content 形 満足して|
+curse|のろい；ののしる|a blessing and a curse|恩恵でもあり災いでもある|Oil can be a curse for poor countries.|石油は貧しい国にとって災いになりうる。||resource curse（資源の呪い）
+pessimistic|悲観的な|be pessimistic about|〜について悲観的だ|Consumers are pessimistic about the economy.|消費者は景気に悲観的だ。|反 optimistic|
+pro|賛成の；プロ|pros and cons|賛否両論；長所と短所|Consider the pros and cons of working from home.|在宅勤務の長所と短所を考えよう。||
+rose|バラ|rose-colored glasses|楽観的な見方|Roses are sold widely on Valentine's Day.|バレンタインデーにはバラが大量に売れる。||rise の過去形と同形
+silence|黙らせる；沈黙|in silence|黙って|Critics were silenced by the results.|結果によって批判者たちは黙った。|silent 形|
+wrap|包む|wrap up|まとめる；終える|Let's wrap up the meeting.|会議をまとめよう。||
+aggregate|総計の；総計|aggregate demand|総需要|Aggregate demand fell during the recession.|不況の間に総需要が落ちた。||
+accountant|会計士|certified public accountant|公認会計士|The accountant checked the books.|会計士が帳簿を調べた。|account 名 勘定；会計|
+accounting|会計|accounting firm|会計事務所|She works for an accounting firm.|彼女は会計事務所で働いている。|商学部の主要分野（会計学）|
+accumulation|蓄積|capital accumulation|資本蓄積|Capital accumulation drives growth.|資本蓄積が成長を推進する。|accumulate 動|
+ache|痛み；痛む|headache|頭痛|My back aches after a long day.|長い一日の後は背中が痛む。||
+acute|鋭い；深刻な；急性の|acute shortage|深刻な不足|There is an acute shortage of nurses.|看護師が深刻に不足している。|反 chronic 慢性の|
+adaptability|適応力|adaptability to change|変化への適応力|Adaptability is valued by employers.|雇用主は適応力を重視する。|adapt 動|
+admiration|称賛|express admiration for|〜を称賛する|She has great admiration for her mentor.|彼女は指導者を深く尊敬している。|admire 動|
+affluent|裕福な|affluent society|豊かな社会|Affluent consumers buy luxury goods.|裕福な消費者は高級品を買う。|affluence 名|
+aftermath|余波；直後の時期|in the aftermath of|〜の直後に|In the aftermath of the crisis, banks cut lending.|危機の余波で銀行は融資を減らした。||
+afterward|その後|shortly afterward|その後まもなく|He left the company and started his own afterward.|彼は会社を辞め、その後自分の会社を始めた。|= afterwards|
+agenda|議題；計画|on the agenda|議題に上がって|Climate change is high on the agenda.|気候変動は重要議題だ。||hidden agenda（隠れた意図）
+aggressively|攻撃的に；積極的に|aggressively expand|積極的に拡大する|The firm aggressively expanded overseas.|その会社は積極的に海外展開した。|aggressive 形|
+agriculture|農業|modern agriculture|近代農業|Agriculture employs few people in Japan.|日本では農業の就業者は少ない。|agricultural 形|
+albeit|〜ではあるが|albeit slowly|ゆっくりではあるが|The economy is recovering, albeit slowly.|経済はゆっくりとではあるが回復している。|= although|
+allege|（証拠なしに）主張する|allegedly 副 伝えられるところでは|申し立てによれば|Critics allege that the firm hid losses.|批判者は会社が損失を隠したと主張している。|allegation 名 申し立て|
+amazed|驚いた|be amazed at|〜に驚く|Visitors are amazed at the city's growth.|訪問者は都市の成長に驚く。|amazing 形 驚くべき|
+amusing|おもしろい|an amusing story|おもしろい話|The ad was amusing but forgettable.|その広告はおもしろいがすぐ忘れられた。|amuse 動|
+analyse|分析する（英）|analyse data|データを分析する|We need to analyse the results carefully.|結果を注意深く分析する必要がある。|米 analyze；analysis 名|
+ape|類人猿；まねる|great apes|大型類人猿|Apes can learn simple signs.|類人猿は簡単なサインを覚えられる。||
+appointment|約束；予約；任命|make an appointment|予約をする|I have an appointment with a client.|顧客と会う約束がある。|appoint 動|
+approachable|近づきやすい；親しみやすい|an approachable boss|話しかけやすい上司|Approachable managers build trust.|話しかけやすい管理職は信頼を築く。||
+appropriately|適切に|dress appropriately|ふさわしい服装をする|Data must be handled appropriately.|データは適切に扱われなければならない。|appropriate 形|
+architect|建築家；立案者|the architect of the plan|計画の立案者|He was the architect of the reform.|彼が改革の立案者だった。|architecture 名|
+aspire|熱望する|aspire to|〜を目指す|Many students aspire to work abroad.|多くの学生が海外で働くことを目指している。|aspiration 名|
+aura|雰囲気；オーラ|an aura of|〜の雰囲気|The brand has an aura of luxury.|そのブランドには高級感が漂う。||
+avoidable|避けられる|avoidable mistakes|避けられたミス|Most accidents are avoidable.|ほとんどの事故は避けられる。|反 unavoidable|
+backbone|背骨；中枢|the backbone of the economy|経済の屋台骨|Small firms are the backbone of the economy.|中小企業は経済の屋台骨だ。||
+basketball|バスケットボール|play basketball|バスケをする|Basketball is popular in the Philippines.|フィリピンではバスケが人気だ。||
+beforehand|前もって|tell ... beforehand|前もって伝える|Book your tickets beforehand.|前もってチケットを予約しなさい。|= in advance|
+birthday|誕生日|birthday present|誕生日プレゼント|Stores use birthdays to send coupons.|店は誕生日を使ってクーポンを送る。||
+bizarre|奇妙な|a bizarre idea|奇妙な考え|The ad was bizarre but effective.|その広告は奇妙だが効果的だった。||
+brave|勇敢な|a brave decision|勇気ある決断|It was a brave decision to quit.|辞めるのは勇気ある決断だった。|bravery 名|
+brutal|残忍な；厳しい|brutal competition|熾烈な競争|The market is brutal for newcomers.|新参者にとってその市場は過酷だ。||
+bug|虫；（プログラムの）不具合|fix a bug|不具合を直す|A software bug caused the system failure.|ソフトの不具合がシステム障害を起こした。||
+bulk|大部分；大量|in bulk|大量に|Restaurants buy food in bulk.|飲食店は食材を大量に買う。|the bulk of 〜の大部分|
+bully|いじめる；いじめっ子|be bullied at work|職場でいじめられる|Workers should not be bullied by bosses.|労働者が上司にいじめられてはならない。|bullying 名|
+bury|埋める|bury oneself in|〜に没頭する|The treasure was buried long ago.|その宝は昔に埋められた。|burial 名 埋葬|
+cabinet|内閣；戸棚|cabinet minister|閣僚|The cabinet approved the budget.|内閣は予算を承認した。||
+cafe|喫茶店；カフェ|internet cafe|ネットカフェ|The cafe is popular with students.|そのカフェは学生に人気がある。||
+catastrophe|大災害；破局|environmental catastrophe|環境の大惨事|The war was a catastrophe for the economy.|戦争は経済にとって破局だった。|catastrophic 形|
+caution|警告する；用心|with caution|慎重に|Experts caution against investing too much.|専門家は過大な投資を戒めている。|cautious 形|
+charitable|慈善の|charitable organization|慈善団体|The firm donates to charitable causes.|その会社は慈善事業に寄付している。|charity 名 慈善|
+cheerfully|快活に|cheerfully agree|快く同意する|The staff cheerfully greeted customers.|店員は明るく客を迎えた。|cheerful 形|
+civilian|民間人；民間の|civilian casualties|民間人の死傷者|Civilians suffered most in the war.|戦争で最も苦しんだのは民間人だった。||
+civilized|文明化した；洗練された|civilized society|文明社会|A civilized society protects the weak.|文明社会は弱者を守る。|civilization 名|
+cleaner|清掃員；洗剤|office cleaner|オフィスの清掃員|Cleaners are often low-paid.|清掃員は低賃金のことが多い。||
+client|顧客；依頼人|client base|顧客基盤|The firm has many overseas clients.|その会社には海外の顧客が多い。|customer（店の客）との違い：client は専門サービスの顧客|
+cockpit|操縦室|in the cockpit|操縦室で|The pilot sat in the cockpit.|パイロットは操縦室に座った。||
+colonize|植民地化する|colonize Africa|アフリカを植民地化する|European powers colonized much of Asia.|ヨーロッパ列強はアジアの多くを植民地化した。|colony 名|
+comic|喜劇の；漫画|comic book|漫画本|Comic books are a big business.|漫画本は大きなビジネスだ。|comical 形|
+commission|委員会；手数料；依頼する|on commission|歩合制で|Salespeople often work on commission.|販売員はしばしば歩合制で働く。||
+commonplace|ありふれた|become commonplace|当たり前になる|Online shopping has become commonplace.|ネット通販は当たり前になった。||
+compelling|説得力のある；抗しがたい|compelling evidence|説得力のある証拠|There is compelling evidence that ads work.|広告に効果があるという説得力のある証拠がある。|compel 動 強いる|
+completion|完成；完了|on completion of|〜の完了時に|Payment is due on completion of the work.|支払いは作業完了時に行われる。|complete 動|
+comprise|〜から成る；構成する|be comprised of|〜から成る|The board comprises ten members.|取締役会は10人から成る。|= consist of|comprise は of なしで使う（正式）
+conceal|隠す|conceal the truth|真実を隠す|The firm concealed its losses.|その会社は損失を隠した。|= hide|
+concert|演奏会；協調|in concert with|〜と協調して|Countries acted in concert to fight the crisis.|各国は危機に協調して対応した。||
+conformity|順応；一致|in conformity with|〜に従って|Japanese society is said to value conformity.|日本社会は同調を重んじると言われる。|conform 動|
+conform|従う；順応する|conform to|〜に従う|Products must conform to safety standards.|製品は安全基準に適合しなければならない。|conformity 名|
+conjunction|結合；接続詞|in conjunction with|〜と共同で|The event was held in conjunction with the city.|その催しは市と共同で開かれた。||
+conquest|征服|the Norman Conquest|ノルマン人の征服|The conquest of new markets is the firm's goal.|新市場の制覇がその会社の目標だ。|conquer 動|
+consciously|意識的に|consciously choose|意識して選ぶ|We rarely consciously decide what to buy.|何を買うかを意識的に決めることはまれだ。|conscious 形|
+consolidate|強化する；統合する|consolidate one's position|地位を固める|The firm consolidated its lead in the market.|その会社は市場での首位を固めた。|consolidation 名|
+constitute|構成する；〜とみなされる|constitute a majority|過半数を占める|Women constitute half of the workforce.|女性が労働力の半分を占める。|constitution 名 憲法；構成|
+constructive|建設的な|constructive criticism|建設的な批判|Managers should give constructive feedback.|管理職は建設的な意見を言うべきだ。|反 destructive|
+consumerism|消費主義|critics of consumerism|消費主義の批判者|Consumerism encourages people to buy more.|消費主義は人々にもっと買うよう促す。|consumer 名|
+container|容器；コンテナ|shipping container|輸送用コンテナ|The shipping container transformed global trade.|輸送用コンテナが世界貿易を一変させた。|contain 動|
+contaminate|汚染する|contaminated water|汚染水|Chemicals contaminated the river.|化学物質が川を汚染した。|contamination 名|
+continuously|絶えず|continuously improve|絶えず改善する|The factory runs continuously.|その工場は休みなく稼働している。||
+correspondence|一致；文通|correspondence between|〜の間の一致|There is a close correspondence between price and quality.|価格と品質はよく一致している。|correspond 動|
+correspond|一致する；文通する|correspond to|〜に相当する|The figure corresponds to 10% of GDP.|その数字はGDPの10％に相当する。||correspond with（一致する／文通する）、to（相当する）
+corrosion|腐食|resistant to corrosion|腐食に強い|Salt water causes corrosion.|塩水は腐食を起こす。|corrode 動|
+counterargument|反論|present a counterargument|反論を示す|The author then presents a counterargument.|筆者は次に反論を提示する。||評論文の構成：主張→反論→再反論
+courage|勇気|have the courage to do|〜する勇気がある|It takes courage to start a business.|起業には勇気がいる。|courageous 形；encourage 動|
+criterion|基準|selection criteria|選考基準|Price is the main criterion for many shoppers.|多くの買い物客にとって価格が主な基準だ。|複数 criteria|
+crucially|決定的に|crucially important|極めて重要な|Crucially, the firm kept its customers.|決定的に重要なことに、その会社は顧客を失わなかった。|crucial 形|
+crush|押しつぶす；粉砕する|crush the competition|競争相手を圧倒する|Low prices crushed small shops.|安値が小さな店をつぶした。||
+cultivation|耕作；育成|rice cultivation|稲作|Rice cultivation spread across Asia.|稲作はアジア中に広がった。|cultivate 動|
+curriculum|教育課程|school curriculum|学校のカリキュラム|Programming is now in the curriculum.|プログラミングが今やカリキュラムに入っている。|複数 curricula|
+cynical|皮肉な；冷笑的な|cynical about|〜に冷笑的な|Many voters are cynical about politics.|多くの有権者が政治に冷めている。|cynicism 名|
+damaging|有害な|damaging effects|有害な影響|The scandal was damaging to the brand.|その不祥事はブランドに打撃を与えた。|damage 動|
+deadly|致命的な|deadly disease|命にかかわる病気|The virus proved deadly.|そのウイルスは致命的だとわかった。||
+dedicated|献身的な；専用の|dedicated staff|献身的なスタッフ|The firm has a dedicated team for AI.|その会社にはAI専門のチームがある。|dedicate 動|
+dedicate|捧げる|dedicate oneself to|〜に専念する|She dedicated her life to education.|彼女は生涯を教育に捧げた。|dedication 名|
+dedication|献身|dedication to|〜への献身|His dedication to customers was admired.|顧客への彼の献身は称賛された。||
+deem|みなす|deem A (to be) B|AをBとみなす|The product was deemed unsafe.|その製品は安全でないとみなされた。|= consider|
+deficit|赤字；不足|budget deficit|財政赤字|The government has a large budget deficit.|政府は巨額の財政赤字を抱えている。|反 surplus 黒字|
+defy|逆らう；拒む|defy description|言葉では言い表せない|The firm defied expectations.|その会社は予想を覆した。|defiance 名|
+deliberately|故意に；慎重に|deliberately mislead|意図的に誤解させる|The firm deliberately hid the facts.|その会社は事実を故意に隠した。|deliberate 形|
+depiction|描写|a depiction of|〜の描写|The film's depiction of Wall Street is harsh.|その映画のウォール街の描き方は辛辣だ。|depict 動|
+deport|国外追放する|be deported|強制送還される|Illegal workers were deported.|不法就労者は強制送還された。|deportation 名|
+descendant|子孫|direct descendant|直系の子孫|He is a descendant of a merchant family.|彼は商家の子孫だ。|反 ancestor 祖先|
+destine|運命づける|be destined to do|〜する運命にある|The plan was destined to fail.|その計画は失敗する運命にあった。|destiny 名|
+devotion|献身；愛情|devotion to|〜への献身|Her devotion to the company was clear.|会社への彼女の献身は明らかだった。|devote 動|
+dial|ダイヤル（する）|dial a number|電話番号を回す|Dial 110 in an emergency.|緊急時は110番に電話しなさい。||
+dictate|命令する；書き取らせる|dictate terms|条件を押しつける|Big buyers dictate prices to suppliers.|大口の買い手が仕入れ先に価格を押しつける。|dictator 名 独裁者|
+dictionary|辞書|look up in a dictionary|辞書で調べる|Look up the word in a dictionary.|その語を辞書で調べなさい。||
+discomfort|不快|feel discomfort|不快を感じる|Change often causes discomfort.|変化はしばしば不快感を生む。||
+disposal|処分；自由に使えること|at one's disposal|〜の自由に使える|Waste disposal is costly.|廃棄物の処理は費用がかかる。|dispose 動 処分する|at one's disposal（自由に使える）
+disrupt|混乱させる；破壊する|disrupt an industry|業界を一変させる|Uber disrupted the taxi industry.|ウーバーはタクシー業界を一変させた。|disruption 名；disruptive 形|
+dissolve|溶かす；解散する|dissolve a company|会社を解散する|The partnership was dissolved.|その共同事業は解消された。||
+distinctly|はっきりと|distinctly different|はっきり異なる|The two products are distinctly different.|2つの製品ははっきり異なる。|distinct 形|
+doctrine|教義；主義|economic doctrine|経済学説|Free-market doctrine dominated the 1980s.|自由市場主義が1980年代を支配した。||
+downtown|中心街（で）|downtown area|中心街|Downtown stores lost customers to malls.|中心街の店はモールに客を奪われた。||
+dwindle|徐々に減る|dwindling population|減少する人口|The village's population dwindled.|村の人口は徐々に減った。|= decline|
+eagerness|熱心さ|eagerness to learn|学ぶ意欲|Employers value eagerness to learn.|雇用主は学ぶ意欲を重視する。|eager 形|
+economize|節約する|economize on|〜を節約する|Families economize on food.|家庭は食費を節約する。|economy 名|
+elbow|ひじ；押しのける|elbow room|ゆとり|He elbowed his way through the crowd.|彼は人混みをかき分けて進んだ。||
+empty|空の；むなしい|empty promises|空約束|Many stores stand empty.|多くの店が空き店舗になっている。||
+endanger|危険にさらす|endangered species|絶滅危惧種|Pollution endangers wildlife.|汚染は野生生物を危険にさらす。||
+energetic|精力的な|an energetic leader|精力的な指導者|The new CEO is young and energetic.|新CEOは若く精力的だ。|energy 名|
+enforcement|施行；取り締まり|law enforcement|法の執行；警察|Strict enforcement reduced fraud.|厳しい取り締まりで詐欺が減った。|enforce 動|
+enthusiastically|熱心に|enthusiastically support|熱心に支持する|Fans enthusiastically bought the new model.|ファンは熱心に新モデルを買った。||
+entitle|権利を与える；題をつける|be entitled to|〜の権利がある|Workers are entitled to paid leave.|労働者には有給休暇の権利がある。|entitlement 名|
+entrepreneurship|起業家精神|promote entrepreneurship|起業を促進する|The government promotes entrepreneurship.|政府は起業を奨励している。|entrepreneur 名|
+environmentalism|環境保護主義|the rise of environmentalism|環境保護主義の高まり|Environmentalism grew in the 1970s.|環境保護主義は1970年代に広まった。||
+epidemic|流行病；蔓延|an epidemic of|〜の蔓延|There is an epidemic of obesity.|肥満が蔓延している。|pandemic 名 世界的流行|
+equitable|公平な|equitable distribution|公平な分配|We need a more equitable tax system.|もっと公平な税制が必要だ。|equity 名 公平；株式|
+evoke|呼び起こす|evoke memories|記憶を呼び起こす|The ad evokes feelings of nostalgia.|その広告は郷愁を呼び起こす。||
+excellence|優秀さ|pursuit of excellence|卓越の追求|The firm is known for excellence in service.|その会社はサービスの優秀さで知られる。|excel 動|
+exclusive|独占的な；高級な|exclusive rights|独占権|The firm has exclusive rights to sell the product.|その会社はその製品の独占販売権を持つ。|exclude 動|
+exhaustion|疲労困憊；枯渇|the exhaustion of resources|資源の枯渇|Long hours lead to exhaustion.|長時間労働は疲労困憊につながる。|exhaust 動|
+exhibition|展覧会|trade exhibition|見本市|The firm showed its new car at the exhibition.|その会社は展示会で新車を披露した。|exhibit 動|
+exile|追放；亡命|in exile|亡命中で|The writer lived in exile for years.|その作家は何年も亡命生活を送った。||
+exit|出口；撤退|exit strategy|撤退戦略|Investors need an exit strategy.|投資家には撤退戦略が必要だ。||
+explode|爆発する；急増する|explode in popularity|人気が爆発する|Online sales exploded during the pandemic.|パンデミック中にネット販売が爆発的に伸びた。|explosion 名|
+explorer|探検家|polar explorer|極地探検家|Explorers opened new trade routes.|探検家たちが新たな交易路を開いた。|explore 動|
+exporter|輸出業者；輸出国|major exporter|主要輸出国|China is the world's largest exporter.|中国は世界最大の輸出国だ。|export 動|
+fable|寓話|Aesop's fables|イソップ物語|The fable teaches the value of saving.|その寓話は貯蓄の大切さを教える。||
+faraway|遠く離れた|faraway lands|遠い国々|Goods arrive from faraway countries.|商品は遠い国々から届く。||
+fertile|肥沃な；豊かな|fertile land|肥沃な土地|The valley has fertile soil.|その谷は土地が肥えている。|fertility 名 出生率；肥沃|fertility rate（出生率）
+fierce|激しい；どう猛な|fierce competition|激しい競争|There is fierce competition among airlines.|航空会社の間で激しい競争がある。||
+fifteen|15（の）|fifteen minutes|15分|Fifteen percent of sales come from overseas.|売上の15％は海外からだ。||
+fiftieth|50番目の|the fiftieth anniversary|50周年|The company celebrated its fiftieth anniversary.|その会社は創立50周年を祝った。||
+flame|炎|in flames|炎上して|The factory went up in flames.|工場は炎に包まれた。||
+flu|インフルエンザ|catch the flu|インフルエンザにかかる|Many workers were off with the flu.|多くの社員がインフルエンザで休んだ。|= influenza|

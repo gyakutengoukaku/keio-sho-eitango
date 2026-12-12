@@ -1,0 +1,897 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>慶應商 英単語</title>
+<meta name="claude:search" content="慶應義塾大学商学部の英語過去問31年分に出た英単語をすべて収録した、自分用の英単語アプリ。ホームで学習モードと範囲を選び、日吉から三田へ進むステージ攻略、フラッシュカード、4択テスト、忘却曲線の復習、ミス帳で覚える。慶應のブランドカラーの濃紺・黄・赤と明朝体を使った落ち着いたデザイン。単語帳、間隔反復、ターゲットやmikanのような受験用英単語アプリ。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700;900&family=Shippori+Mincho+B1:wght@600;800&family=EB+Garamond:wght@500;600;700&family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--kb:#001E62;--kr:#C63527;--ky:#F1C400;--bg:light-dark(#f4f5f8,#050a1a);--card:light-dark(#ffffff,#0d1631);--ink:light-dark(#0a1230,#eef1fa);--sub:light-dark(#5a6380,#a3adc8);--line:light-dark(#e1e5ee,#212c4f);--navy:#001E62;--deep:light-dark(#001E62,#000c2c);--acc:#F1C400;--onacc:#001E62;--mk:light-dark(#C63527,#ff8f7f);--A:#13866f;--B:#d99a00;--C:#C63527;--N:light-dark(#c9cfdc,#2f3a5e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Zen Kaku Gothic New","Hiragino Sans",sans-serif;overflow-x:clip}
+button{font:inherit;color:inherit;cursor:pointer;border:0;background:none;min-height:44px;border-radius:12px;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.en{font-family:Inter,system-ui,sans-serif}.gd{font-family:"EB Garamond",Garamond,serif}.mc{font-family:"Shippori Mincho B1",serif}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+mark{background:none;color:var(--mk);font-weight:800}
+.view{display:none}.view.on{display:block}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{background:var(--deep);color:#fff;position:sticky;top:0;z-index:12}
+.hd{max-width:760px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:12px}
+.hd h1{margin:0;font:800 19px/1.2 "Shippori Mincho B1",serif;letter-spacing:.06em;flex:1}
+.hd h1 i{font:600 italic 15px "EB Garamond",serif;letter-spacing:0;opacity:.7;margin-left:6px}
+.cd{font-size:12px;text-align:right;line-height:1.25}.cd b{font:700 24px/1 "EB Garamond",serif;color:var(--ky)}
+#sync{font-size:13px;color:var(--sub)}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:15;background:var(--card);border-top:1px solid var(--line);display:flex;justify-content:center;padding-bottom:env(safe-area-inset-bottom)}
+.tabs .in{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));width:100%;max-width:760px}
+.tabs button{min-height:58px;border-radius:0;display:grid;justify-items:center;align-content:center;gap:2px;font-size:11px;color:var(--sub)}
+.tabs svg{width:22px;height:22px}
+.tabs button[aria-current=true]{color:var(--kb);font-weight:900}
+:root[data-theme=dark] .tabs button[aria-current=true]{color:var(--ky)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tabs button[aria-current=true]{color:var(--ky)}}
+.tabs button[aria-current=true]::before{content:'';width:22px;height:3px;border-radius:2px;background:var(--ky);margin-bottom:2px}
+main{padding-bottom:90px}
+.toast{position:fixed;left:50%;top:16px;transform:translateX(-50%);background:var(--kb);color:#fff;font-weight:900;padding:12px 20px;border-radius:14px;z-index:60;box-shadow:0 8px 24px rgba(0,0,0,.3);display:none;max-width:90vw;text-align:center;border-bottom:3px solid var(--ky)}
+.toast.on{display:block;animation:pop .35s ease}
+@keyframes pop{from{transform:translate(-50%,-10px);opacity:0}to{transform:translate(-50%,0);opacity:1}}
+</style>
+<header><div class="hd">
+<h1>慶應商 英単語<i>Vocabulary</i></h1>
+<div class="cd" id="count"></div>
+</div></header>
+<div class="toast" id="toast" role="status"></div>
+<nav class="tabs" id="nav"><div class="in">
+<button data-v="home" aria-current="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>ホーム</button>
+<button data-v="list"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 5h11a3 3 0 0 1 3 3v12H7a3 3 0 0 1-3-3z"/><path d="M18 8h2v12"/><path d="M8 9h6M8 13h6"/></svg>単語帳</button>
+<button data-v="miss"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9 9l6 6M15 9l-6 6"/></svg>ミス帳</button>
+<button data-v="stats"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>記録</button>
+<button data-v="set"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19 12a7 7 0 0 0-.1-1.2l2-1.6-2-3.4-2.4 1a7 7 0 0 0-2-1.2L14 3h-4l-.5 2.6a7 7 0 0 0-2 1.2l-2.4-1-2 3.4 2 1.6A7 7 0 0 0 5 12a7 7 0 0 0 .1 1.2l-2 1.6 2 3.4 2.4-1a7 7 0 0 0 2 1.2L10 21h4l.5-2.6a7 7 0 0 0 2-1.2l2.4 1 2-3.4-2-1.6A7 7 0 0 0 19 12z"/></svg>設定</button>
+</div></nav>
+
+<style>
+.hero{background:var(--deep);color:#fff;padding:6px 0 0;overflow:hidden}
+.hero .wrap:not(.wr2){display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:8px;align-items:end}
+.hero h2{margin:4px 0 6px;font:800 clamp(24px,6.6vw,34px)/1.2 "Shippori Mincho B1",serif}
+.hero p{margin:0 0 14px;font-size:13px;opacity:.85}
+.lib{width:128px;height:auto;display:block}
+.ring{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:rgba(255,255,255,.14);border-radius:14px;overflow:hidden;margin:0 0 18px}
+.ring div{background:var(--deep);padding:10px 8px;text-align:center}
+.ring b{display:block;font:700 26px/1.1 "EB Garamond",serif;color:#fff}.ring span{font-size:11px;opacity:.8}
+.pg{height:6px;background:rgba(255,255,255,.15)}.pg i{display:block;height:100%;background:var(--ky)}
+.sec{margin-top:22px}
+.sec h2,.h2{font:800 18px/1.3 "Shippori Mincho B1",serif;margin:0 0 10px;display:flex;align-items:baseline;gap:8px}
+.h2 small{font:400 12px "Zen Kaku Gothic New",sans-serif;color:var(--sub)}
+.go{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px 16px;margin-bottom:10px}
+.go b{font-size:16px}.go span{font-size:12px;color:var(--sub);grid-column:1}
+.go em{grid-row:1/span 2;grid-column:2;font:700 normal 30px/1 "EB Garamond",serif;color:var(--kb)}
+:root[data-theme=dark] .go em{color:var(--ky)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .go em{color:var(--ky)}}
+.go.main{background:var(--kb);color:#fff;border:0;border-left:6px solid var(--ky)}.go.main span{color:#c9d2ea}.go.main em{color:var(--ky)}
+.go:disabled{opacity:.55}
+.modes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.mode{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:14px;text-align:left;display:grid;gap:6px;align-content:start;min-height:122px}
+.mode svg{width:34px;height:34px}
+.mode b{font-size:15px}.mode span{font-size:12px;color:var(--sub);line-height:1.45}
+.ico{color:var(--kb)}:root[data-theme=dark] .ico{color:var(--ky)}@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .ico{color:var(--ky)}}
+.bk{display:flex;align-items:center;gap:6px;color:var(--sub);font-size:14px;padding:0 4px;margin-top:8px}
+.camp{display:flex;align-items:baseline;gap:8px;margin:20px 0 8px;font:800 17px "Shippori Mincho B1",serif}
+.camp small{font:400 12px "Zen Kaku Gothic New",sans-serif;color:var(--sub)}
+.areas{display:grid;gap:8px}
+.ar{display:grid;grid-template-columns:44px minmax(0,1fr) auto;gap:2px 12px;align-items:center;text-align:left;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:10px 14px}
+.ar .anum{grid-row:1/span 2;font:700 24px/1 "EB Garamond",serif;color:var(--sub);text-align:center}
+.ar b{font-size:15px}.ar .meta{font-size:12px;color:var(--sub);grid-column:2}
+.ar .pc{grid-row:1/span 2;grid-column:3;font:700 16px "EB Garamond",serif}
+.ar .bar2{grid-column:2/4;height:4px;border-radius:2px;background:var(--line);overflow:hidden;margin-top:4px}.ar .bar2 i{display:block;height:100%;background:var(--ky)}
+.ar.here{border:2px solid var(--kb)}.ar.here .anum{color:var(--kb)}
+:root[data-theme=dark] .ar.here{border-color:var(--ky)}
+.ar.done .anum{color:var(--ky)}
+.ar.lock{opacity:.55}
+.ahead{background:var(--deep);color:#fff;padding:14px 0 18px}
+.ahead small{display:block;font-size:12px;opacity:.8}.ahead h2{margin:2px 0 6px;font:800 26px/1.2 "Shippori Mincho B1",serif}
+.ahead p{margin:0;font-size:13px;opacity:.85}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:16px 10px;margin-top:18px}
+.stg{width:60px;height:60px;min-height:60px;justify-self:center;border-radius:16px;display:grid;place-items:center;font:700 21px/1 "EB Garamond",serif;position:relative;margin-bottom:12px;background:var(--card);border:1.5px dashed var(--N);color:var(--sub)}
+.stg i{position:absolute;bottom:-17px;left:50%;transform:translateX(-50%);font-style:normal;font-size:11px;letter-spacing:-1px;white-space:nowrap;color:var(--N)}
+.stg.done{background:var(--kb);border:1.5px solid var(--kb);color:#fff}
+.stg.done i{color:var(--B)}
+.stg.now{background:var(--ky);border:2px solid var(--kb);color:var(--kb);animation:pulse 1.6s ease-in-out infinite}
+.stg.now::after{content:'NEXT';position:absolute;top:-10px;left:50%;transform:translateX(-50%);background:var(--kb);color:#fff;font:800 9px/1 Inter,sans-serif;padding:3px 6px;border-radius:6px}
+.stg.open{border:1.5px solid var(--kb);color:var(--ink)}
+.stg.lock svg{width:16px;height:16px;opacity:.6}
+.stg.skip i{font:700 10px/1 'Zen Kaku Gothic New',sans-serif;letter-spacing:0;color:var(--B)}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ky) 70%,transparent)}50%{box-shadow:0 0 0 9px transparent}}
+.exh{margin-top:14px;width:100%;min-height:52px;border:1.5px solid var(--ky);color:#fff;font-weight:900;border-radius:14px;font-size:15px}
+.exh small{display:block;font-weight:400;font-size:12px;opacity:.8}
+.rv{background:var(--card);border:2px solid var(--kb)}
+.ch{background:var(--ky);color:var(--kb)}
+.opt{display:grid;gap:6px;margin:14px 0}
+.opt>span{font-size:13px;font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{min-height:40px;padding:0 12px;border:1.5px solid var(--line);background:var(--card);border-radius:20px;font-size:14px}
+.chips button[aria-pressed=true]{border-color:var(--kb);background:var(--kb);color:#fff;font-weight:700}
+.opt select{font:inherit;font-size:16px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 12px}
+.cnt{font-size:13px;color:var(--sub);margin:4px 0 12px}
+</style>
+<main>
+<section class="view on" id="v-home">
+<div class="hero"><div class="wrap">
+<div><h2 id="hgreet">今日も、三田へ一歩。</h2><p id="hsub">読み込み中…</p></div>
+<svg class="lib" viewBox="0 0 128 112" aria-hidden="true"><g fill="#a8473a"><rect x="14" y="58" width="80" height="54"/><path d="M14 58l10-14 10 14z"/><path d="M74 58l10-14 10 14z"/><path d="M38 58l16-20 16 20z"/><rect x="94" y="30" width="22" height="82"/><path d="M92 31l13-20 13 20z"/></g><rect x="104" y="2" width="2" height="12" fill="#a8473a"/><g fill="#f6e8c8"><rect x="20" y="68" width="6" height="14" rx="3"/><rect x="31" y="68" width="6" height="14" rx="3"/><rect x="42" y="68" width="6" height="14" rx="3"/><rect x="60" y="68" width="6" height="14" rx="3"/><rect x="71" y="68" width="6" height="14" rx="3"/><rect x="82" y="68" width="6" height="14" rx="3"/><circle cx="54" cy="50" r="5"/><rect x="101" y="42" width="8" height="14" rx="4"/><rect x="101" y="64" width="8" height="14" rx="4"/><rect x="101" y="86" width="8" height="14" rx="4"/></g><rect x="49" y="92" width="10" height="20" rx="5" fill="#000c2c"/></svg>
+</div>
+<div class="wrap wr2"><div class="ring" id="ring"></div></div>
+<div class="pg"><i id="hbar" style="width:0"></i></div>
+</div>
+<div class="wrap">
+<div class="sec"><h2 class="h2">今日の学習</h2>
+<button class="go" id="goDiag"><b>実力診断</b><span>読み込み中</span><em>?</em></button>
+<button class="go main" id="goStage"><b>続きから</b><span>読み込み中</span><em>→</em></button>
+<button class="go" id="goRev" disabled><b>復習</b><span>読み込み中</span><em>0</em></button>
+</div>
+<div class="sec"><h2 class="h2">モードを選ぶ<small>選んでから範囲を決めて始めます</small></h2>
+<div class="modes">
+<button class="mode" data-go="areas"><svg class="ico" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 29h24M8 29V15l9-7 9 7v14M13 29v-7h8v7"/><path d="M17 8V3l5 2-5 2" fill="var(--ky)"/></svg><b>ステージ攻略</b><span>日吉から三田まで22エリア。エリアを選んでステージに挑戦</span></button>
+<button class="mode" data-mode="flash"><svg class="ico" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="5" width="18" height="24" rx="3" transform="rotate(8 18 17)"/><rect x="6" y="6" width="18" height="24" rx="3" fill="var(--card)"/><path d="M11 15h8M11 20h5"/></svg><b>フラッシュカード</b><span>めくって覚える。左右スワイプで「まだ」「覚えた」</span></button>
+<button class="mode" data-mode="quiz"><svg class="ico" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="5" width="11" height="11" rx="2"/><rect x="18" y="5" width="11" height="11" rx="2" fill="var(--ky)" stroke="var(--ky)"/><rect x="5" y="18" width="11" height="11" rx="2"/><rect x="18" y="18" width="11" height="11" rx="2"/></svg><b>4択テスト</b><span>範囲と問題数を選んで腕試し。間違いはミス帳へ</span></button>
+<button class="mode" id="missTest2"><svg class="ico" viewBox="0 0 34 34" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 5h20v25l-10-6-10 6z"/><path d="M13 12l8 8M21 12l-8 8" stroke="var(--kr)"/></svg><b>苦手つぶし</b><span>ミス帳の語と、ランクCの語だけを出題</span></button>
+</div></div>
+</div>
+</section>
+
+<section class="view" id="v-areas"><div class="wrap">
+<button class="bk" data-v="home">← ホーム</button>
+<div class="sec" style="margin-top:6px"><h2 class="h2">ステージ攻略<small>1ステージ20語・出題回数の多い順</small></h2>
+<p class="cnt">商学部の1・2年生は日吉キャンパス、3・4年生は三田キャンパスで学びます。日吉の協生館から出発して、三田演説館がゴールです。</p></div>
+<div id="areas"></div>
+</div></section>
+
+<section class="view" id="v-area">
+<div class="ahead"><div class="wrap"><button class="bk" data-v="areas" style="color:#c9d2ea;margin:0 0 4px">← エリア一覧</button><small id="aCamp"></small><h2 id="aName"></h2><p id="aInfo"></p><button class="exh" id="goExam" hidden>飛び級試験</button></div></div>
+<div class="wrap"><div class="grid" id="tower"></div></div>
+</section>
+<style>
+.ai{background:var(--card);border:2px solid var(--acc);border-radius:18px;padding:16px;margin-top:14px;text-align:left}
+.ai-h{display:flex;align-items:center;gap:8px;font-weight:900;font-size:15px}
+.ai-h svg{width:26px;height:26px;flex:none}
+.ai-t{margin:8px 0 0;white-space:pre-wrap;font-size:15px;line-height:1.7}
+.mlist{list-style:none;margin:0;padding:0}
+.mlist li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 10px;padding:12px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.mlist .w{font:700 18px Inter,sans-serif}
+.mlist .m{color:var(--sub);font-size:14px;grid-column:1}
+.mlist .x{font-size:13px;color:var(--C);grid-column:1}
+.mlist .c{grid-row:1/span 3;grid-column:2;align-self:center;text-align:right;font-size:12px;color:var(--sub)}
+.mlist .c b{display:block;font:800 22px Inter,sans-serif;color:var(--C)}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:0 18px;border-radius:14px;font-weight:900;background:var(--navy);color:#fff}
+.btn.sub{background:var(--card);color:var(--ink);border:1px solid var(--line);font-weight:700}
+.empty{color:var(--sub);font-size:14px;padding:24px 0;text-align:center}
+</style>
+<section class="view" id="v-miss"><div class="wrap">
+<div class="sec"><h2>ミス帳</h2><p style="margin:0;color:var(--sub);font-size:14px">テストで間違えた単語が自動で集まります。何と取り違えたかも記録します。</p></div>
+<div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:14px"><button class="btn" id="missTest">ミスした語だけテスト</button></div><p class="ai-t" id="coachT" hidden></p><button id="coachGo" hidden></button>
+<ul class="mlist" id="mlist"></ul>
+</div></section>
+
+<style>
+.study{position:fixed;inset:0;background:var(--bg);z-index:20;display:none;flex-direction:column}
+.study.on{display:flex}
+.stop{display:flex;align-items:center;gap:10px;padding:8px 16px 4px;max-width:760px;width:100%;margin:0 auto}
+.stop .prog{flex:1;height:8px;background:var(--line);border-radius:4px;overflow:hidden}
+.stop .prog i{display:block;height:100%;background:var(--acc);width:0;transition:width .3s}
+.stop small{font-family:Inter,sans-serif;color:var(--sub);font-size:13px;white-space:nowrap}
+.xbtn{width:44px;font-size:24px;color:var(--sub)}
+.smodes{display:flex;gap:6px;padding:0 16px 8px;max-width:760px;width:100%;margin:0 auto}
+.smodes button{flex:1;min-height:38px;font-size:12px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:0 4px}
+.smodes button[aria-pressed=true]{background:var(--navy);color:#fff;border-color:var(--navy);font-weight:700}
+.stage{flex:1;overflow:auto;padding:4px 16px 16px;max-width:760px;width:100%;margin:0 auto;display:flex;flex-direction:column}
+.card{background:var(--card);border-radius:22px;padding:20px;box-shadow:0 6px 24px rgba(0,30,98,.10);border:1px solid var(--line);border-top:4px solid var(--ky);flex:1;display:flex;flex-direction:column;min-height:320px}
+.tag{display:flex;gap:6px;flex-wrap:wrap;font-size:12px;color:var(--sub)}
+.tag span{border:1px solid var(--line);border-radius:20px;padding:1px 9px}
+.rk{color:#fff;border:0!important;font-weight:700}
+.word{color:var(--ink);font:600 clamp(40px,11vw,60px)/1.05 "EB Garamond",Garamond,serif;margin:16px 0 4px;word-break:break-word}
+.ipa{display:flex;align-items:center;gap:8px;color:var(--sub);font-size:16px}
+.spk{width:44px;height:44px;border-radius:50%;background:var(--navy);color:#fff;display:inline-grid;place-items:center;flex:none}
+.spk svg{width:20px;height:20px}.spk.on{background:var(--acc);color:var(--onacc)}
+.front-ph{margin-top:18px;font-size:20px;line-height:1.5}
+.reveal{margin-top:auto;padding-top:18px;color:var(--sub);text-align:center;font-size:14px}
+.back{margin-top:14px;border-top:1px dashed var(--line);padding-top:12px;display:none}
+.card.flip .back{display:block}.card.flip .reveal{display:none}
+.mean{font-size:21px;font-weight:700;line-height:1.45}
+.row{margin-top:12px}.row h4{margin:0 0 2px;font-size:12px;color:var(--sub);font-weight:700}.row p{margin:0}
+.row .ja{color:var(--sub);font-size:14px}
+.inline{display:flex;align-items:flex-start;gap:8px}.inline .spk{width:36px;height:36px}
+.card.fast:not(.flip) .word{margin-top:auto;text-align:center;font-size:clamp(40px,12vw,64px)}.card.fast:not(.flip) .ipa,.card.fast:not(.flip) .tag{justify-content:center}
+.acts{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:12px 16px calc(12px + env(safe-area-inset-bottom));max-width:760px;width:100%;margin:0 auto}
+.acts button{min-height:58px;font-weight:900;font-size:17px;border-radius:16px}
+.acts .full{grid-column:1/-1}
+.no{background:var(--card);border:2px solid var(--C);color:var(--C)}
+.yes{background:var(--A);color:#fff}
+.pri{background:var(--navy);color:#fff}.gold{background:var(--acc);color:var(--onacc)}
+.ghost{background:var(--card);border:1px solid var(--line)}
+.keys{grid-column:1/-1;text-align:center;font-size:12px;color:var(--sub);margin:-2px 0 0}@media(hover:none){.keys{display:none}}
+.q{font-size:15px;color:var(--sub);margin-top:6px}
+.tcard{flex:none;min-height:0}
+.choices{display:grid;gap:10px;margin-top:16px;position:relative}
+.choices button{background:var(--card);border:2px solid var(--line);text-align:left;padding:12px 16px;font-size:17px;min-height:56px}
+.choices.hid button{visibility:hidden}
+.choices.hid::after{content:'思い出してみよう…';position:absolute;inset:0;display:grid;place-items:center;border:2px dashed var(--line);border-radius:12px;color:var(--sub);font-size:16px;cursor:pointer;background:linear-gradient(90deg,color-mix(in srgb,var(--acc) 18%,transparent) 0 0) no-repeat left bottom/0 4px;animation:fill 1.5s linear forwards}
+@keyframes fill{to{background-size:100% 4px}}
+button.ok{border-color:var(--A)!important;background:color-mix(in srgb,var(--A) 14%,var(--card))!important}
+button.ng{border-color:var(--C)!important;background:color-mix(in srgb,var(--C) 12%,var(--card))!important}
+.idk{margin-top:26px;text-align:center}
+.idk button{min-width:60%;border:1.5px dashed var(--N);color:var(--sub);font-size:15px;padding:0 20px;background:transparent}
+.res{text-align:center;padding:12px 4px}
+.res h3{font:800 clamp(28px,8vw,40px)/1.15 "Shippori Mincho B1",serif;margin:8px 0}
+.res .lead{color:var(--sub);margin:0}
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:16px}
+.nums div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px}
+.nums b{display:block;font:800 26px/1.1 Inter,sans-serif}.nums span{font-size:12px;color:var(--sub)}
+.stars{font-size:54px;letter-spacing:6px;line-height:1;margin-top:14px}
+.stars i{font-style:normal;color:var(--N);display:inline-block}
+.stars i.on{color:var(--ky);animation:star .5s ease both}
+.stars i:nth-child(2){animation-delay:.25s}.stars i:nth-child(3){animation-delay:.5s}
+@keyframes star{from{transform:scale(0) rotate(-40deg)}70%{transform:scale(1.3)}to{transform:scale(1)}}
+.clr{background:var(--deep);color:#fff;border-bottom:4px solid var(--ky);border-radius:22px;padding:22px 16px;margin:0 -4px}
+.clr small{color:var(--ky);font:800 13px Inter,sans-serif;letter-spacing:.12em}
+.wl{list-style:none;padding:0;margin:16px 0 0;text-align:left}
+.wl li{display:flex;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);align-items:baseline}
+.wl li b{font-family:Inter,sans-serif;min-width:7em}
+</style>
+<div class="study" id="study" role="dialog" aria-label="学習">
+<div class="stop"><button class="xbtn" id="quit" aria-label="やめる">×</button><div class="prog"><i id="progBar"></i></div><small id="progTxt"></small></div>
+<div class="smodes" role="group" aria-label="覚え方"><button data-m="fast" aria-pressed="false">最速</button><button data-m="phrase" aria-pressed="false">例文</button><button data-m="full" aria-pressed="false">派生語まで</button><button data-tg="hide" aria-pressed="false">1.5秒隠す</button></div>
+<div class="stage" id="stage"></div>
+<div class="acts" id="acts"></div>
+</div>
+
+<style>
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;position:sticky;top:0;background:var(--bg);padding:10px 0;z-index:2}
+.tools input,.tools select,.fs select,.fs input[type=number]{font:inherit;font-size:16px;min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);padding:0 12px}
+.tools input{flex:1;min-width:160px}
+.lst{list-style:none;margin:0;padding:0}
+.lst li{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:4px 12px;align-items:center;padding:10px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.lst .w{font:700 17px Inter,sans-serif}
+.lst .m{color:var(--sub);font-size:14px;grid-column:2;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lst .n{font:500 12px Inter,sans-serif;color:var(--sub);text-align:right}
+.badge{width:26px;height:26px;border-radius:8px;display:grid;place-items:center;color:#fff;font:800 13px Inter,sans-serif;grid-row:span 2}
+.more{display:block;margin:16px auto 40px;padding:0 24px;border:1px solid var(--line);background:var(--card)}
+.sheet{position:fixed;inset:0;background:rgba(4,10,26,.55);z-index:30;display:none;align-items:flex-end;justify-content:center}
+.sheet.on{display:flex}
+.sheet .card{max-width:760px;width:100%;border-radius:22px 22px 0 0;max-height:88vh;overflow:auto;flex:none;min-height:0;padding-bottom:calc(20px + env(safe-area-inset-bottom))}
+.shh small{color:var(--sub);font-size:13px}.shh h3{margin:2px 0 0;font:800 30px/1.15 "Shippori Mincho B1",serif}
+.wchips{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0}
+.wchips span{border:1px solid var(--line);border-radius:10px;padding:2px 10px;font-size:14px}
+.wchips span.k{background:color-mix(in srgb,var(--A) 14%,var(--card))}
+.wchips span.x{background:color-mix(in srgb,var(--C) 12%,var(--card))}
+.sbtns{display:grid;gap:8px}.sbtns button{min-height:56px;font-weight:900;font-size:17px;border-radius:16px}
+</style>
+<section class="view" id="v-list"><div class="wrap">
+<div class="tools">
+<input id="q" type="search" placeholder="単語や意味で検索" aria-label="検索">
+<select id="fRank" aria-label="ランク"><option value="">全ランク</option><option value="N">未学習</option><option value="C">C</option><option value="B">B</option><option value="A">A</option></select>
+<select id="fLv" aria-label="レベル"><option value="">全レベル</option><option value="A">中学基本</option><option value="B">高校基本</option><option value="C">入試標準</option><option value="D">難関・専門</option></select>
+</div>
+<ul class="lst" id="lst"></ul>
+<button class="more" id="more">さらに表示</button>
+</div></section>
+<div class="sheet" id="sheet"><div class="card" id="sheetCard"></div></div>
+
+<style>
+.kpi{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:18px}
+.kpi div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px}
+.kpi b{display:block;font:800 26px/1.1 Inter,sans-serif}.kpi span{font-size:12px;color:var(--sub)}
+@media(max-width:600px){.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.bar{display:flex;height:16px;border-radius:8px;overflow:hidden;background:var(--N)}.bar i{display:block;height:100%}
+.leg{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font-size:13px;color:var(--sub)}.leg b{color:var(--ink);font-family:Inter,sans-serif}
+.dot{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:5px;vertical-align:middle}
+.days{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:3px;align-items:end;height:120px;margin-top:10px}
+.days i{display:block;background:var(--navy);border-radius:3px 3px 0 0;min-height:2px}
+:root[data-theme=dark] .days i{background:#8fb0ee}@media (prefers-color-scheme:dark){:root:not([data-theme=light]) .days i{background:#8fb0ee}}
+.axis{display:flex;justify-content:space-between;font-size:11px;color:var(--sub);font-family:Inter,sans-serif}
+.curve{width:100%;height:220px;display:block;margin-top:8px}
+.note{font-size:13px;color:var(--sub)}
+.tbl{width:100%;border-collapse:collapse;font-size:14px;margin-top:8px}
+.tbl td,.tbl th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left}
+.tbl td:last-child,.tbl th:last-child{text-align:right;font-family:Inter,sans-serif}
+</style>
+<section class="view" id="v-stats"><div class="wrap" style="padding-bottom:60px">
+<div class="kpi" id="kpi"></div>
+<div class="sec"><h2>習得状況</h2><div class="bar" id="rankBar"></div><div class="leg" id="rankLeg"></div></div>
+<div class="sec"><h2>この30日の学習量</h2><div class="days" id="days"></div><div class="axis"><span>30日前</span><span>今日</span></div></div>
+<div class="sec"><h2>あなたの忘却曲線</h2>
+<p class="note">前回の学習からの日数ごとに、実際に正解できた割合です。記録がたまるほど、復習のタイミングがあなた専用に調整されます。</p>
+<svg class="curve" id="curve" role="img" aria-label="忘却曲線"></svg>
+<p class="note" id="personal"></p></div>
+<div class="sec"><h2>苦手の傾向</h2><table class="tbl" id="weak"></table></div>
+</div></section>
+
+<style>
+.fs{margin-top:22px;display:grid;gap:18px;padding-bottom:60px}
+.fs label,.fs .grp{display:grid;gap:6px;font-weight:700}
+.fs label span,.fs .grp>span{font-weight:400;font-size:13px;color:var(--sub)}
+.seg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}
+.seg button{background:var(--card);border:2px solid var(--line);font-size:14px;padding:6px 4px;line-height:1.3}
+.seg button[aria-pressed=true]{border-color:var(--acc);background:color-mix(in srgb,var(--acc) 18%,var(--card));font-weight:900}
+.danger{border:1px solid var(--C);color:var(--C);padding:0 16px;justify-self:start}
+.msg{font-size:14px;color:var(--A);min-height:1.5em}
+</style>
+<section class="view" id="v-set"><div class="wrap"><div class="fs">
+<div class="grp">カードの覚え方<span>ステージ中も学習画面の上で切り替えられます。</span><div class="seg"><button data-m="fast" aria-pressed="true">最速<br><small>単語→意味だけ</small></button><button data-m="phrase" aria-pressed="false">フレーズ・例文<br><small>使われ方ごと</small></button><button data-m="full" aria-pressed="false">全部<br><small>派生語・語法まで</small></button></div></div>
+<div class="grp">選択肢を1.5秒隠す<span>まず自分で意味を思い出してから選ぶ。タップするとすぐ表示。</span><div class="seg" style="grid-template-columns:1fr 1fr"><button data-tgv="hide:1" aria-pressed="false">隠す</button><button data-tgv="hide:0" aria-pressed="false">隠さない</button></div></div>
+<label>目標の記憶率<span>単語ごとの記憶率がこの割合を下回る頃に復習を出します。</span><select id="sTarget"><option value="0.85">85%（復習少なめ）</option><option value="0.9">90%（おすすめ）</option><option value="0.95">95%（直前期・確実に）</option></select></label>
+<label>1日の復習の上限<span>こえた分は、忘れかけの度合いが軽い語から明日以降に回します。</span><input type="number" id="sMax" min="20" max="1000" step="10" value="200"></label>
+<label>テストの形式<select id="sTest"><option value="ej">英語→意味</option><option value="je">意味→英語</option><option value="mix">ミックス</option></select></label>
+<label>発音<select id="sVoice"><option value="auto">問題やカードが出たらすぐ読む</option><option value="tap">ボタンを押したときだけ</option></select></label>
+
+<label>読み上げの速さ<select id="sRate"><option value="0.85">ゆっくり</option><option value="1">ふつう</option><option value="1.15">はやめ</option></select></label>
+<div class="msg" id="setMsg"></div>
+<p id="sync" style="margin:0">データを読み込み中…</p>
+<button class="danger" id="reset">学習記録をすべて消す</button>
+</div></div></section>
+</main>
+
+<script>
+{
+const $=s=>document.querySelector(s), $$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const RK={N:'未学習',C:'C',B:'B',A:'A'}, RC={N:'var(--N)',C:'var(--C)',B:'var(--B)',A:'var(--A)'};
+const LV={A:'中学基本',B:'高校基本',C:'入試標準',D:'難関・専門'};
+const SPK='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4zm12.5 3a4.5 4.5 0 0 0-2.5-4v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z"/></svg>';
+const LOCK='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H6a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1h1zm2 0h6V7a3 3 0 0 0-6 0v3z"/></svg>';
+const AIICON='<svg viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="15" fill="var(--navy)"/><path d="M9 21l3-10h8l3 10M12 17h8" stroke="#fff" stroke-width="2.4" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const SZ=20;
+const AREA=[['日吉','協生館'],['日吉','第2校舎'],['日吉','第3校舎'],['日吉','第4校舎A棟'],['日吉','第4校舎B棟'],['日吉','第4校舎独立館'],['日吉','第6校舎'],['日吉','第7校舎'],['日吉','第8校舎'],['日吉','来往舎'],['日吉','藤山記念館'],['日吉','塾生会館'],['日吉','日吉図書館'],['日吉','記念館'],['三田','幻の門'],['三田','東館'],['三田','南校舎'],['三田','西校舎'],['三田','北館'],['三田','三田メディアセンター'],['三田','図書館旧館'],['三田','三田演説館']];
+const FLOORS=AREA.length, MITA=14;
+const an=f=>AREA[Math.max(0,Math.min(FLOORS-1,f))][1], ac=f=>AREA[Math.max(0,Math.min(FLOORS-1,f))][0];
+let W=[], RAW=[], P={}, S={rg:{sel:'b0',tgt:'all',n:'20',ord:'rand',dir:'ej'},order:'freq',test:'ej',voice:'auto',rate:1,mode:'fast',target:.9,maxRev:200,hide:true,engine:'device'}, ST={days:{},bins:{},g:1,stages:{},miss:[],skip:{}};
+let db=null, uid=null, tts=null, sampleFn=null, dirty=new Set(), saving=false, NST=0;
+
+const pad=n=>String(n).padStart(2,'0');
+const fmt=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
+const today=()=>fmt(new Date());
+const parse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
+const daysBetween=(a,b)=>Math.round((parse(b)-parse(a))/864e5);
+const st=id=>P[id]||{r:'N'};
+const first=m=>(m||'').split('；')[0];
+const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+function toast(msg){const el=$('#toast');el.textContent=msg;el.classList.remove('on');void el.offsetWidth;el.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('on'),2600)}
+
+/* ---------- storage ---------- */
+const LS='keiosho3800_v1';
+function saveLocal(){try{localStorage.setItem(LS,JSON.stringify({P,S,ST}))}catch(e){}}
+function loadLocal(){try{const o=JSON.parse(localStorage.getItem(LS)||'null');if(o){P=o.P||{};Object.assign(S,o.S||{});Object.assign(ST,o.ST||{})}}catch(e){}ST.stages=ST.stages||{};ST.miss=ST.miss||[];ST.skip=ST.skip||{}}
+const chunkOf=id=>'c'+pad(Math.floor(id/100));
+function markDirty(id){dirty.add(chunkOf(id));dirty.add('meta');saveLocal();flush()}
+function saveMeta(){dirty.add('meta');saveLocal();flush()}
+function trimDays(d){const ks=Object.keys(d).sort().slice(-180);const o={};ks.forEach(k=>o[k]=d[k]);return o}
+async function flush(){
+  if(!db||!uid||saving)return; saving=true;
+  try{
+    while(dirty.size){
+      const k=[...dirty][0]; dirty.delete(k); let data;
+      if(k==='meta')data={S,ST:{days:trimDays(ST.days),bins:ST.bins,g:ST.g,stages:ST.stages,skip:ST.skip,miss:ST.miss.slice(0,300),fb:ST.fb||null,diag:ST.diag||null},at:Date.now()};
+      else{const n=parseInt(k.slice(1));data={p:{}};for(let i=n*100;i<n*100+100;i++)if(P[i])data.p[i]=P[i]}
+      await db.doc('data/users/'+uid+'/'+k).set(data);
+    }
+    setSync('記録はクラウドに保存済み（どの端末でも続きから）');
+  }catch(e){setSync('保存に失敗しました。この端末には保存済みです')}
+  saving=false; if(dirty.size)setTimeout(flush,1500);
+}
+const setSync=t=>{$('#sync').textContent=t};
+
+async function connect(){
+  sampleFn=null;
+  
+  tts=null;
+  try{
+    db=await claude.use('db'); const user=await claude.use('user');
+    if(!db||!user){setSync('この画面ではクラウド保存が使えないため、この端末にだけ保存します');return}
+    uid=await user.id();
+    const snap=await db.collection('data/users/'+uid).get();
+    if(snap.docs.length){
+      const cloudP={};let meta=null;
+      snap.docs.forEach(d=>{const v=d.data();if(d.id==='meta')meta=v;else if(v&&v.p)Object.assign(cloudP,v.p)});
+      for(const [k,v] of Object.entries(cloudP)){const l=P[k];if(!l||(v.t||0)>=(l.t||0))P[k]=v}
+      if(meta){
+        const loc={...S};Object.assign(S,meta.S||{});if((loc.mt||0)>(S.mt||0)){Object.assign(S,loc);dirty.add('meta')}
+        const m=meta.ST||{};
+        ST.days=Object.assign({},m.days,ST.days);ST.bins=m.bins||ST.bins;ST.g=m.g||ST.g;
+        for(const [k,v] of Object.entries(m.stages||{}))ST.stages[k]=Math.max(ST.stages[k]||0,v);
+        Object.assign(ST.skip,m.skip||{});
+        const mm=new Map();[...(m.miss||[]),...ST.miss].forEach(x=>{const o=mm.get(x.id);if(!o||(x.d||'')>=(o.d||''))mm.set(x.id,x)});
+        ST.miss=[...mm.values()].sort((a,b)=>(b.d||'').localeCompare(a.d||'')).slice(0,300);
+        if(m.fb&&(!ST.fb||m.fb.d>ST.fb.d))ST.fb=m.fb;if(m.diag&&(!ST.diag||m.diag>ST.diag))ST.diag=m.diag;
+      }
+      migrate(); initStages(); saveLocal(); render(); syncControls();
+    }else if(Object.keys(P).length){Object.keys(P).forEach(k=>dirty.add(chunkOf(+k)));dirty.add('meta');flush()}
+    setSync('記録はクラウドに保存されます（どの端末でも続きから）');
+  }catch(e){setSync('この端末にだけ保存しています')}
+}
+
+/* ---------- audio ---------- */
+let voice=null, speakingBtn=null;
+function pickVoice(){try{const vs=speechSynthesis.getVoices();voice=vs.find(v=>/en[-_]US/i.test(v.lang)&&/Samantha|Ava|Allison|Google US/i.test(v.name))||vs.find(v=>/en[-_]US/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang))||null}catch(e){}}
+try{pickVoice();speechSynthesis.addEventListener('voiceschanged',pickVoice)}catch(e){}
+function say(text,btn){
+  if(!text)return; if(speakingBtn)speakingBtn.classList.remove('on'); speakingBtn=btn||null; if(btn)btn.classList.add('on');
+  const done=()=>{if(btn)btn.classList.remove('on')};
+  const device=()=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';if(voice)u.voice=voice;u.rate=+S.rate;u.onend=u.onerror=done;speechSynthesis.speak(u);return true}catch(e){return false}};
+  if(S.engine==='claude'&&tts){tts.speak(text,{language:'en',rate:+S.rate}).then(done,()=>{if(!device())done()});return}
+  if('speechSynthesis' in window&&device())return;
+  if(tts)tts.speak(text,{language:'en',rate:+S.rate}).then(done,done);else done();
+}
+
+/* ---------- forgetting model ---------- */
+// s = 記憶率が90%に下がるまでの日数。R(t)=0.9^(t/(s*g))
+const R=(p,t)=>p&&p.l?Math.pow(.9,Math.max(0,daysBetween(p.l,t))/((p.s||1)*ST.g)):0;
+const ivl=p=>Math.max(1,Math.round((p.s||1)*ST.g*Math.log(+S.target||.9)/Math.log(.9)));
+const dueDate=p=>{const d=parse(p.l);d.setDate(d.getDate()+ivl(p));return fmt(d)};
+function migrate(){for(const p of Object.values(P)){if(p&&!p.v){p.s=p.r==='A'?Math.max(21,(p.s||1)*.4):p.r==='B'?Math.max(2,(p.s||1)*.4):1;p.v=2}}}
+const binOf=d=>d<=1?'0-1':d<=3?'2-3':d<=7?'4-7':d<=14?'8-14':d<=30?'15-30':'31+';
+function refitG(){let n=0,c=0,pr=0;for(const o of Object.values(ST.bins)){n+=o.n;c+=o.c;pr+=o.pr}if(n<30||pr<=0)return;ST.g=Math.min(2.5,Math.max(.4,c/pr))}
+function record(id,correct,ms){
+  const t=today(),p={...st(id)}; const gap=p.l?daysBetween(p.l,t):null;
+  if(gap!==null&&gap>0){const b=binOf(gap);const o=ST.bins[b]||{n:0,c:0,pr:0};o.n++;if(correct)o.c++;o.pr+=R(p,t);ST.bins[b]=o;refitG()}
+  const slow=ms>7000, later=gap!==null&&gap>0, r0=later?R(p,t):1;
+  if(correct){p.c=(p.c||0)+1;p.s=Math.min(365,later?(p.s||1)*(slow?1.8:2.6)*(1+Math.max(0,.9-r0)):Math.max(p.s||1,1));p.r=p.s>=21?'A':'B'}
+  else{p.w=(p.w||0)+1;p.r='C';p.s=Math.max(1,(p.s||1)*.3)}
+  p.v=2;p.l=t;p.t=Date.now();p.ms=Math.round(((p.ms||ms)*.6)+ms*.4);if(!p.f)p.f=t;
+  P[id]=p; const d=ST.days[t]||{n:0,c:0};d.n++;if(correct)d.c++;ST.days[t]=d; markDirty(id);
+}
+function plan(){
+  const t=today(), d=parse(t);
+  const all=W.filter(w=>{const p=P[w.id];return p&&p.r!=='N'&&p.l&&p.l!==t&&daysBetween(p.l,t)>=ivl(p)}).map(w=>w.id).sort((a,b)=>R(P[a],t)-R(P[b],t));
+  const due=all.slice(0,+S.maxRev||200);
+  const tm=fmt(new Date(d.getFullYear(),d.getMonth(),d.getDate()+1));
+  const tomorrow=W.filter(w=>{const p=P[w.id];return p&&p.r!=='N'&&p.l&&daysBetween(p.l,tm)>=ivl(p)}).length-due.length;
+  const learned=W.filter(w=>{const p=P[w.id];return p&&p.r!=='N'&&p.l});
+  const avg=learned.length?learned.reduce((a,w)=>a+R(P[w.id],t),0)/learned.length:null;
+  return {due,over:all.length-due.length,tomorrow:Math.max(0,tomorrow),avg};
+}
+function logMiss(id,pick,dir){
+  const o=ST.miss.find(x=>x.id===id); ST.miss=ST.miss.filter(x=>x.id!==id);
+  ST.miss.unshift({id,p:pick,dir,d:today(),n:(o?o.n:0)+1}); ST.miss=ST.miss.slice(0,300);
+}
+
+/* ---------- stages ---------- */
+const stageIds=k=>W.slice(k*SZ,k*SZ+SZ).map(w=>w.id);
+const floorOf=k=>Math.floor(k*FLOORS/NST);
+function floorStages(f){const ks=[];for(let k=0;k<NST;k++)if(floorOf(k)===f)ks.push(k);return ks}
+function curStage(){for(let k=0;k<NST;k++)if(!ST.stages[k])return k;return NST}
+function initStages(){for(let k=0;k<NST;k++)if(!ST.stages[k]&&stageIds(k).every(id=>P[id]&&P[id].r!=='N'&&P[id].l))ST.stages[k]=1}
+const starTxt=n=>'★'.repeat(n)+'☆'.repeat(3-n);
+function lvMix(ids){const c={};ids.forEach(id=>{const l=RAW[id].lv;c[l]=(c[l]||0)+1});return Object.entries(c).sort((a,b)=>b[1]-a[1])}
+
+const EXAM=[2027,1,14];
+function countdown(){const a=Math.round((new Date(...EXAM)-parse(today()))/864e5);$('#count').innerHTML=a>=0?`商学部 2/14 まで<br><b>${a}</b> 日`:'入試おつかれさま'}
+
+let AF=0;
+const known=()=>W.filter(w=>{const r=st(w.id).r;return r==='A'||r==='B'}).length;
+function streakN(){const t=today();let n=0;const d=parse(t);if(!ST.days[t])d.setDate(d.getDate()-1);while(ST.days[fmt(d)]){n++;d.setDate(d.getDate()-1)}return n}
+function render(){
+  countdown();
+  if(!W.length)return;
+  const cur=curStage(), done=Object.keys(ST.stages).length, kn=known(), td=(ST.days[today()]||{n:0}).n;
+  $('#ring').innerHTML=[[kn,'覚えた語'],[td,'今日の学習'],[streakN()+'<small style="font-size:14px">日</small>','連続']].map(([b,l])=>`<div><b>${b}</b><span>${l}</span></div>`).join('');
+  $('#hbar').style.width=(kn/W.length*100)+'%';
+  $('#hsub').textContent=`過去問31年分の全${W.length}語を収録。ステージ ${done}/${NST} クリア。`;
+  const cf=cur<NST?floorOf(cur):FLOORS-1;
+  $('#goStage').innerHTML=cur>=NST?`<b>全ステージ制覇</b><span>三田演説館に到着。星3つを集めよう</span><em>★</em>`:`<b>続きから：ステージ ${cur+1}</b><span>${ac(cf)}・${esc(an(cf))}（エリア ${cf+1}/${FLOORS}）・20語</span><em>→</em>`;
+  const dg=$('#goDiag'); dg.classList.toggle('main',!ST.diag&&!done); $('#goStage').classList.toggle('main',!!(ST.diag||done));
+  dg.innerHTML=ST.diag?`<b>実力診断をやり直す</b><span>前回 ${ST.diag.slice(5).replace('-','/')}。エリアごとに5問、できるエリアは飛ばします</span><em>?</em>`:`<b>まず実力診断</b><span>エリアごとに5問。4問以上正解のエリアはまとめて飛ばして、つまずいた所から始めます</span><em>→</em>`;
+  const pl=plan(), rv=$('#goRev'); rv.disabled=!pl.due.length;
+  rv.innerHTML=pl.due.length?`<b>復習</b><span>忘れかけの単語。いま解くと記憶が長持ちします</span><em>${pl.due.length}</em>`:`<b>復習なし</b><span>明日 ${pl.tomorrow}語の予定</span><em>0</em>`;
+  $$('[data-m]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.m===S.mode));
+  $$('[data-tg]').forEach(b=>b.setAttribute('aria-pressed',!!S[b.dataset.tg]));
+  $$('[data-tgv]').forEach(b=>{const [k,v]=b.dataset.tgv.split(':');b.setAttribute('aria-pressed',!!S[k]===!!+v)});
+  if($('#v-areas').classList.contains('on'))renderAreas();
+  if($('#v-area').classList.contains('on'))renderArea(AF);
+  if($('#v-miss').classList.contains('on'))missView();
+}
+function renderAreas(){
+  const cur=curStage(); let h='';
+  for(let f=0;f<FLOORS;f++){
+    if(f===0)h+=`<div class="camp">日吉キャンパス<small>1・2年生</small></div><div class="areas">`;
+    if(f===MITA)h+=`</div><div class="camp">三田キャンパス<small>3・4年生</small></div><div class="areas">`;
+    const ks=floorStages(f); if(!ks.length)continue;
+    const c=ks.filter(k=>ST.stages[k]).length, here=ks.includes(cur), all=c===ks.length, lock=!c&&ks[0]>cur&&!here;
+    const mix=lvMix(ks.flatMap(stageIds)).slice(0,1).map(([l])=>LV[l]).join('');
+    h+=`<button class="ar${here?' here':''}${all?' done':''}${lock?' lock':''}" data-area="${f}"><span class="anum">${f+1}</span><b>${esc(an(f))}${f===FLOORS-1?'（ゴール）':''}</b><span class="meta">ステージ ${ks[0]+1}〜${ks[ks.length-1]+1}・${mix}${here?'・いまここ':''}</span><span class="pc">${c}/${ks.length}</span><span class="bar2"><i style="width:${c/ks.length*100}%"></i></span></button>`;
+  }
+  $('#areas').innerHTML=h+'</div>';
+}
+function renderArea(f){
+  const cur=curStage(), ks=floorStages(f), ids=ks.flatMap(stageIds), c=ks.filter(k=>ST.stages[k]).length;
+  $('#aCamp').textContent=`${ac(f)}キャンパス・エリア ${f+1}/${FLOORS}`;
+  $('#aName').textContent=an(f);
+  $('#aInfo').textContent=`${ks.length}ステージ・${ids.length}語・クリア ${c}/${ks.length}。${lvMix(ids).map(([l,n])=>`${LV[l]} ${n}`).join('・')}`;
+  $('#tower').innerHTML=ks.map(k=>{const s=ST.stages[k]||0, st2=s?'done':k===cur?'now':ST.stages[k-1]?'open':'lock';const sk=s===1&&ST.skip[k];return `<button class="stg ${st2}${sk?' skip':''}" data-st="${k}" aria-label="ステージ${k+1}${sk?' 飛び級':s?` 星${s}`:st2==='lock'?' 未開放':''}">${st2==='lock'?LOCK:k+1}${s?`<i>${sk?'飛び級':starTxt(s)}</i>`:''}</button>`}).join('');
+  const eb=$('#goExam'), left=ks.filter(k=>!ST.stages[k]).length; eb.hidden=!left;
+  if(left){eb.innerHTML=`このエリアの飛び級試験を受ける<small>残り${left}ステージから3語ずつ。全問正解したステージは飛ばせます</small>`;eb.dataset.exam=f}
+}
+function go(v){
+  $$('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));
+  const tab=v==='areas'||v==='area'?'home':v; $$('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===tab));
+  window.scrollTo(0,0);
+  if(v==='list')list(); if(v==='stats')stats(); if(v==='miss')missView(); if(v==='areas')renderAreas(); if(v==='area'){renderArea(AF);setTimeout(()=>{const n=$('.stg.now');if(n)n.scrollIntoView({block:'center'})},50)}
+}
+
+/* ---------- range sheet (flash / quiz) ---------- */
+function bands(){const n=W.length,b=[[0,500],[500,1000],[1000,2000],[2000,3000],[3000,4500],[4500,n]].filter(([a])=>a<n);return b.map(([a,z])=>[a,Math.min(z,n)])}
+function rangeIds(){
+  const g=S.rg, sel=g.sel||'b0'; let ids;
+  if(sel==='all')ids=W.map(w=>w.id);
+  else if(sel[0]==='b'){const [a,z]=bands()[+sel.slice(1)]||[0,W.length];ids=W.slice(a,z).map(w=>w.id)}
+  else ids=floorStages(+sel.slice(1)).flatMap(stageIds);
+  const ms=new Set(ST.miss.map(m=>m.id));
+  ids=ids.filter(id=>{const r=st(id).r;return g.tgt==='new'?r==='N':g.tgt==='weak'?(r==='C'||ms.has(id)):g.tgt==='known'?(r==='A'||r==='B'):true});
+  return ids;
+}
+function rangeSheet(mode){
+  S.rg=Object.assign({sel:'b0',tgt:'all',n:'20',ord:'rand',dir:'ej'},S.rg||{}); const g=S.rg;
+  const chips=(k,opts)=>`<div class="chips">${opts.map(([v,l])=>`<button data-rg="${k}:${v}" aria-pressed="${g[k]===v}">${l}</button>`).join('')}</div>`;
+  const ids=rangeIds(), cnt=g.n==='all'?ids.length:Math.min(+g.n,ids.length);
+  $('#sheetCard').innerHTML=`<div class="shh"><small>${mode==='flash'?'めくって覚える':'4択で確かめる'}</small><h3>${mode==='flash'?'フラッシュカード':'4択テスト'}</h3></div>
+  <label class="opt"><span>範囲</span><select id="rgSel"><optgroup label="出題回数の多い順">${bands().map(([a,z],i)=>`<option value="b${i}"${g.sel==='b'+i?' selected':''}>${a+1}〜${z}位</option>`).join('')}<option value="all"${g.sel==='all'?' selected':''}>全${W.length}語</option></optgroup><optgroup label="エリアで選ぶ">${AREA.map((x,f)=>`<option value="a${f}"${g.sel==='a'+f?' selected':''}>${f+1}. ${x[0]}・${x[1]}</option>`).join('')}</optgroup></select></label>
+  <div class="opt"><span>対象</span>${chips('tgt',[['all','すべて'],['new','未学習'],['weak','苦手（C・ミス帳）'],['known','覚えた語']])}</div>
+  <div class="opt"><span>${mode==='flash'?'枚数':'問題数'}</span>${chips('n',[['10','10'],['20','20'],['50','50'],['100','100'],...(mode==='flash'?[['all','全部']]:[])])}</div>
+  <div class="opt"><span>順番</span>${chips('ord',[['rand','ランダム'],['freq','出題回数順']])}</div>
+  ${mode==='flash'?`<div class="opt"><span>向き</span>${chips('dir',[['ej','英語→意味'],['je','意味→英語']])}</div>`:''}
+  <p class="cnt">該当 ${ids.length}語 → ${cnt}${mode==='flash'?'枚':'問'}で始めます</p>
+  <div class="sbtns"><button class="gold" data-start="${mode}"${cnt?'':' disabled'}>はじめる</button><button class="ghost" id="closeSheet">閉じる</button></div>`;
+  $('#sheet').classList.add('on'); $('#sheet').dataset.mode=mode;
+  $('#rgSel').addEventListener('change',e=>{S.rg.sel=e.target.value;saveMeta();rangeSheet(mode)});
+}
+function startRange(mode){
+  const g=S.rg; let ids=rangeIds(); if(g.ord==='rand')ids=shuffle(ids); if(g.n!=='all')ids=ids.slice(0,+g.n);
+  $('#sheet').classList.remove('on'); if(!ids.length)return;
+  if(mode==='flash')flash(ids); else quiz(ids,'free','4択テスト',r=>afterTest(r,'テスト',null));
+}
+
+
+/* ---------- placement test ---------- */
+let DG=null;
+function diag(){DG={f:0,pass:[],res:[],ok:0,n:0};diagArea()}
+function diagArea(){
+  if(DG.f>=FLOORS)return diagEnd();
+  const ids=shuffle(floorStages(DG.f).flatMap(stageIds)).slice(0,5);
+  quiz(ids,'diag',`実力診断 ${DG.f+1}/${FLOORS}「${an(DG.f)}」`,r=>{
+    DG.res.push([DG.f,r.ok,r.ids.length]); DG.ok+=r.ok; DG.n+=r.ids.length;
+    if(r.ok>=r.ids.length-1){DG.pass.push(DG.f);DG.f++;diagArea()} else diagEnd();
+  });
+}
+function diagEnd(){
+  const t=today(); let words=0;
+  DG.pass.forEach(f=>floorStages(f).forEach(k=>{if(!ST.stages[k]){ST.stages[k]=1;ST.skip[k]=1}stageIds(k).forEach(id=>{const p=P[id];if(!p||p.r==='N'){P[id]={r:'A',s:14+Math.floor(Math.random()*14),l:t,f:t,t:Date.now(),v:2,sk:1};dirty.add(chunkOf(id));words++}})}));
+  ST.diag=t; saveMeta();
+  const start=Math.min(DG.f,FLOORS-1), last=DG.pass.length?DG.pass[DG.pass.length-1]:-1;
+  screen(`<div class="res"><div class="clr"><small>PLACEMENT</small><h3>${last<0?'協生館から始めよう':DG.f>=FLOORS?'全エリア突破':`${esc(an(last))}まで突破`}</h3><p style="margin:8px 0 0;opacity:.85;font-size:14px">${last<0?'最初のエリアから1ステージずつ進めるのが近道です。':`${DG.pass.length}エリア・${words}語を「知っている語」として登録しました。2〜4週間後の復習で本当に覚えているか確かめます。`}</p></div>
+  <div class="nums"><div><b>${DG.n}</b><span>出題</span></div><div><b>${DG.ok}</b><span>正解</span></div><div><b style="color:var(--B)">${DG.pass.length}</b><span>飛ばしたエリア</span></div></div>
+  <table class="tbl" style="margin-top:14px">${DG.res.map(([f,ok,n])=>`<tr><td>${f+1}. ${esc(an(f))}</td><td>${ok}/${n} ${ok>=n-1?'突破':'ここから'}</td></tr>`).join('')}</table></div>`,
+  DG.f>=FLOORS?[['閉じる','gold',close]]:[['閉じる','ghost',close],[`${esc(an(start))}から始める`,'gold',()=>{close();AF=start;go('area')}]]);
+}
+
+/* ---------- flashcards ---------- */
+let FL=null;
+function flash(ids){FL={q:[...ids],i:0,ok:[],ng:[],all:[...ids]};phase='flash';open();showFlash()}
+function flashHTML(w,flip){
+  const je=S.rg&&S.rg.dir==='je';
+  const front=je?`${tags(w)}<div class="mean" style="margin-top:28px;font-size:26px;text-align:center">${esc(w.m)}</div>`:head(w);
+  const back=je?`${head(w)}${backHTML(w,S.mode).replace(/^<div class="mean">.*?<\/div>/,'')}`:backHTML(w,S.mode);
+  return `<div class="card fc ${S.mode}${flip?' flip':''}" id="fcard">${front}<div class="reveal">タップでめくる・左右にスワイプ</div><div class="back">${back}</div></div>`;
+}
+function showFlash(){
+  if(FL.i>=FL.q.length)return flashEnd();
+  const w=RAW[FL.q[FL.i]]; phase='flash'; progress(FL.i,FL.q.length,`カード（覚えた ${FL.ok.length}・まだ ${FL.ng.length}）`);
+  $('#stage').innerHTML=flashHTML(w,false);
+  $('#acts').innerHTML=`<button class="no" id="fNo">まだ</button><button class="yes" id="fYes">覚えた</button><p class="keys">スペース：めくる／← まだ　→ 覚えた</p>`;
+  if(S.voice==='auto'&&!(S.rg&&S.rg.dir==='je'))say(w.w);
+}
+function flipFlash(){const c=$('#fcard');if(!c)return;c.classList.toggle('flip');if(c.classList.contains('flip')&&S.voice==='auto'&&S.rg&&S.rg.dir==='je')say(RAW[FL.q[FL.i]].w)}
+function flashAnswer(ok){
+  if(!FL||FL.i>=FL.q.length)return; const id=FL.q[FL.i]; (ok?FL.ok:FL.ng).push(id); record(id,ok,2500); FL.i++; showFlash();
+}
+function flashEnd(){
+  const ng=[...FL.ng], all=[...FL.all];
+  screen(`<div class="res"><div class="clr"><small>FLASHCARDS</small><h3>${ng.length?'おつかれさま':'全部覚えた'}</h3><p style="margin:8px 0 0;opacity:.85;font-size:14px">「まだ」の語は苦手（C）として記録し、明日の復習に出します。</p></div><div class="nums"><div><b>${FL.q.length}</b><span>枚</span></div><div><b>${FL.ok.length}</b><span>覚えた</span></div><div><b style="color:var(--C)">${ng.length}</b><span>まだ</span></div></div>${wlist(ng)}</div>`,
+    [...(ng.length?[[`「まだ」の${ng.length}語をもう一度`,'gold',()=>flash(shuffle(ng))]]:[]),[`この${all.length}語を4択で確認`,'ghost',()=>quiz(all.slice(0,100),'free','4択テスト',r=>afterTest(r,'テスト',null))],['閉じる','ghost',close]]);
+}
+/* ---------- card / test ---------- */
+let phase='', RUN=null, CARD=null, shownAt=0, answered=false, hideSeq=0, ACTS=[], FLOW=null;
+function hl(text,w){if(!text)return '';const forms=new Set([w.w,...(w.f||'').split(', ')].filter(Boolean).map(x=>x.toLowerCase()));return esc(text).replace(/[A-Za-z][A-Za-z'-]*/g,m=>forms.has(m.toLowerCase())?`<mark>${m}</mark>`:m)}
+function tags(w){const p=st(w.id);return `<div class="tag"><span class="rk" style="background:${p.r==='N'?'var(--navy)':RC[p.r]}">${p.r==='N'?'新出':RK[p.r]}</span><span>${esc(w.pos||'')}</span><span>${LV[w.lv]||''}</span><span>過去問 ${w.y}年度・${w.t}回</span></div>`}
+function head(w){return `${tags(w)}<div class="word en">${esc(w.w)}</div><div class="ipa">${w.ipa?`<span class="en">/${esc(w.ipa)}/</span>`:''}<button class="spk" data-say="${esc(w.w)}" aria-label="発音を聞く">${SPK}</button></div>`}
+function backHTML(w,mode){
+  let h=`<div class="mean">${esc(w.m)}</div>`;
+  if(mode!=='fast'){
+    if(w.ph)h+=`<div class="row"><h4>フレーズ</h4><div class="inline"><button class="spk" data-say="${esc(w.ph)}" aria-label="フレーズを聞く">${SPK}</button><p><span class="en">${hl(w.ph,w)}</span><br><span class="ja">${esc(w.phj)}</span></p></div></div>`;
+    if(w.ke)h+=`<div class="row"><h4>慶應商の過去問から（${esc(w.ky)}年度）</h4><div class="inline"><button class="spk" data-say="${esc(w.ke)}" aria-label="過去問の文を聞く">${SPK}</button><p class="en">${hl(w.ke,w)}</p></div></div>`;
+    if(w.e)h+=`<div class="row"><h4>例文</h4><div class="inline"><button class="spk" data-say="${esc(w.e)}" aria-label="例文を聞く">${SPK}</button><p><span class="en">${hl(w.e,w)}</span><br><span class="ja">${esc(w.ej)}</span></p></div></div>`;
+  }
+  if(mode==='full'){
+    if(w.rel)h+=`<div class="row"><h4>派生語・類義語</h4><p>${esc(w.rel)}</p></div>`;
+    if(w.n)h+=`<div class="row"><h4>入試ポイント</h4><p>${esc(w.n)}</p></div>`;
+    if(w.f)h+=`<div class="row"><h4>過去問に出た形</h4><p class="en">${esc(w.f)}</p></div>`;
+    const p=st(w.id);if(p.l)h+=`<div class="row"><h4>あなたの記録</h4><p>正解 ${p.c||0} ／ 不正解 ${p.w||0}・最後の学習 ${p.l}<br>いまの記憶率 ${Math.round(R(p,today())*100)}%・次の復習 ${dueDate(p)}</p></div>`;
+  }
+  return h;
+}
+function cardHTML(w,mode,flipped){
+  const front=mode==='phrase'&&(w.ph||w.e)?`${tags(w)}<div class="front-ph en">${hl(w.ph||w.e,w)}</div><div class="ipa" style="margin-top:10px"><span class="en word" style="font-size:26px;margin:0">${esc(w.w)}</span>${w.ipa?`<span class="en">/${esc(w.ipa)}/</span>`:''}<button class="spk" data-say="${esc(w.ph||w.w)}" aria-label="聞く">${SPK}</button></div>`:head(w);
+  return `<div class="card ${mode}${flipped?' flip':''}" id="card">${front}<div class="reveal">タップして意味を見る</div><div class="back">${backHTML(w,mode)}</div></div>`;
+}
+function progress(i,n,label){$('#progBar').style.width=(n?i/n*100:0)+'%';$('#progTxt').textContent=`${label} ${Math.min(i+1,n)}/${n}`}
+function open(){$('#study').classList.add('on');document.body.style.overflow='hidden'}
+function close(){$('#study').classList.remove('on');document.body.style.overflow='';phase='';FLOW=null;FL=null;render();if($('#v-stats').classList.contains('on'))stats()}
+function screen(html,btns){
+  phase='res'; $('#progBar').style.width='100%'; $('#stage').innerHTML=html; ACTS=btns.map(b=>b[2]);
+  $('#acts').innerHTML=btns.map((b,i)=>`<button class="${b[1]}${btns.length===1?' full':''}" data-act="${i}">${b[0]}</button>`).join('');
+  $('#stage').scrollTop=0;
+}
+
+/* cards */
+function cards(ids,label,done){CARD={q:[...ids],i:0,ok:new Set(),label,done};phase='card';open();showCard()}
+function showCard(){
+  if(CARD.i>=CARD.q.length){const again=CARD.q.filter(id=>!CARD.ok.has(id));if(again.length){CARD.q=again;CARD.i=0}else{CARD.done();return}}
+  const w=RAW[CARD.q[CARD.i]]; phase='card'; progress(CARD.i,CARD.q.length,CARD.label);
+  $('#stage').innerHTML=cardHTML(w,S.mode,false);
+  $('#acts').innerHTML=`<button class="pri full" id="flip">意味を見る</button><p class="keys">スペース：めくる／← まだ　→ 覚えた</p>`;
+  if(S.voice==='auto')say(w.w);
+}
+function flipCard(){$('#card').classList.add('flip');$('#acts').innerHTML=`<button class="no" id="cNo">まだ</button><button class="yes" id="cYes">覚えた</button><p class="keys">← まだ　／　→ 覚えた</p>`}
+function cardAnswer(ok){
+  const id=CARD.q[CARD.i]; if(ok)CARD.ok.add(id);
+  const p={...st(id)}; if(!p.f){p.f=today();p.r=p.r==='N'?'C':p.r;p.l=p.l||today();p.v=2;p.t=Date.now();P[id]=p;markDirty(id)}
+  CARD.i++; showCard();
+}
+
+/* quiz */
+function quiz(ids,kind,label,done){RUN={ids:shuffle(ids),i:0,ok:0,wrongs:[],kind,label,done};phase='test';open();showQ()}
+function pickDistractors(w){
+  const pool=W.filter(x=>x.id!==w.id&&x.m&&x.pos&&w.pos&&x.pos[0]===w.pos[0]&&first(x.m)!==first(w.m));
+  const src=pool.length>10?pool:W.filter(x=>x.id!==w.id&&x.m);
+  const out=new Set();while(out.size<3&&out.size<src.length)out.add(src[Math.floor(Math.random()*src.length)]);return [...out];
+}
+function showQ(){
+  if(RUN.i>=RUN.ids.length){RUN.done(RUN);return}
+  const w=RAW[RUN.ids[RUN.i]]; phase='test'; answered=false; progress(RUN.i,RUN.ids.length,RUN.label);
+  const dir=RUN.dir=S.test==='mix'?(Math.random()<.5?'ej':'je'):S.test;
+  const opts=shuffle([w,...pickDistractors(w)]);
+  $('#stage').innerHTML=`<div class="card tcard">${dir==='ej'?head(w)+'<div class="q">意味として正しいものは？</div>':tags(w)+`<div class="mean" style="margin-top:20px;font-size:25px">${esc(w.m)}</div><div class="q">この意味の英単語は？</div>`}<div class="choices${S.hide?' hid':''}">${opts.map(o=>`<button data-id="${o.id}" class="${dir==='je'?'en':''}">${esc(dir==='ej'?first(o.m):o.w)}</button>`).join('')}</div><div class="idk"><button data-id="-1">わからない</button></div></div>`;
+  $('#acts').innerHTML=''; shownAt=performance.now();
+  if(dir==='ej'&&S.voice==='auto')say(w.w);
+  if(S.hide){const my=++hideSeq;setTimeout(()=>{if(my===hideSeq)revealChoices()},1500)}
+}
+function revealChoices(){const c=$('.choices.hid');if(c){c.classList.remove('hid');shownAt=performance.now()}}
+function answer(btn){
+  if(answered)return; answered=true; hideSeq++; revealChoices();
+  const w=RAW[RUN.ids[RUN.i]], pick=+btn.dataset.id, ok=pick===w.id, ms=performance.now()-shownAt;
+  $$('.choices button,.idk button').forEach(b=>{b.disabled=true;if(+b.dataset.id===w.id)b.classList.add('ok')}); if(!ok)btn.classList.add('ng');
+  record(w.id,ok,ms);
+  if(ok&&(RUN.kind==='stage'||RUN.kind==='exam'||RUN.kind==='diag')&&ms<4000){P[w.id].r='A';P[w.id].s=Math.max(P[w.id].s||1,21);markDirty(w.id)}
+  if(ok)RUN.ok++; else {RUN.wrongs.push(w.id);logMiss(w.id,pick,RUN.dir);saveMeta()}
+  if(RUN.dir==='je'&&S.voice==='auto')say(w.w);
+  if(ok&&S.mode==='fast'){setTimeout(()=>{RUN.i++;showQ()},550)}
+  else{
+    $('#stage').querySelector('.card').insertAdjacentHTML('afterend',`<div class="card" style="margin-top:12px;flex:none;min-height:0">${backHTML(w,ok?S.mode:'full')}</div>`);
+    $('#acts').innerHTML=`<button class="pri full" id="nextQ">次へ</button>`;
+    const okb=$('.choices .ok');if(okb)okb.scrollIntoView({block:'center'});
+  }
+}
+const wlist=ids=>ids.length?`<ul class="wl">${ids.map(id=>`<li><b>${esc(RAW[id].w)}</b><span>${esc(RAW[id].m)}</span></li>`).join('')}</ul>`:'';
+const aiBox=()=>sampleFn?`<div class="ai" id="aibox"><div class="ai-h">${AIICON}AIコーチ</div><p class="ai-t">分析中…</p></div>`:'';
+
+/* ---------- AI feedback ---------- */
+let aiBusy=false;
+async function aiFeedback(ids,out){
+  if(!sampleFn||!ids.length||!out)return; if(aiBusy){out.textContent='ほかの分析が終わるまで少しお待ちください。';return} aiBusy=true;
+  const items=ids.slice(0,15).map(id=>{const w=RAW[id],m=ST.miss.find(x=>x.id===id),pk=m&&m.p>=0?RAW[m.p]:null;
+    return `- ${w.w}（${w.pos||''}）正しい意味：${first(w.m)}${pk?` ／ 選んだ誤答：${m.dir==='je'?pk.w:first(pk.m)}`:' ／ 「わからない」を選んだ'}${m&&m.n>1?` ／ これまで${m.n}回ミス`:''}${w.rel?` ／ 関連語：${w.rel}`:''}`}).join('\n');
+  const prompt=`あなたは大学受験の英語コーチです。慶應義塾大学商学部を目指す高校生が、英単語の4択テストで次の単語を間違えました。\n\n${items}\n\n日本語で、短く具体的にフィードバックしてください。\n形式：\n1行目は「傾向：」で始め、間違い方の共通点を1〜2文で（形の似た語との混同、品詞の取り違え、意味の一部だけ覚えている、など）。\n空行のあと、単語ごとに1行ずつ「単語 ─ 覚え方のコツ」を書く。コツは語源・似た語との違い・イメージ・入試での出方のどれかを使った1文。誤答を選んだ語は、その誤答とどう区別するかを書く。\n全体で450字以内。前置き、励ましの決まり文句、マークダウン記号は使わない。`;
+  out.textContent='AIコーチが分析中…';
+  try{
+    const r=await sampleFn(prompt,{modelTier:'quick',onText:({text})=>{out.textContent=text}});
+    out.textContent=r.text; ST.fb={d:today(),t:r.text}; saveMeta();
+  }catch(e){
+    if(e&&e.code==='not_granted'){sampleFn=null;const b=out.closest('.ai');if(b)b.hidden=true}
+    else out.textContent=e&&e.code==='rate_limited'?'いまは混み合っています。少し時間をおいて、ミス帳からもう一度試せます。':'いまはAIの解説を取得できませんでした。ミス帳からもう一度試せます。';
+  }
+  aiBusy=false;
+}
+
+/* ---------- flows ---------- */
+function playStage(k){
+  $('#sheet').classList.remove('on');
+  const ids=stageIds(k); FLOW={k,first:null,prevFloor:floorOf(curStage()>=NST?NST-1:curStage())};
+  quiz(ids,'stage',`ステージ${k+1}`,r=>{
+    FLOW.first={ok:r.ok,n:r.ids.length,wrongs:[...r.wrongs]};
+    if(!r.wrongs.length)return stageClear();
+    screen(`<div class="res"><h3>仕分け完了</h3><p class="lead">わかった語は飛ばして、わからなかった語だけ覚えます。</p><div class="nums"><div><b>${r.ids.length}</b><span>テスト</span></div><div><b>${r.ok}</b><span>わかった</span></div><div><b style="color:var(--C)">${r.wrongs.length}</b><span>これから覚える</span></div></div>${wlist(r.wrongs)}</div>`,
+      [[`わからなかった${r.wrongs.length}語をカードで覚える`,'gold',()=>learnLoop(r.wrongs,k)]]);
+  });
+}
+function learnLoop(ids,k){
+  cards(ids,`ステージ${k+1} カード`,()=>quiz(ids,'re',`ステージ${k+1} 確認`,r=>{
+    if(!r.wrongs.length)return stageClear();
+    screen(`<div class="res"><h3>あと${r.wrongs.length}語</h3><p class="lead">まだあやしい語をもう一度カードで見て、確認テストに合格したらクリアです。</p>${wlist(r.wrongs)}</div>`,[[`もう一度カードで覚える`,'gold',()=>learnLoop(r.wrongs,k)]]);
+  }));
+}
+function stageClear(){
+  const k=FLOW.k, f=FLOW.first, rate=f.ok/f.n, stars=rate>=.95?3:rate>=.8?2:1, prev=ST.stages[k]||0;
+  ST.stages[k]=Math.max(prev,stars); saveMeta();
+  const nx=curStage(), newF=nx<NST?floorOf(nx):FLOORS-1, up=nx<NST&&newF>(FLOW.prevFloor||0);
+  screen(`<div class="res"><div class="clr"><small>STAGE ${k+1} CLEAR</small><h3>ステージ${k+1} クリア</h3><div class="stars">${[1,2,3].map(i=>`<i class="${i<=stars?'on':''}">★</i>`).join('')}</div><p style="margin:10px 0 0;opacity:.85;font-size:14px">${stars===3?'最初のテストでほぼ全問正解。':stars===2?'最初のテストで8割以上正解。':'わからない語を覚えきってクリア。'}${prev>stars?`（ベストは星${prev}）`:''}</p>${up?`<p style="margin:10px 0 0;color:#ff9aa8;font-weight:900">${newF===MITA?'三田キャンパスに到着。':''}${esc(an(newF))} に到達。</p>`:''}</div>
+    <div class="nums"><div><b>${f.n}</b><span>出題</span></div><div><b>${f.ok}</b><span>最初から正解</span></div><div><b style="color:var(--C)">${f.wrongs.length}</b><span>覚えた語</span></div></div>${f.wrongs.length?aiBox():''}</div>`,
+    nx<NST?[['閉じる','ghost',close],[`ステージ${nx+1}へ進む`,'gold',()=>playStage(nx)]]:[['閉じる','gold',close]]);
+  if(f.wrongs.length)aiFeedback(f.wrongs,$('#aibox .ai-t'));
+}
+function review(){
+  const pl=plan(); if(!pl.due.length){close();return}
+  const part=pl.due.slice(0,30);
+  quiz(part,'rev',`復習（残り${pl.due.length}語）`,r=>afterTest(r,'復習',review));
+}
+function afterTest(r,name,more){
+  const n=r.ids.length, rest=r.kind==='rev'?plan().due.length:0;
+  const btn=rest?[`続けて復習（あと${rest}語）`,'gold',more]:['閉じる','gold',close];
+  screen(`<div class="res"><h3>${r.ok===n?'全問正解。':r.ok/n>=.8?'その調子。':'おつかれさま。'}</h3><div class="nums"><div><b>${n}</b><span>${name}</span></div><div><b>${r.ok}</b><span>正解</span></div><div><b style="color:var(--C)">${n-r.ok}</b><span>ミス帳へ</span></div></div>${wlist(r.wrongs)}${r.wrongs.length?aiBox():''}</div>`,
+    r.wrongs.length?[['間違えた語をカードで確認','ghost',()=>cards(r.wrongs,'確認',()=>afterCards(rest,more))],btn]:[btn]);
+  if(r.wrongs.length)aiFeedback(r.wrongs,$('#aibox .ai-t'));
+}
+function afterCards(rest,more){if(rest)more();else close()}
+
+/* ---------- floor exam ---------- */
+function examSheet(f){
+  const ks=floorStages(f).filter(k=>!ST.stages[k]); if(!ks.length){toast(`${an(f)} はすべてクリア済みです`);return}
+  const ids=ks.flatMap(stageIds);
+  $('#sheetCard').innerHTML=`<div class="shh"><small>${lvMix(ids).map(([l,n])=>`${LV[l]} ${n}語`).join('・')}</small><h3>${esc(an(f))} 飛び級試験</h3></div>
+  <p style="margin:12px 0">まだクリアしていない <b>${ks.length}ステージ</b>（${ids.length}語）から、ステージごとに3語ずつ、全<b>${ks.length*3}問</b>出します。</p>
+  <ul class="note" style="margin:0 0 16px;padding-left:1.2em;line-height:1.8"><li>3問とも正解したステージは、飛ばしてクリアになります。</li><li>飛ばしたステージの残りの語は「知っている語」として登録し、忘却曲線にそって2〜4週間後の復習で本当に覚えているか確かめます。</li><li>1問でも間違えたステージは、ふつうに挑戦します。間違えた語はミス帳へ。</li><li>当てずっぽうは逆効果なので、わからない語は「わからない」を選んでください。</li></ul>
+  <div class="sbtns"><button class="gold" data-examgo="${f}">試験を受ける（${ks.length*3}問）</button><button class="ghost" id="closeSheet">閉じる</button></div>`;
+  $('#sheet').classList.add('on');
+}
+function floorExam(f){
+  $('#sheet').classList.remove('on');
+  const ks=floorStages(f).filter(k=>!ST.stages[k]), pick={};
+  ks.forEach(k=>pick[k]=shuffle(stageIds(k)).slice(0,3));
+  quiz(ks.flatMap(k=>pick[k]),'exam',`${an(f)} 飛び級`,r=>{
+    const bad=new Set(r.wrongs), passed=ks.filter(k=>pick[k].every(id=>!bad.has(id))), left=ks.filter(k=>!passed.includes(k)), t=today();
+    passed.forEach(k=>{ST.stages[k]=ST.stages[k]||1;ST.skip[k]=1;stageIds(k).forEach(id=>{const p=P[id];if(!p||p.r==='N'){P[id]={r:'A',s:14+Math.floor(Math.random()*14),l:t,f:t,t:Date.now(),v:2,sk:1};dirty.add(chunkOf(id))}})});
+    saveMeta();
+    const words=passed.reduce((a,k)=>a+stageIds(k).length,0), all=!left.length;
+    screen(`<div class="res"><div class="clr"><small>AREA ${f+1} EXAM</small><h3>${all?`${esc(an(f))} 突破`:passed.length?`${passed.length}ステージを飛び級`:'今回は飛び級なし'}</h3><p style="margin:8px 0 0;opacity:.85;font-size:14px">${all?`${esc(an(f))} の全ステージを飛ばしました。`:passed.length?`${words}語ぶんを飛ばしました。残り${left.length}ステージは1つずつ挑戦しましょう。`:'このエリアは1ステージずつ進めるのが近道です。'}</p></div>
+      <div class="nums"><div><b>${r.ids.length}</b><span>出題</span></div><div><b>${r.ok}</b><span>正解</span></div><div><b style="color:var(--acc)">${passed.length}/${ks.length}</b><span>飛び級</span></div></div>${left.length?`<p class="note" style="margin-top:14px">残り：${left.map(k=>`ステージ${k+1}`).join('・')}</p>`:''}${wlist(r.wrongs)}${r.wrongs.length?aiBox():''}</div>`,
+      left.length?[['閉じる','ghost',close],[`ステージ${left[0]+1}に挑戦`,'gold',()=>playStage(left[0])]]:[['閉じる','gold',close]]);
+    if(r.wrongs.length)aiFeedback(r.wrongs,$('#aibox .ai-t'));
+  });
+}
+
+/* ---------- stage sheet ---------- */
+function stageSheet(k){
+  const cur=curStage(); if(k>cur&&!ST.stages[k-1]){toast('前のステージをクリアすると挑戦できます');return}
+  const ids=stageIds(k), s=ST.stages[k]||0, known=ids.filter(id=>{const r=st(id).r;return r==='A'||r==='B'}).length;
+  $('#sheetCard').innerHTML=`<div class="shh"><small>${ac(floorOf(k))}・${esc(an(floorOf(k)))} ・ ${lvMix(ids).map(([l,n])=>`${LV[l]} ${n}語`).join('・')}</small><h3>ステージ ${k+1}</h3><div style="color:var(--acc);font-size:22px;margin-top:4px">${starTxt(s)}</div></div>
+  <div class="wchips">${ids.map(id=>{const r=st(id).r;return `<span class="en ${r==='A'||r==='B'?'k':r==='C'?'x':''}">${esc(RAW[id].w)}</span>`}).join('')}</div>
+  <p class="note" style="margin:0 0 14px">まず20語を4択テストで仕分け（選択肢は${S.hide?'1.5秒隠れます':'すぐ表示'}）。わからなかった語だけカードで覚えて、確認テストに合格したらクリア。最初のテストの正解率で星が決まります。${known?`いま覚えている語 ${known}/20。`:''}</p>
+  <div class="sbtns"><button class="gold" data-play="${k}">${s?'もう一度挑戦する':'挑戦する'}</button><button class="ghost" id="closeSheet">閉じる</button></div>`;
+  $('#sheet').classList.add('on');
+}
+
+/* ---------- miss view ---------- */
+function missView(){
+  const L=ST.miss.filter(m=>RAW[m.id]);
+  $('#coachT').textContent=ST.fb?ST.fb.t:'間違えた単語がたまると、間違い方の傾向と覚え方のコツを解説します。';
+  $('#coachGo').disabled=!L.length; $('#missTest').disabled=!L.length;
+  $('#mlist').innerHTML=L.length?L.slice(0,150).map(m=>{const w=RAW[m.id],pk=m.p>=0?RAW[m.p]:null;return `<li data-id="${m.id}"><span class="w">${esc(w.w)}</span><span class="m">${esc(first(w.m))}</span><span class="x">${pk?`「${esc(m.dir==='je'?pk.w:first(pk.m))}」と取り違え`:'「わからない」'}・${esc(m.d.slice(5).replace('-','/'))}</span><span class="c"><b>${m.n}</b>回</span></li>`}).join(''):'<li class="empty" style="display:block;cursor:default">まだミスはありません。ステージに挑戦すると、間違えた語がここに集まります。</li>';
+}
+
+/* ---------- list ---------- */
+let shown=60;
+function list(){
+  const q=$('#q').value.trim().toLowerCase(), fr=$('#fRank').value, fl=$('#fLv').value;
+  const items=W.filter(w=>(!fr||st(w.id).r===fr)&&(!fl||w.lv===fl)&&(!q||w.w.toLowerCase().includes(q)||(w.m||'').includes(q)));
+  $('#lst').innerHTML=items.slice(0,shown).map(w=>{const r=st(w.id).r;return `<li data-id="${w.id}"><span class="badge" style="background:${RC[r]}">${r==='N'?'・':r}</span><span class="w">${esc(w.w)}</span><span class="n">${w.y}年度 ${w.t}回</span><span class="m">${esc(w.m)}</span></li>`}).join('');
+  $('#more').style.display=items.length>shown?'block':'none';
+}
+function detail(id){const w=RAW[id];$('#sheetCard').innerHTML=head(w)+`<div class="back" style="display:block">${backHTML(w,'full')}</div><div class="sbtns" style="margin-top:16px"><button class="pri" id="closeSheet">閉じる</button></div>`;$('#sheet').classList.add('on');if(S.voice==='auto')say(w.w)}
+
+/* ---------- stats ---------- */
+function stats(){
+  const cnt={N:0,C:0,B:0,A:0};W.forEach(w=>cnt[st(w.id).r]++);
+  const t=today(); let streak=0;const d=parse(t);if(!ST.days[t])d.setDate(d.getDate()-1);while(ST.days[fmt(d)]){streak++;d.setDate(d.getDate()-1)}
+  const pl=plan();
+  $('#kpi').innerHTML=[[Object.keys(ST.stages).length+'/'+NST,'クリアしたステージ'],[cnt.A+cnt.B,'覚えた語（A+B）'],[streak+'日','連続学習'],[pl.avg===null?'–':Math.round(pl.avg*100)+'%','いまの推定記憶率']].map(([b,s])=>`<div><b>${b}</b><span>${s}</span></div>`).join('');
+  $('#rankBar').innerHTML=['A','B','C','N'].map(k=>`<i style="width:${W.length?cnt[k]/W.length*100:0}%;background:${RC[k]}"></i>`).join('');
+  $('#rankLeg').innerHTML=[['A','A 3週間以上もつ'],['B','B 覚えた'],['C','C 苦手'],['N','未学習']].map(([k,l])=>`<span><i class="dot" style="background:${RC[k]}"></i>${l} <b>${cnt[k]}</b></span>`).join('');
+  const arr=[];const dd=parse(t);dd.setDate(dd.getDate()-29);for(let i=0;i<30;i++){arr.push((ST.days[fmt(dd)]||{n:0}).n);dd.setDate(dd.getDate()+1)}
+  const mx=Math.max(10,...arr);$('#days').innerHTML=arr.some(v=>v)?arr.map(v=>`<i style="height:${v/mx*100}%" title="${v}語"></i>`).join(''):'<p class="empty" style="grid-column:1/-1">テストを受けると、ここに毎日の学習量が並びます。</p>';
+  drawCurve();
+  const by={};W.forEach(w=>{const p=P[w.id];if(!p||!(p.c||p.w))return;const k=LV[w.lv]||'その他';by[k]=by[k]||{c:0,n:0};by[k].c+=p.c||0;by[k].n+=(p.c||0)+(p.w||0)});
+  const pos={};W.forEach(w=>{const p=P[w.id];if(!p||!(p.c||p.w))return;const k=(w.pos||'?')[0];pos[k]=pos[k]||{c:0,n:0};pos[k].c+=p.c||0;pos[k].n+=(p.c||0)+(p.w||0)});
+  const rows=[...Object.entries(by).map(([k,o])=>['レベル：'+k,o]),...Object.entries(pos).filter(([,o])=>o.n>=10).map(([k,o])=>['品詞：'+k,o])].sort((a,b)=>a[1].c/a[1].n-b[1].c/b[1].n);
+  $('#weak').innerHTML=rows.length?'<tr><th>分類</th><th>正答率</th></tr>'+rows.map(([k,o])=>`<tr><td>${esc(k)}</td><td>${Math.round(o.c/o.n*100)}%（${o.n}回）</td></tr>`).join(''):'<tr><td>テストを受けると、ここに苦手な分類が表示されます。</td><td></td></tr>';
+}
+function drawCurve(){
+  const svg=$('#curve'),w=svg.clientWidth||600,h=220,pd=34;const bins=['0-1','2-3','4-7','8-14','15-30','31+'];
+  const pts=bins.map((b,i)=>{const o=ST.bins[b];return {i,v:o&&o.n?o.c/o.n:null}});
+  const x=i=>pd+i*(w-pd-12)/(bins.length-1), y=v=>h-pd-(v*(h-pd-14));
+  let g=`<g font-size="11" fill="currentColor" opacity=".6" font-family="Inter">`;[0,.5,1].forEach(v=>g+=`<line x1="${pd}" x2="${w-12}" y1="${y(v)}" y2="${y(v)}" stroke="currentColor" stroke-opacity=".15"/><text x="4" y="${y(v)+4}">${v*100}%</text>`);
+  bins.forEach((b,i)=>g+=`<text x="${x(i)}" y="${h-10}" text-anchor="middle">${b}日</text>`);g+='</g>';
+  g+=`<polyline points="${bins.map((b,i)=>`${x(i)},${y(Math.pow(.9,[1,2.5,5.5,11,22,45][i]/(3*ST.g)))}`).join(' ')}" fill="none" stroke="var(--sub)" stroke-dasharray="4 4" stroke-width="2"/>`;
+  const real=pts.filter(p=>p.v!==null);
+  if(real.length>1)g+=`<polyline points="${real.map(p=>`${x(p.i)},${y(p.v)}`).join(' ')}" fill="none" stroke="var(--acc)" stroke-width="3"/>`;
+  real.forEach(p=>g+=`<circle cx="${x(p.i)}" cy="${y(p.v)}" r="5" fill="var(--acc)"/><text x="${x(p.i)}" y="${y(p.v)-10}" text-anchor="middle" font-size="11" fill="currentColor" font-family="Inter">${Math.round(p.v*100)}%</text>`);
+  g+=`<text x="${w-12}" y="16" text-anchor="end" font-size="11" fill="var(--acc)">● あなたの実績</text><text x="${w-12}" y="30" text-anchor="end" font-size="11" fill="currentColor" opacity=".6">--- 一般的な忘却の予測</text>`;
+  svg.setAttribute('viewBox',`0 0 ${w} ${h}`);svg.innerHTML=g;
+  const n=Object.values(ST.bins).reduce((a,o)=>a+o.n,0);
+  $('#personal').textContent=n<30?`復習のデータが30回たまると、あなた専用の調整が始まります（現在 ${n}回）。`:`あなたの記憶の持ちは一般的な予測の ${ST.g.toFixed(2)} 倍です。${ST.g<1?'忘れやすい傾向があるので、復習を早めに出しています。':'覚えた語が長持ちしているので、復習の間隔をのばしています。'}`;
+}
+
+/* ---------- events ---------- */
+function setOpt(k,v){S[k]=v;S.mt=Date.now();saveMeta();render()}
+function rerenderCard(){if(phase==='card'&&$('#card')&&CARD&&CARD.i<CARD.q.length){const fl=$('#card').classList.contains('flip');$('#stage').innerHTML=cardHTML(RAW[CARD.q[CARD.i]],S.mode,fl)}}
+document.addEventListener('click',e=>{
+  if(e.target.closest&&e.target.closest('.choices.hid')){revealChoices();return}
+  const t=e.target.closest('button,li,.card,#sheet');if(!t)return;
+  if(t.dataset.say){e.stopPropagation();say(t.dataset.say,t);return}
+  if(t.dataset.act!==undefined){const f=ACTS[+t.dataset.act];ACTS=[];if(f)f();return}
+  if(t.dataset.v){go(t.dataset.v);return}
+  if(t.dataset.go){go(t.dataset.go);return}
+  if(t.dataset.area!==undefined){AF=+t.dataset.area;go('area');return}
+  if(t.dataset.mode){rangeSheet(t.dataset.mode);return}
+  if(t.dataset.rg){const [k,v]=t.dataset.rg.split(':');S.rg[k]=v;saveMeta();rangeSheet($('#sheet').dataset.mode);return}
+  if(t.dataset.start){startRange(t.dataset.start);return}
+  if(t.id==='fcard'&&phase==='flash'){flipFlash();return}
+  if(t.dataset.m){setOpt('mode',t.dataset.m);toast('覚え方：'+({fast:'最速',phrase:'フレーズ・例文',full:'全部（派生語つき）'})[S.mode]);rerenderCard();return}
+  if(t.dataset.tg){setOpt(t.dataset.tg,!S[t.dataset.tg]);toast('選択肢を1.5秒隠す：'+(S.hide?'オン':'オフ'));return}
+  if(t.dataset.tgv){const [k,v]=t.dataset.tgv.split(':');setOpt(k,!!+v);return}
+  if(t.dataset.st!==undefined){stageSheet(+t.dataset.st);return}
+  if(t.dataset.play!==undefined){playStage(+t.dataset.play);return}
+  if(t.dataset.exam!==undefined){examSheet(+t.dataset.exam);return}
+  if(t.dataset.examgo!==undefined){floorExam(+t.dataset.examgo);return}
+  if(t.id==='card'&&phase==='card'&&!t.classList.contains('flip')){flipCard();return}
+  if(t.dataset.id!==undefined&&t.closest('.choices,.idk')){if(phase==='test')answer(t);return}
+  if(t.tagName==='LI'&&t.dataset.id){detail(+t.dataset.id);return}
+  if(t.id==='sheet'){t.classList.remove('on');return}
+  const a={flip:flipCard,cYes:()=>cardAnswer(true),cNo:()=>cardAnswer(false),nextQ:()=>{RUN.i++;showQ()},
+    quit:close,closeSheet:()=>$('#sheet').classList.remove('on'),more:()=>{shown+=100;list()},
+    goRev:review,goStage:()=>{const c=curStage();if(c<NST){AF=floorOf(c);go('area');stageSheet(c)}},fNo:()=>flashAnswer(false),goDiag:diag,fYes:()=>flashAnswer(true),
+    missTest2:()=>{const ms=ST.miss.filter(m=>RAW[m.id]).map(m=>m.id),cs=W.filter(w=>st(w.id).r==='C').map(w=>w.id);const ids=shuffle([...new Set([...ms,...cs])]).slice(0,30);if(ids.length)quiz(ids,'miss','苦手つぶし',r=>afterTest(r,'苦手',null));else toast('まだ苦手な語はありません')},
+    coachGo:()=>aiFeedback(ST.miss.filter(m=>RAW[m.id]).map(m=>m.id),$('#coachT')),
+    missTest:()=>{const ids=ST.miss.filter(m=>RAW[m.id]).slice(0,30).map(m=>m.id);if(ids.length)quiz(ids,'miss','ミス帳テスト',r=>afterTest(r,'ミス帳',null))},
+    reset:()=>{const b=$('#reset');if(b.dataset.c){P={};ST.days={};ST.bins={};ST.g=1;ST.stages={};ST.skip={};ST.miss=[];ST.fb=null;ST.diag=null;for(let i=0;i<40;i++)dirty.add('c'+pad(i));saveMeta();b.textContent='学習記録をすべて消す';delete b.dataset.c;$('#setMsg').textContent='記録を消しました。';render()}else{b.dataset.c=1;b.textContent='本当に消す場合はもう一度押してください'}}};
+  if(a[t.id])a[t.id]();
+});
+document.addEventListener('keydown',e=>{
+  if(!$('#study').classList.contains('on'))return;
+  if(phase==='flash'){if(e.key===' '||e.key==='Enter'){e.preventDefault();flipFlash()}if(e.key==='ArrowLeft')flashAnswer(false);if(e.key==='ArrowRight')flashAnswer(true)}
+  if(phase==='card'){if(e.key===' '||e.key==='Enter'){e.preventDefault();if($('#cYes'))cardAnswer(true);else flipCard()}if(e.key==='ArrowLeft'&&$('#cNo'))cardAnswer(false);if(e.key==='ArrowRight'&&$('#cYes'))cardAnswer(true)}
+  if(phase==='test'){
+    if($('.choices.hid')){if(e.key===' '||/^[0-5]$/.test(e.key)){e.preventDefault();revealChoices()}return}
+    if(e.key==='Enter'&&$('#nextQ')){e.preventDefault();RUN.i++;showQ();return}
+    if(answered)return;
+    const bs=$$('.choices button');const n=parseInt(e.key);if(n>=1&&n<=bs.length)answer(bs[n-1]);if(e.key==='0'||e.key==='5')answer($('.idk button'));
+  }
+  if(phase==='res'&&e.key==='Enter'){const b=$$('#acts [data-act]').pop();if(b)b.click()}
+});
+let tx=null;document.addEventListener('touchstart',e=>{if(e.target.closest('#card,#fcard'))tx=e.touches[0].clientX},{passive:true});
+document.addEventListener('touchend',e=>{if(tx!==null&&phase==='flash'){const dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)>=60)flashAnswer(dx>0);return}if(tx===null||phase!=='card')return;const dx=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(dx)<60)return;if(!$('#card').classList.contains('flip')){flipCard();return}cardAnswer(dx>0)},{passive:true});
+['q','fRank','fLv'].forEach(id=>$('#'+id).addEventListener('input',()=>{shown=60;list()}));
+const CTL=[['sTarget','target',v=>+v],['sMax','maxRev',v=>Math.max(20,Math.min(1000,+v||200))],['sTest','test'],['sVoice','voice'],['sRate','rate']];
+function syncControls(){CTL.forEach(([id,k])=>{$('#'+id).value=S[k]})}
+CTL.forEach(([id,k,f])=>$('#'+id).addEventListener('change',e=>{setOpt(k,f?f(e.target.value):e.target.value);$('#setMsg').textContent='保存しました。'}));
+
+/* ---------- boot ---------- */
+loadLocal(); migrate(); syncControls(); render();
+fetch('words.json').then(async r=>{
+  RAW=JSON.parse(await r.text()); RAW.forEach((w,i)=>{if(w.id!==i)w.id=i}); W=RAW.filter(w=>!w.ex);
+  NST=Math.ceil(W.length/SZ); initStages(); render();
+  setSync(`${W.length}語・${NST}ステージを読み込みました`); connect();
+}).catch(()=>setSync('単語データを読み込めませんでした。再読み込みしてください'));
+}
+</script>
+</body>
+</html>
