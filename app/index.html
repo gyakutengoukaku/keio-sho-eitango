@@ -712,8 +712,10 @@ function flashEnd(){
 /* ---------- card / test ---------- */
 let phase='', RUN=null, CARD=null, shownAt=0, answered=false, hideSeq=0, ACTS=[], FLOW=null;
 function hl(text,w){if(!text)return '';const forms=new Set([w.w,...(w.f||'').split(', ')].filter(Boolean).map(x=>x.toLowerCase()));return esc(text).replace(/[A-Za-z][A-Za-z'-]*/g,m=>forms.has(m.toLowerCase())?`<mark>${m}</mark>`:m)}
-function tags(w){const p=st(w.id);return `<div class="tag"><span class="rk" style="background:${p.r==='N'?'var(--navy)':RC[p.r]}">${p.r==='N'?'新出':RK[p.r]}</span><span>${esc(w.pos||'')}</span><span>${LV[w.lv]||''}</span><span>過去問 ${w.y}年度・${w.t}回</span></div>`}
-function head(w){return `${tags(w)}<div class="word en${w.w.length>=15?' xl':w.w.length>=11?' lw':''}">${esc(w.w)}</div><div class="ipa">${w.ipa?`<span class="en">/${esc(w.ipa)}/</span>`:''}<button class="spk" data-say="${esc(w.w)}" aria-label="発音を聞く">${SPK}</button></div>`}
+function tags(w){const p=st(w.id);return `<div class="tag"><span class="rk" style="background:${p.r==='N'?'var(--navy)':RC[p.r]}">${p.r==='N'?'新出':RK[p.r]}</span><span>${LV[w.lv]||''}</span><span>過去問 ${w.y}年度・${w.t}回</span></div>`}
+const POSC={名:'#1f5fbf',動:'#c63527',形:'#2e8b57',副:'#b8860b',前:'#6b5b95',接:'#6b5b95',代:'#5f6b7a',助動:'#c63527',数:'#5f6b7a',冠:'#5f6b7a',間:'#5f6b7a'};
+function posB(w){return (w.pos||'').split('・').filter(Boolean).map(x=>`<i style="background:${POSC[x]||'#5f6b7a'}">${esc(x)}</i>`).join('')}
+function head(w){return `${tags(w)}<div class="wrow"><div class="word en${w.w.length>=15?' xl':w.w.length>=11?' lw':''}">${esc(w.w)}</div><span class="posb">${posB(w)}</span></div><div class="ipa">${w.ipa?`<span class="en">/${esc(w.ipa)}/</span>`:''}<button class="spk" data-say="${esc(w.w)}" aria-label="発音を聞く">${SPK}</button></div>`}
 function backHTML(w,mode){
   let h=`<div class="mean">${esc(w.m)}</div>`;
   if(mode!=='fast'){
@@ -767,7 +769,7 @@ function pickDistractors(w){
   const out=new Set();while(out.size<3&&out.size<src.length)out.add(src[Math.floor(Math.random()*src.length)]);return [...out];
 }
 function showQ(){
-  if(RUN.i>=RUN.ids.length){RUN.done(RUN);return}
+  if(RUN.i>=RUN.ids.length){const r=RUN;r.done(r);if(phase==='res'&&RUN===r)addLog(r);return}
   const w=RAW[RUN.ids[RUN.i]]; phase='test'; setPh('test'); answered=false; progress(RUN.i,RUN.ids.length,RUN.label);
   const dir=RUN.dir=S.test==='mix'?(Math.random()<.5?'ej':'je'):S.test;
   const opts=shuffle([w,...pickDistractors(w)]);
@@ -776,22 +778,28 @@ function showQ(){
   if(dir==='ej'&&S.voice==='auto')say(w.w);
   if(S.hide){const my=++hideSeq;setTimeout(()=>{if(my===hideSeq)revealChoices()},1500)}
 }
+function addLog(r){const L=r.log||[];if(!L.length)return;const seen=new Map();L.forEach(([id,ok])=>{seen.set(id,(seen.get(id)??true)&&ok)});
+  const rows=[...seen].map(([id,ok])=>`<button class="lgi ${ok?'o':'x'}" data-det="${id}"><b>${ok?'○':'×'}</b><span class="en">${esc(RAW[id].w)}</span><em>${esc(first(RAW[id].m))}</em></button>`).join('');
+  const nx=[...seen.values()].filter(v=>!v).length;
+  const html=`<div class="lg" id="lg"><div class="lgh"><b>解いた単語 ${seen.size}語</b><span><button class="on" data-lgf="all">すべて</button><button data-lgf="x">×だけ（${nx}）</button></span></div><div class="lgl">${rows}</div><p class="cnt">単語をタップすると詳しい説明が出ます</p></div>`;const wl=$('#stage .wl');if(wl){wl.insertAdjacentHTML('beforebegin',html);$$('#stage .wl').forEach(x=>x.style.display='none')}else $('#stage').insertAdjacentHTML('beforeend',html)}
+document.addEventListener('click',e=>{const b=e.target.closest&&e.target.closest('[data-lgf]');if(!b)return;const g=$('#lg');g.classList.toggle('onlyx',b.dataset.lgf==='x');g.querySelectorAll('[data-lgf]').forEach(x=>x.classList.toggle('on',x===b))});
 function revealChoices(){const c=$('.choices.hid');if(c){c.classList.remove('hid');shownAt=performance.now();startTimer()}}
 let tlSeq=0;
 function startTimer(){const my=++tlSeq,b=$('#tbarI');if(!S.tl||!b){if(b)b.parentNode.style.visibility='hidden';return}
   b.style.transition='none';b.style.width='100%';void b.offsetWidth;b.style.transition=`width ${S.tl}s linear`;b.style.width='0%';
-  setTimeout(()=>{if(my!==tlSeq||answered||phase!=='test')return;const k=$('.idk button');if(k){answer(k);const f=$('.tcard .fb');if(f)f.insertAdjacentHTML('afterbegin','<p class="tout">時間切れ（目標：見た瞬間に意味が浮かぶ）</p>')}},S.tl*1000)}
+  setTimeout(()=>{if(my!==tlSeq||answered||phase!=='test')return;const k=$('.idk button');if(k){answer(k);const f=$('.tcard .choices');if(f)f.insertAdjacentHTML('beforebegin','<p class="tout">時間切れ（目標：見た瞬間に意味が浮かぶ）</p>')}},S.tl*1000)}
 function tlLabel(){return S.tl?`制限${S.tl}秒`:'制限なし'}
 function answer(btn){
   if(answered)return; answered=true; hideSeq++; tlSeq++; revealChoices(); tlSeq++; {const b=$('#tbarI');if(b){b.style.transition='none';b.style.width=getComputedStyle(b).width}}
   const w=RAW[RUN.ids[RUN.i]], pick=+btn.dataset.id, ok=pick===w.id, ms=performance.now()-shownAt;
   $$('.choices button,.idk button').forEach(b=>{b.disabled=true;if(+b.dataset.id===w.id)b.classList.add('ok')}); if(!ok)btn.classList.add('ng');
-  record(w.id,ok,ms);
+  record(w.id,ok,ms); (RUN.log=RUN.log||[]).push([w.id,ok]);
   if(!ok&&RUN.kind==='rev'){RUN.rq=RUN.rq||new Set();if(!RUN.rq.has(w.id)){RUN.rq.add(w.id);RUN.ids.push(w.id)}}
   if(ok&&(RUN.kind==='stage'||RUN.kind==='exam'||RUN.kind==='diag')&&ms<(S.tl?S.tl*1000:4000)){P[w.id].r='A';P[w.id].s=Math.max(P[w.id].s||1,21);markDirty(w.id)}
   if(ok)RUN.ok++; else {RUN.wrongs.push(w.id);logMiss(w.id,pick,RUN.dir);saveMeta()}
   if(RUN.dir==='je'&&S.voice==='auto')say(w.w);
   if(ok&&S.mode==='fast'){setTimeout(()=>{RUN.i++;showQ()},550)}
+  else if(!ok){$('#stage').querySelector('.card').classList.add('ans','ng1');$('#acts').innerHTML=`<button class="pri full" id="nextQ">次へ</button>`}
   else{
     const tc=$('#stage').querySelector('.card');tc.classList.add('ans');tc.querySelector('.choices').insertAdjacentHTML('beforebegin',`<div class="fb">${backHTML(w,ok?S.mode:'full')}</div>`);
     $('#acts').innerHTML=`<button class="pri full" id="nextQ">次へ</button>`;
@@ -1212,6 +1220,23 @@ body:has(#v-home.on) #count{visibility:hidden}
 .tcard .tbar+.choices{margin-top:8px!important}
 .tcard.ans .tbar{display:none}
 .tout{margin:0 0 6px;font-size:12px;color:var(--kr);font-weight:700}
+
+/* v12 */
+.wrow{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+.wrow .word{margin-left:0!important;margin-right:0!important}
+.posb{display:inline-flex;gap:4px}
+.posb i{font-style:normal;color:#fff;font:700 13px/1 'Zen Kaku Gothic New',sans-serif;padding:5px 7px;border-radius:7px}
+.tcard.ng1 .choices button.ok{animation:okp .6s ease 2}
+@keyframes okp{50%{transform:scale(1.03)}}
+.lg{margin-top:14px;text-align:left}
+.lgh{display:flex;justify-content:space-between;align-items:center;margin-bottom:6px}
+.lgh span{display:flex;gap:6px}.lgh button{border:1px solid var(--line);background:var(--card);border-radius:20px;padding:4px 10px;font-size:12px;min-height:32px}
+.lgh button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.lgl{display:grid;gap:6px}
+.lgi{display:grid;grid-template-columns:24px auto 1fr;gap:8px;align-items:center;text-align:left;width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:8px 12px;min-height:44px}
+.lgi b{font-size:16px;color:var(--ok,#1a8a5a)}.lgi.x b{color:var(--kr)}.lgi.x{border-left:4px solid var(--kr)}
+.lgi span{font:600 17px "EB Garamond",serif}.lgi em{font-style:normal;font-size:13px;color:var(--sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.lg.onlyx .lgi.o{display:none}
 </style>
 </body>
 </html>

@@ -1,0 +1,200 @@
+1800|Many people read business books for enjoyment, not just for work.|多くの人がビジネス書を仕事のためだけでなく楽しみのために読む。
+1801|Rising life expectancy puts pressure on pension systems.|平均寿命の延びは年金制度に圧力をかける。
+1802|The government created a legal framework for online banking.|政府はネットバンキングのための法的枠組みを作った。
+1803|The scandal left a hole in the company's finances.|その不祥事は会社の財政に穴をあけた。
+1804|Fashion magazines have lost readers to social media.|ファッション雑誌は読者をソーシャルメディアに奪われた。
+1805|Staff who speak the customers' native language are a great asset.|客の母語を話せるスタッフは大きな財産だ。
+1806|Peer pressure influences what teenagers buy.|仲間からの圧力は10代の若者が何を買うかに影響を与える。
+1807|The number of foreign tourists grew rapidly after 2010.|外国人観光客の数は2010年以降急速に増えた。
+1808|Many people worry about having enough money for retirement.|多くの人が老後に十分なお金があるかを心配している。
+1809|Shops near the station enjoy heavy foot traffic.|駅の近くの店には多くの人通りがある。
+1810|The company reported an unexpected loss for the quarter.|その会社は四半期の予想外の損失を発表した。
+1811|Vegetable prices rose after the typhoon.|台風の後、野菜の価格が上がった。
+1812|Global warming is changing where crops can be grown.|地球温暖化は作物を栽培できる場所を変えつつある。
+1813|The company has been in the red for three years.|その会社は3年間赤字が続いている。
+1814|Male workers are more likely to work long hours.|男性労働者は長時間働く傾向がより強い。
+1815|For unknown reasons, sales suddenly dropped in May.|理由は不明だが、5月に売り上げが急に落ちた。
+1816|The new tax affects rich and poor alike.|新しい税は富裕層にも貧困層にも同じように影響する。
+1817|Bad weather delayed the delivery of the parts.|悪天候で部品の配送が遅れた。
+1818|Baseball games attract large crowds to the city.|野球の試合は多くの観客を市に呼び込む。
+1819|The beauty industry has grown rapidly in Asia.|アジアでは美容業界が急成長している。
+1820|More commuters ride a bicycle to work in Tokyo.|東京では自転車で通勤する人が増えている。
+1821|Trade has connected civilizations for thousands of years.|交易は何千年にもわたって文明同士をつないできた。
+1822|The company plans to construct a new warehouse near the port.|その会社は港の近くに新しい倉庫を建設する予定だ。
+1823|She joined the faculty of commerce at a private university.|彼女は私立大学の商学部の教員になった。
+1824|The city started a pilot project for self-driving buses.|その市は自動運転バスの試験的事業を始めた。
+1825|A sociologist studied how online shopping affects community life.|ある社会学者はネットショッピングが地域生活にどう影響するかを研究した。
+1826|The internet brought about a fundamental change in retail.|インターネットは小売業に根本的な変化をもたらした。
+1827|The transition from coal to renewable energy will take time.|石炭から再生可能エネルギーへの移行には時間がかかる。
+1828|Employers care less about grades than about skills.|雇用主は成績より技能を重視する。
+1829|Many companies hire a coach to train their managers.|多くの企業が管理職を育成するためにコーチを雇う。
+1830|Customers must register to use the online service.|客はオンラインサービスを使うために登録しなければならない。
+1831|Demand for commercial aircraft has recovered.|商業用航空機の需要は回復した。
+1832|The company celebrated the 100th anniversary of its founding.|その会社は創業100周年を祝った。
+1833|The automobile industry supports millions of jobs in Japan.|自動車産業は日本で何百万もの雇用を支えている。
+1834|The cleanup after the oil spill cost billions of dollars.|石油流出後の浄化作業には何十億ドルもかかった。
+1835|The airline is short of cabin crew.|その航空会社は客室乗務員が不足している。
+1836|The firm lacks the technical expertise to build its own chips.|その会社には自社で半導体を作る専門知識がない。
+1837|Apps make the gathering of customer data easy.|アプリは顧客データの収集を簡単にする。
+1838|Japan's GDP grew by one percent last year.|昨年、日本のGDPは1％成長した。
+1839|A new highway made it easier to ship goods to the port.|新しい幹線道路によって港へ商品を運ぶのが楽になった。
+1840|The firm denied any involvement in the price-fixing scheme.|その会社は価格カルテルへのいかなる関与も否定した。
+1841|Japan imports millions of tonnes of wheat every year.|日本は毎年何百万トンもの小麦を輸入している。
+1842|Wet weather reduces the number of shoppers in the street.|雨の日は通りの買い物客が減る。
+1843|The new model will roll off the production line next month.|新モデルは来月生産ラインから出荷される。
+1844|The demolition of the old factory made room for new housing.|古い工場の取り壊しで新しい住宅のための場所ができた。
+1845|Food companies are adding fiber to their products.|食品会社は製品に食物繊維を加えている。
+1846|The local grocery store delivers to elderly customers.|地元の食料品店は高齢の客に配達している。
+1847|Land prices in residential areas have risen.|住宅地の地価が上昇した。
+1848|The company targets the luxury segment of the market.|その会社は市場の高級品部門を狙っている。
+1849|Excessive red tape slows down new businesses.|過剰な形式主義が新しい事業を遅らせている。
+1850|Unequal pay between men and women remains a problem.|男女間の不平等な賃金は依然として問題だ。
+1851|The farm sells cheese made from goat milk.|その農場はヤギの乳から作ったチーズを売っている。
+1852|Many young people seek financial advice online.|多くの若者がネット上で金銭面の助言を求めている。
+1853|The company pays a housing allowance to young employees.|その会社は若い従業員に住宅手当を支払っている。
+1854|Many problems arise from poor communication.|多くの問題は意思疎通の不足から生じる。
+1855|Regular exercise is beneficial to workers' health.|定期的な運動は労働者の健康に有益だ。
+1856|Prices are bound to rise if the yen keeps falling.|円が下がり続ければ物価は必ず上がる。
+1857|The software calculates the cost of each order automatically.|そのソフトは各注文の費用を自動で計算する。
+1858|The 1980s were characterized by rapid economic growth.|1980年代は急速な経済成長が特徴だった。
+1859|Money skills are now taught in the classroom.|お金に関する技能が今では教室で教えられている。
+1860|Wages are closely linked to productivity.|賃金は生産性と密接に結びついている。
+1861|The company received criticism for its high prices.|その会社は価格の高さで批判を受けた。
+1862|The firm declared bankruptcy after years of losses.|その会社は何年もの赤字の後、破産を宣言した。
+1863|Excessive use of plastic packaging harms the environment.|プラスチック包装の過度な使用は環境を害する。
+1864|External factors such as oil prices affect the economy.|石油価格のような外的要因は経済に影響を与える。
+1865|The bank charges a fee for transfers to other banks.|その銀行は他行への振込に手数料を取る。
+1866|Many families faced economic hardship during the recession.|不況の間、多くの家庭が経済的な困窮に直面した。
+1867|The company made heavy losses on its overseas projects.|その会社は海外事業で多額の損失を出した。
+1868|Health insurance costs have risen sharply.|健康保険の費用は急激に上がった。
+1869|Intense competition has lowered the price of flights.|激しい競争が航空運賃を下げた。
+1870|The CEO tried to justify his huge salary.|CEOは自分の巨額の報酬を正当化しようとした。
+1871|Prices rose in Japan; likewise, they rose in Europe.|日本で物価が上がった。同様にヨーロッパでも上がった。
+1872|Wages rose by a modest two percent.|賃金はわずか2％の控えめな上昇だった。
+1873|The new jobs are mostly part-time.|新しい仕事の多くはパートタイムだ。
+1874|The scandal affected sales negatively.|その不祥事は売り上げに悪影響を及ぼした。
+1875|The outcome of the negotiations surprised investors.|交渉の結果は投資家を驚かせた。
+1876|The new technology could potentially replace millions of jobs.|その新技術は何百万もの仕事に取って代わる可能性がある。
+1877|Only a privileged few can afford homes in central Tokyo.|東京都心に家を持てるのは恵まれた一部の人だけだ。
+1878|The procedure for opening a bank account has become simpler.|銀行口座を開く手続きは簡単になった。
+1879|Saudi Arabia is one of the world's largest oil producers.|サウジアラビアは世界最大級の石油生産国だ。
+1880|Regulators punished the bank for hiding its losses.|規制当局は損失を隠したとしてその銀行を罰した。
+1881|The union rejected the company's offer.|組合は会社の提示を拒否した。
+1882|Customers seldom read the full terms of a contract.|客が契約条件をすべて読むことはめったにない。
+1883|Similarly, many banks have closed their branches.|同様に、多くの銀行が支店を閉鎖した。
+1884|The firm specializes in software for small hospitals.|その会社は小規模病院向けのソフトを専門にしている。
+1885|Team spirit helped the small firm beat its rivals.|チームの団結心がその小さな会社が競合に勝つ助けになった。
+1886|The sudden fall in demand surprised manufacturers.|需要の急な落ち込みは製造業者を驚かせた。
+1887|The report begins with a summary of its main findings.|その報告書は主な結果の要約から始まる。
+1888|Many students take temporary jobs during the holidays.|多くの学生が休暇中に臨時の仕事をする。
+1889|The board faced a tough decision about closing the factory.|取締役会は工場閉鎖について厳しい決断を迫られた。
+1890|Prices vary from store to store.|価格は店によって異なる。
+1891|Customers can order whenever they like through the app.|客はアプリでいつでも好きなときに注文できる。
+1892|Customers complained about the long wait for deliveries.|客は配送を長く待たされることに不満を言った。
+1893|The word “salary” is said to derive from the Latin word for salt.|「salary」という語は塩を意味するラテン語に由来すると言われる。
+1894|Some firms hide fees in the small print.|細かい文字の中に手数料を隠す会社もある。
+1895|The company overcame many difficulties to become a market leader.|その会社は多くの困難を克服して市場の首位に立った。
+1896|Some customers refuse to shop at stores without parking.|駐車場のない店での買い物を拒む客もいる。
+1897|The company failed to reply to customers' emails.|その会社は客のメールに返信しなかった。
+1898|More workers are choosing to retire after seventy.|70歳を過ぎてから引退することを選ぶ労働者が増えている。
+1899|The firm was selected to build the new stadium.|その会社が新しい競技場の建設に選ばれた。
+1900|The scandal shook investors' trust in the bank.|その不祥事はその銀行への投資家の信頼を揺るがした。
+1901|The factory is surrounded by rice fields.|その工場は田んぼに囲まれている。
+1902|Budget apps help users keep track of their spending.|家計簿アプリは利用者が支出を把握するのに役立つ。
+1903|The firm was accused of paying workers below the minimum wage.|その会社は最低賃金未満で労働者に支払ったとして非難された。
+1904|Aside from price, customers care about delivery speed.|価格以外に、客は配送の速さを気にする。
+1905|Many customers canceled their orders after the delay.|多くの客が遅延の後で注文を取り消した。
+1906|The two companies are in a dispute over a patent.|その2社は特許をめぐって争っている。
+1907|Many workers hate long commutes.|多くの労働者は長い通勤を嫌う。
+1908|The company integrated the two stores into one.|その会社は2つの店舗を1つに統合した。
+1909|The travel agency offers package tours to Europe.|その旅行代理店はヨーロッパへのパック旅行を提供している。
+1910|The proceeds from the sale went to charity.|その販売の収益は慈善団体に寄付された。
+1911|Japan's central bank holds large foreign currency reserves.|日本の中央銀行は多額の外貨準備を保有している。
+1912|The product does not fit the needs of older users.|その製品は高齢の利用者のニーズに合っていない。
+1913|Investors took the CEO's comment as a joke at first.|投資家は当初、CEOの発言を冗談だと受け取った。
+1914|In the absence of clear rules, firms set their own standards.|明確な規則がない中で、企業は独自の基準を定めている。
+1915|Cashless payment has gained wide acceptance among older people.|キャッシュレス決済は高齢者の間でも広く受け入れられた。
+1916|The company made an announcement about new store openings.|その会社は新店舗の開店について発表した。
+1917|Money habits learned in childhood often last a lifetime.|子どもの頃に身につけたお金の習慣は一生続くことが多い。
+1918|Many offices have relaxed their dress codes.|多くの職場が服装規定を緩めた。
+1919|A committee was set up to review the pay system.|給与制度を見直すために委員会が設置された。
+1920|The new store is convenient for commuters.|新しい店は通勤客にとって便利だ。
+1921|Workers who answer correctly within the time limit receive a bonus.|制限時間内に正しく答えた労働者はボーナスを受け取る。
+1922|Job creation is the main goal of the new policy.|雇用創出が新しい政策の主な目標だ。
+1923|Price wars can be destructive for an entire industry.|価格競争は業界全体にとって破壊的になりうる。
+1924|A healthy diet can reduce medical costs later in life.|健康的な食生活は後の人生の医療費を減らしうる。
+1925|Stores discard large amounts of unsold food every day.|店は毎日大量の売れ残り食品を捨てている。
+1926|Dozens of shops closed when the mall opened.|ショッピングモールが開業したとき、何十もの店が閉店した。
+1927|An error in the system charged customers twice.|システムの誤りで客が二重に請求された。
+1928|In essence, a brand is a promise of quality.|本質的に、ブランドとは品質の約束である。
+1929|The two products are essentially the same.|その2つの製品は本質的に同じだ。
+1930|Managers evaluate staff performance twice a year.|管理職は年に2回スタッフの業績を評価する。
+1931|All stores are open every day, with the exception of New Year's Day.|元日を除いて、全店舗が毎日営業している。
+1932|The report exposed the exploitation of workers in overseas factories.|その報告書は海外工場での労働者の搾取を暴いた。
+1933|The federal government announced new aid for farmers.|連邦政府は農家への新たな支援を発表した。
+1934|For further information, please visit our website.|さらに詳しい情報は当社のウェブサイトをご覧ください。
+1935|The founder was a marketing genius.|創業者はマーケティングの天才だった。
+1936|The island's economy relies heavily on tourism.|その島の経済は観光業に大きく依存している。
+1937|The report highlights the problem of rising youth unemployment.|その報告書は増加する若者の失業問題を強調している。
+1938|Hotel prices in Kyoto doubled during the holiday season.|休暇シーズンの間、京都のホテル料金は倍になった。
+1939|Ignorance of the law is no excuse for breaking it.|法律を知らないことは違反の言い訳にならない。
+1940|An influential economist called for higher taxes on the rich.|ある影響力のある経済学者は富裕層への増税を求めた。
+1941|The founder's story inspired many young entrepreneurs.|創業者の話は多くの若い起業家を奮い立たせた。
+1942|The company invented a new way to store energy.|その会社はエネルギーを蓄える新しい方法を発明した。
+1943|Farm laborers are often paid by the day.|農場労働者はしばしば日給で支払われる。
+1944|The store moved to a more convenient location.|その店はより便利な場所に移転した。
+1945|The company modified its product to meet safety rules.|その会社は安全規則を満たすよう製品を修正した。
+1946|The ruling party won the election by a narrow margin.|与党はわずかな差で選挙に勝った。
+1947|Most offices open at nine in the morning.|ほとんどの事務所は午前9時に開く。
+1948|Oat milk has become a popular alternative to cow's milk.|オーツミルクは牛乳の代わりとして人気になった。
+1949|Chain stores occupy most of the shopping mall.|チェーン店がショッピングモールの大部分を占めている。
+1950|The company was originally a small textile maker.|その会社はもともと小さな繊維メーカーだった。
+1951|A high percentage of workers want to work from home.|高い割合の労働者が在宅勤務を望んでいる。
+1952|The poet's words were used in a famous advertisement.|その詩人の言葉は有名な広告に使われた。
+1953|Police arrested the managers for fraud.|警察は詐欺の容疑で管理職たちを逮捕した。
+1954|Access to the lounge is a privilege for frequent flyers.|ラウンジの利用は常連の搭乗客の特権だ。
+1955|The new CEO called for radical change in the company.|新しいCEOは会社の抜本的な変革を求めた。
+1956|The firm announced a reduction in its workforce.|その会社は人員の削減を発表した。
+1957|The company regularly checks the quality of its products.|その会社は定期的に製品の品質を点検している。
+1958|The crisis forced many firms to rethink their supply chains.|その危機は多くの企業にサプライチェーンの再考を迫った。
+1959|The digital revolution has changed every industry.|デジタル革命はあらゆる産業を変えた。
+1960|The business section of the newspaper covers the stock market.|新聞の経済面は株式市場を扱っている。
+1961|Many economists are skeptical about the government's growth target.|多くの経済学者は政府の成長目標に懐疑的だ。
+1962|The bank offered soft loans to small businesses.|その銀行は中小企業に低利融資を提供した。
+1963|Some consumers buy luxury goods to satisfy spiritual needs.|精神的な欲求を満たすためにぜいたく品を買う消費者もいる。
+1964|The company strictly controls how its brand is used.|その会社はブランドの使われ方を厳しく管理している。
+1965|Investors suspect that the company hid its losses.|投資家はその会社が損失を隠したのではないかと疑っている。
+1966|Japan exports green tea to many countries.|日本は多くの国に緑茶を輸出している。
+1967|Many start-ups underestimate the cost of marketing.|多くの新興企業はマーケティングの費用を過小評価している。
+1968|Unfortunately, the new product failed to attract buyers.|残念ながら、新製品は買い手を引きつけられなかった。
+1969|The new rules created unnecessary paperwork for small firms.|新しい規則は中小企業に不必要な事務作業を生んだ。
+1970|From the viewpoint of consumers, lower prices are always welcome.|消費者の観点から見れば、値下げは常に歓迎される。
+1971|The small village became famous for its handmade paper.|その小さな村は手すきの紙で有名になった。
+1972|Shares of the company fell sharply yesterday.|その会社の株価は昨日急落した。
+1973|The CEO gave a brief speech at the opening ceremony.|CEOは開会式で短いスピーチをした。
+1974|Too many choices can confuse customers.|選択肢が多すぎると客は混乱することがある。
+1975|Hotel prices are highest during the peak season.|ホテルの料金は繁忙期に最も高くなる。
+1976|Analysts praised the company for its quick response to the crisis.|アナリストは危機への素早い対応についてその会社を称賛した。
+1977|Few people could guess how quickly the market would recover.|市場がどれほど早く回復するかを言い当てられた人はほとんどいなかった。
+1978|Low wages are at the root of the problem.|低賃金が問題の根源にある。
+1979|Rival firms quickly copied the successful product.|競合会社はすぐにその成功した製品を真似た。
+1980|The layoffs were seen as a cry for help from a struggling firm.|その解雇は苦境にある会社の助けを求める叫びとみなされた。
+1981|Prices in Japan are low relative to other rich countries.|日本の物価は他の豊かな国々と比べて安い。
+1982|The company said it was sorry for the delay.|その会社は遅延について申し訳ないと述べた。
+1983|The store is busiest in the late afternoon.|その店は夕方が最も混雑する。
+1984|Customers expressed anger at the sudden price increase.|客は突然の値上げに怒りを表した。
+1985|Apparently, the new product is selling well in Asia.|どうやら新製品はアジアでよく売れているらしい。
+1986|The arrival of a large supermarket hurt local shops.|大型スーパーの登場は地元の店に打撃を与えた。
+1987|Robots now do most of the work on the assembly line.|今では組立ラインの作業の大部分をロボットが行っている。
+1988|The toy maker designs products for both boys and girls.|そのおもちゃメーカーは男の子と女の子の両方に向けて製品を設計している。
+1989|Cheap imports have hurt local manufacturers.|安い輸入品が地元の製造業者に打撃を与えた。
+1990|Low prices in combination with fast delivery attract customers.|低価格と迅速な配送の組み合わせが客を引きつける。
+1991|In comparison with last year, sales have doubled.|昨年と比べて、売り上げは倍増した。
+1992|The firm hired a business consultant to cut costs.|その会社はコスト削減のために経営コンサルタントを雇った。
+1993|Trains are crowded with commuters in the morning.|朝の電車は通勤客で混雑している。
+1994|Coffee shops charge more for a cup of coffee in the city center.|都心のコーヒー店はコーヒー1杯により高い料金を取る。
+1995|Travelers exchange money into the local currency at the airport.|旅行者は空港で現地通貨に両替する。
+1996|The company published a detailed report on its emissions.|その会社は排出量に関する詳細な報告書を公表した。
+1997|The two brands are distinct from each other in price and style.|その2つのブランドは価格とスタイルの点で互いに異なる。
+1998|Smartphones are a major distraction at work.|スマートフォンは職場で集中を妨げる大きな要因だ。
+1999|The drug company raised the price of the medicine sharply.|その製薬会社は薬の価格を大幅に引き上げた。
