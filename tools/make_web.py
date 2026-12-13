@@ -22,8 +22,3 @@ open(f'{out}/index.html','w').write(h)
 import shutil
 for f in ('icon-180.png','icon-512.png','manifest.webmanifest'): shutil.copy(f,f'{out}/{f}')
 print(len(w))
-# v16: 本人撮影の日吉記念館の写真を公開版にも入れる（塾章・ペンマーク・ロゴ入り写真は入れない）
-import subprocess,os
-subprocess.run(['python3','/home/user/keio/v16priv.py',f'{out}/index.html',f'{out}/index.html','pub'],check=True)
-os.makedirs(f'{out}/img',exist_ok=True); shutil.copy('/home/user/keio/priv_img/hiyoshi.jpg',f'{out}/img/hiyoshi.jpg')
-h2=open(f'{out}/index.html').read(); assert 'img/crest' not in h2 and 'img/mita' not in h2 and 'img/pen' not in h2
