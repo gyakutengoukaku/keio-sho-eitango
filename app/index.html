@@ -465,9 +465,9 @@ function acx(){try{if(!ACX){const C=window.AudioContext||window.webkitAudioConte
 function waUnlock(){const c=acx();if(!c)return;try{const b=c.createBuffer(1,1,22050),s=c.createBufferSource();s.buffer=b;s.connect(c.destination);s.start(0)}catch(e){}}
 ['touchend','click','keydown'].forEach(ev=>document.addEventListener(ev,waUnlock,{passive:true,capture:true}));
 function b64ab(b){const s=atob(b),u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u.buffer}
-function waPlay(b64,done,fallback){const c=acx();if(!c){fallback();return}
-  const go=buf=>{try{if(WSRC){try{WSRC.onended=null;WSRC.stop()}catch(e){}}const s=c.createBufferSource();s.buffer=buf;s.playbackRate.value=+S.rate||1;s.connect(c.destination);s.onended=()=>{if(WSRC===s)WSRC=null;done()};WSRC=s;s.start(0)}catch(e){fallback()}};
-  const k=b64.length+':'+b64.slice(100,140);const hit=WBUF.get(k);if(hit){go(hit);return}
+function waPlay(b64,done,fallback,key){const c=(+S.rate||1)===1?acx():null;if(!c){fallback();return}
+  const go=buf=>{try{if(WSRC){try{WSRC.onended=null;WSRC.stop()}catch(e){}}const s=c.createBufferSource();s.buffer=buf;s.connect(c.destination);s.onended=()=>{if(WSRC===s)WSRC=null;done()};WSRC=s;s.start(0)}catch(e){fallback()}};
+  const k=key||(b64.length+':'+b64.slice(-64));const hit=WBUF.get(k);if(hit){go(hit);return}
   try{c.decodeAudioData(b64ab(b64),buf=>{WBUF.set(k,buf);if(WBUF.size>300)WBUF.delete(WBUF.keys().next().value);go(buf)},()=>fallback())}catch(e){fallback()}}
 function say(text,btn){
   if(!text)return; if(speakingBtn)speakingBtn.classList.remove('on'); speakingBtn=btn||null; if(btn)btn.classList.add('on');
@@ -475,7 +475,7 @@ function say(text,btn){
   const device=()=>{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(text);u.lang='en-US';if(voice)u.voice=voice;u.rate=+S.rate;u.onend=u.onerror=done;speechSynthesis.speak(u);return true}catch(e){return false}};
   const m=RAW.length?amap().get(text):null;
   if(m){const k=m[0],id=m[1],n=Math.floor(id/100);
-    const play=b64=>{try{speechSynthesis.cancel()}catch(e){}waPlay(b64,done,()=>{AUD.pause();AUD.src='data:audio/mpeg;base64,'+b64;AUD.playbackRate=+S.rate||1;AUD.onended=AUD.onerror=done;AUD.play().catch(()=>{if(!device())done()})})};
+    const play=b64=>{try{speechSynthesis.cancel()}catch(e){}waPlay(b64,done,()=>{AUD.pause();AUD.src='data:audio/mpeg;base64,'+b64;AUD.playbackRate=+S.rate||1;try{AUD.preservesPitch=AUD.webkitPreservesPitch=true}catch(e){}AUD.onended=AUD.onerror=done;AUD.play().catch(()=>{if(!device())done()})},k+id+':'+b64.length)};
     const p=PACK[k+n];
     if(p&&p[id]){play(p[id]);return}
     if(!p){pack(k,n).then(j=>{if(j[id])play(j[id]);else if(!device())done()});return}
