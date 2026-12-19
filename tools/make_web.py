@@ -17,6 +17,11 @@ h=h.replace('</body>','''<script>(function(){var ios=/iP(hone|ad|od)/.test(navig
 h=h.replace('学習記録はこの端末のブラウザに保存されます。','学習記録はこの端末のブラウザに保存されます。訪問者数だけを、個人を特定しない方法（GoatCounter、Cookieなし）で数えています。',1)
 h=h.replace('</body>','<script data-goatcounter="https://youngblood-eitango.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>\n</body>',1)
 assert 'goatcounter' in h and 'GoatCounter' in h
+gcui='<div class="grp">訪問者カウンター<span id="gcInfo"></span><div class="bkup" style="grid-template-columns:1fr"><button id="gcSkip"></button></div></div>\n'
+assert h.count('<div class="grp">記録のバックアップ')==1
+h=h.replace('<div class="grp">記録のバックアップ',gcui+'<div class="grp">記録のバックアップ',1)
+h=h.replace('</body>',open('/home/user/keio/gc_skip.html').read()+'</body>',1)
+
 assert 'img/crest' not in h and 'img/mita' not in h  # 慶應の写真・塾章は非公開版のみ
 open(f'{out}/index.html','w').write(h)
 import shutil
