@@ -84,4 +84,7 @@ if __name__=='__main__':
     # 4択の誤答 (語|誤答/誤答/…)。意味の分野が近い語・つづりが似た語の意味を手で選んだもの
     DIS=dict(l.rstrip('\n').split('|') for i in (1,2,3) for l in open(f'fac/x{i}.txt',encoding='utf8'))
     for o in W: o['d']=DIS[o['w']].split('/')
+    # 言い換え (語|言い換え, 言い換え)。やさしい語句で。1つ目は「言い換え」問題の選択肢にも使う。ここに無い語は元の syn のまま
+    PAR=dict(l.rstrip('\n').split('|') for i in (1,2,3) for l in open(f'fac/p{i}.txt',encoding='utf8'))
+    for o in W: o['syn']=PAR.get(o['w'],o['syn']);assert o['syn'],o['w']
     json.dump([{k:v for k,v in o.items() if k!='src' and k!='g' and not(k in('f',) and v==o['w'])} for o in W],open('words.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
