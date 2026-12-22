@@ -72,4 +72,6 @@ if __name__=='__main__':
         X=[o for o in W if o.get('src')==src]
         for i,o in enumerate(X): o['a']=13+n+i//60
         n+=-(-len(X)//60)
+    # 意味を推測できる派生語・複合語と、市販4冊にある語を外す（残す語 = fac/final.txt。IDと音声パックは変えない）
+    KEEP=set(open('fac/final.txt').read().split('\n')); W=[o for o in W if o['w'] in KEEP]
     json.dump([{k:v for k,v in o.items() if k!='src' and k!='g' and not(k in('f',) and v==o['w'])} for o in W],open('words.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
