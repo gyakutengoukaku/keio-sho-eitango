@@ -62,6 +62,7 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card)
 .tb{flex:none;height:5px;border-radius:3px;background:var(--soft);margin:6px 0 10px;overflow:hidden}.tb i{display:block;height:100%;width:100%;background:var(--gd)}
 .ch{flex:none;display:grid;gap:8px}.ch button{text-align:center;border:1.5px solid var(--line);background:var(--card);min-height:60px;font-size:18px;line-height:1.35;font-weight:700;padding:8px 14px;color:var(--ink);opacity:1;border-radius:12px}
 .ch.hid button{visibility:hidden}.ch .ok{border-color:var(--ok);background:var(--okb);color:var(--ok)}.ch .ng{border-color:var(--ng);background:var(--ngb);color:var(--ng)}
+.memo{margin:10px 0;padding:10px 12px;border-left:4px solid var(--gd);background:var(--soft);border-radius:8px;text-align:left}.memo h4{margin:0 0 2px;font-size:13px;color:var(--sub)}.memo p{font-size:17px;font-weight:700;line-height:1.55}.ask.mem{font-size:16px;line-height:1.5;font-weight:700;color:var(--ink);text-align:left}
 .mean{font-size:22px;font-weight:900;line-height:1.45}.row{border-top:1px solid var(--line);padding:9px 0;text-align:left}.row h4{margin:0 0 2px;font-size:13px;color:var(--sub)}.row p{line-height:1.5}.row .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}
 .ja{font-size:14px;color:var(--sub)}mark{white-space:nowrap;background:none;color:light-dark(#b32719,#ffd84a);font-weight:700}
 .fc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px 3px;margin-top:6px;text-align:center;font-size:13px;line-height:1.3}.fc div{padding:4px 0;border-radius:6px;background:var(--soft)}.fc b{display:block;font:600 20px/1.1 var(--ga)}.fc .z{opacity:.5}.fc .me{background:var(--gd);color:#001e62;opacity:1}
@@ -188,7 +189,7 @@ const forms=w=>new Set([w.w,...(w.f||'').split(', ')].map(x=>x.toLowerCase()));
 const isForm=(m,w)=>{m=m.toLowerCase();return forms(w).has(m)||(m.length>=w.w.length&&m.startsWith(w.w.slice(0,Math.max(4,w.w.length-1)).toLowerCase())&&m.length<=w.w.length+4)};
 const hl=(t,w)=>esc(t).replace(/[A-Za-z]+/g,m=>isForm(m,w)?`<mark>${m}</mark>`:m);
 const row=(h,b)=>b?`<div class="row"><h4>${h}</h4>${b}</div>`:'';
-function detail(w){return `<div class="mean">${esc(w.m)}</div>`
+function detail(w){return `<div class="mean">${esc(w.m)}</div>${w.k?`<div class="memo"><h4>覚え方</h4><p>${esc(w.k)}</p></div>`:''}`
   +row('言い換え',w.syn&&`<p class="en">${esc(w.syn)}</p>`)
   +row('フレーズ',`<p><span class="en">${hl(w.ph,w)}</span>　<span class="ja">${esc(w.phj)}</span></p>`)
   +row('例文',w.e&&`<div class="in"><p><span class="en">${hl(w.e,w)}</span><br><span class="ja">${esc(w.ej)}</span></p>${spk(w,'e')}</div>`)
@@ -283,7 +284,7 @@ function mark(w,ok,ms){record(w.id,ok,ms);R.log.push([w.id,ok]);if(!ok){if(!R.ba
 function next(){R.i++;ask()}
 function pick(id,out){if(ph!=='q')return;const w=BY[R.ids[R.i]],ok=id===w.id;ph='a';$('.ch').classList.remove('hid');
   const b=$('.tb i');b.style.width=getComputedStyle(b).width;b.style.transition='none';
-  $$('.ch button').forEach(x=>{x.disabled=true;if(+x.dataset.c===w.id)x.classList.add('ok');else if(+x.dataset.c===id)x.classList.add('ng')});if(!ok)$('#ask').textContent=(out?'時間切れ。':'')+'画面をタップすると次へ進みます'
+  $$('.ch button').forEach(x=>{x.disabled=true;if(+x.dataset.c===w.id)x.classList.add('ok');else if(+x.dataset.c===id)x.classList.add('ng')});if(!ok){const q=$('#ask');q.classList.add('mem');q.textContent=w.k}
   mark(w,ok,performance.now()-shown);const my=qNo;
   if(ok){$('#acts').innerHTML='';setTimeout(()=>{if(my===qNo&&ph==='a')next()},450)}else setActs([['くわしく','',()=>wordSheet(w.id)],['次へ','pri',next]])}
 function typed(v){if(ph!=='q')return;const w=BY[R.ids[R.i]];v=v.trim().toLowerCase();const ok=v===w.w.toLowerCase();ph='a';mark(w,ok,0);

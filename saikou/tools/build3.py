@@ -65,6 +65,10 @@ if __name__=='__main__':
     print('unused',[w['w'] for w in W if not any(w['t'])])
     print([ (w['w'],w['ipa']) for w in W if w.get('src')=='n'][::90])
 
+    # 追加語のオリジナル例文 (語|英文|和訳)
+    EX=dict((l.split('|')[0],l.rstrip('\n').split('|')[1:]) for i in (1,2,3) for l in open(f'fac/ex{i}.txt',encoding='utf8'))
+    for o in W:
+        if o.get('src')=='n' and o['w'] in EX: o['e'],o['ej']=EX[o['w']]
     json.dump([o for o in W if o.get('src')=='n'],open('new.json','w'),ensure_ascii=False)
     # 音声パック番号: 既存0-12, 既存アプリ由来13〜, 新語は単語のみ
     n=0
@@ -74,4 +78,7 @@ if __name__=='__main__':
         n+=-(-len(X)//60)
     # 意味を推測できる派生語・複合語と、市販4冊にある語を外す（残す語 = fac/final.txt。IDと音声パックは変えない）
     KEEP=set(open('fac/final.txt').read().split('\n')); W=[o for o in W if o['w'] in KEEP]
+    # 覚え方 (語|接頭辞・語根・イメージ)。残す語すべてに必要
+    MEM=dict(l.rstrip('\n').split('|') for i in (1,2,3) for l in open(f'fac/k{i}.txt',encoding='utf8'))
+    for o in W: o['k']=MEM[o['w']]
     json.dump([{k:v for k,v in o.items() if k!='src' and k!='g' and not(k in('f',) and v==o['w'])} for o in W],open('words.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
