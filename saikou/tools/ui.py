@@ -53,6 +53,7 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card)
 .tb{flex:none;height:5px;border-radius:3px;background:var(--soft);margin:6px 0 10px;overflow:hidden}.tb i{display:block;height:100%;width:100%;background:var(--gd)}
 .ch{flex:none;display:grid;gap:8px}.ch button{text-align:center;border:1.5px solid var(--line);background:var(--card);min-height:60px;font-size:18px;line-height:1.35;font-weight:700;padding:8px 14px;color:var(--ink);opacity:1;border-radius:12px}
 .ch.hid button{visibility:hidden}.ch .ok{border-color:var(--ok);background:var(--okb);color:var(--ok)}.ch .ng{border-color:var(--ng);background:var(--ngb);color:var(--ng)}
+.memo{margin:10px 0;padding:10px 12px;border-left:4px solid var(--gd);background:var(--soft);border-radius:8px;text-align:left}.memo h4{margin:0 0 2px;font-size:13px;color:var(--sub)}.memo p{font-size:17px;font-weight:700;line-height:1.55}.ask.mem{font-size:16px;line-height:1.5;font-weight:700;color:var(--ink);text-align:left}
 .mean{font-size:22px;font-weight:900;line-height:1.45}.row{border-top:1px solid var(--line);padding:9px 0;text-align:left}.row h4{margin:0 0 2px;font-size:13px;color:var(--sub)}.row p{line-height:1.5}.row .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}
 .ja{font-size:14px;color:var(--sub)}mark{white-space:nowrap;background:none;color:light-dark(#b32719,#ffd84a);font-weight:700}
 .fc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px 3px;margin-top:6px;text-align:center;font-size:13px;line-height:1.3}.fc div{padding:4px 0;border-radius:6px;background:var(--soft)}.fc b{display:block;font:600 20px/1.1 var(--ga)}.fc .z{opacity:.5}.fc .me{background:var(--gd);color:#001e62;opacity:1}
@@ -157,6 +158,8 @@ r("scrollTo(0,0);if(W.length)({home,list,set:sets})[v]()","$('#v-'+v).scrollTop=
 r("let r=W.filter(w=>s==='all'","let r=L.filter(w=>s==='all'")
 r("chapOf(Math.floor(W.indexOf(w)/SZ))===+s[1]","TI.get(w.id)-1===+s[1]")
 r("['c0','第1章'],['c1','第2章'],['c2','第3章'],['c3','第4章']","['c0','2回以上'],['c1','1回'],['c2','慶應で1回だけ'],['c3','関連語']")
+# 覚え方(接頭辞・語根・イメージ)を意味のすぐ下、例文より上に
+r("return `<div class=\"mean\">${esc(w.m)}</div>`","return `<div class=\"mean\">${esc(w.m)}</div>${w.k?`<div class=\"memo\"><h4>覚え方</h4><p>${esc(w.k)}</p></div>`:''}`")
 r("document.body.style.overflow='hidden'","");r("document.body.style.overflow='';","")
 r("let c=W.filter(ok);if(c.length<3)c=W.filter(","let c=L.filter(ok);if(c.length<3)c=W.filter(")
 r("const blank=esc(w.e)","const blank=esc(w.e||w.ph)")
@@ -165,7 +168,7 @@ r("""${syn?'<p class="ask">いちばん近い意味の語は？</p>':''}</div>""
 r("""</div><button class="idk" data-c="-1">わからない</button>`);
   setActs([]);""","""</div>`);
   setActs([['わからない','idk',()=>pick(-1)]]);""")
-r("const ik=$('.idk');if(ik){ik.disabled=true;ik.textContent=out?'時間切れ':ok?'正解':id<0?'わからない':'不正解'}","if(!ok)$('#ask').textContent=(out?'時間切れ。':'')+'画面をタップすると次へ進みます'")
+r("const ik=$('.idk');if(ik){ik.disabled=true;ik.textContent=out?'時間切れ':ok?'正解':id<0?'わからない':'不正解'}","if(!ok){const q=$('#ask');q.classList.add('mem');q.textContent=w.k}")
 r("if(ok)setTimeout(","if(ok){$('#acts').innerHTML='';setTimeout(");r("next()},550);else","next()},450)}else")
 r("ST[k]=Math.max(ST[k]||0,star);save();","save();")
 r("[['閉じる','',closeStudy],...(c>=0?","[['今日はここまで','',closeStudy],...(c>=0?")

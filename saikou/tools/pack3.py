@@ -7,5 +7,7 @@ for k in 'we':
     for a in sorted({o['a'] for o in O}): json.dump({str(o['id']):src[str(o['id'])] for o in O if o['a']==a},open(f'a{k}/{a:02d}.json','w'),separators=(',',':'))
 for a in sorted({o['a'] for o in W if o['id'] in nid}):
     json.dump({str(o['id']):base64.b64encode(open(f"tts/w/{o['id']}.mp3",'rb').read()).decode() for o in W if o['a']==a and o['id'] in nid},open(f'aw/{a:02d}.json','w'),separators=(',',':'))
+for a in sorted({o['a'] for o in W if o['id'] in nid and o['e']}):
+    json.dump({str(o['id']):base64.b64encode(open(f"tts/e/{o['id']}.mp3",'rb').read()).decode() for o in W if o['a']==a and o['id'] in nid and o['e']},open(f'ae/{a:02d}.json','w'),separators=(',',':'))
 b=[o['w'] for o in W if str(o['id']) not in json.load(open(f"aw/{o['a']:02d}.json"))] if len(W)<0 else []
 print(len(os.listdir('aw')),len(os.listdir('ae')))

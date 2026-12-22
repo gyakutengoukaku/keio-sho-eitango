@@ -9,7 +9,7 @@ br='64k' if kind=='w' else '56k'
 part=int(sys.argv[2]) if len(sys.argv)>2 else 0
 for x in json.load(open('/home/user/sk/new.json'))[part::int(sys.argv[3]) if len(sys.argv)>3 else 1]:
     p=f"{out}/{x['id']}.mp3"
-    if os.path.exists(p): continue
+    if os.path.exists(p) or not (kind=='w' or x['e']): continue
     b=io.BytesIO()
     with wave.open(b,'wb') as wf: v.synthesize_wav(x['w'] if kind=='w' else x['e'],wf,syn_config=cfg)
     b.seek(0); r=wave.open(b); sr=r.getframerate(); a=array.array('h',r.readframes(r.getnframes()))

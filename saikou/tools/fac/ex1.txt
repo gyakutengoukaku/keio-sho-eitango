@@ -1,0 +1,342 @@
+syllable|Japanese speakers often add an extra vowel to each English syllable.|日本語話者は英語の各音節に余分な母音を足しがちだ。
+aging|An aging workforce is forcing firms to rethink retirement.|働き手の高齢化で、企業は定年を見直さざるをえない。
+bracket|The tax cut mainly helped people in the highest income bracket.|その減税は主に最高所得層の人々を助けた。
+imperative|It is imperative that we cut emissions within this decade.|この10年のうちに排出量を減らすことが絶対に必要だ。
+refute|New data refuted the claim that tourists were driving up rents.|観光客が家賃を押し上げているという主張は、新しいデータで論破された。
+nest|Swallows build a nest under the station roof every spring.|ツバメは毎年春、駅の屋根の下に巣を作る。
+molecular|The drug works at the molecular level to block pain signals.|その薬は分子レベルで働き、痛みの信号を遮断する。
+axle|The cart stopped when its front axle broke.|前の車軸が折れて、荷車は止まった。
+cascade|One bank's collapse set off a cascade of failures.|一つの銀行の破綻が、倒産の連鎖を引き起こした。
+resonance|The speech had a deep emotional resonance for younger voters.|その演説は若い有権者の感情に深く響いた。
+ripple|A rise in oil prices ripples through the whole economy.|石油価格の上昇は経済全体に波及する。
+explosive|The app saw explosive growth in its first year.|そのアプリは最初の1年で爆発的に伸びた。
+quantify|It is hard to quantify the value of a good teacher.|よい教師の価値を数量で表すのは難しい。
+altruism|Blood donation is a simple act of altruism.|献血は身近な利他的行為だ。
+reservoir|The reservoir that supplies the city is almost empty.|市に水を供給する貯水池はほとんど空だ。
+glucose|The brain depends on glucose for most of its energy.|脳はエネルギーの大半をブドウ糖に頼っている。
+prophecy|Fear of a shortage became a self-fulfilling prophecy.|品不足への不安が、自ら実現する予言となった。
+cord|She tripped over the cord of the vacuum cleaner.|彼女は掃除機のコードにつまずいた。
+scar|The accident left a small scar above his eye.|その事故で彼の目の上に小さな傷あとが残った。
+cardiovascular|Regular walking lowers the risk of cardiovascular disease.|日ごろから歩くと、心臓血管の病気のリスクが下がる。
+cerebral|The cerebral cortex handles language and planning.|大脳皮質は言語や計画を担う。
+crank|The factory cranks out ten thousand toys a day.|その工場は1日に1万個のおもちゃを大量生産する。
+creep|Advertising has crept into almost every part of daily life.|広告は日常生活のほぼあらゆる部分に忍び込んできた。
+monoculture|Monoculture leaves crops open to a single disease.|単一栽培では、作物が一つの病気に弱くなる。
+stride|Medicine has made great strides in treating cancer.|医学はがん治療で大きく前進した。
+therapeutic|Gardening can have a therapeutic effect on patients.|園芸には患者の心をいやす効果がある。
+academia|She left academia to start her own company.|彼女は学問の世界を離れて自分の会社を始めた。
+cacophony|A cacophony of car horns woke him at dawn.|車のクラクションの騒音で、彼は明け方に目を覚ました。
+falter|Consumer confidence faltered as prices kept rising.|物価の上昇が続き、消費者の自信は弱まった。
+fixation|The company's fixation on quarterly profits hurt its research.|四半期利益への執着が、その会社の研究を損なった。
+grin|He grinned when he heard that he had passed.|彼は合格したと聞いてにっこり笑った。
+gulf|The gulf between urban and rural incomes keeps widening.|都市と地方の所得の隔たりは広がり続けている。
+lethal|Even a small amount of the poison can be lethal.|その毒は少量でも命に関わることがある。
+relevance|Students asked what relevance the topic had to their lives.|学生たちは、その話題が自分の生活とどう関係するのか尋ねた。
+spike|Hospitals reported a spike in heat-related illness.|病院は暑さによる病気の急増を報告した。
+stagnate|Real wages have stagnated for nearly three decades.|実質賃金は30年近く停滞している。
+transit|Better public transit would take many cars off the road.|公共交通がよくなれば、道路の車は大きく減るだろう。
+protagonist|The protagonist gives up a safe job to become a painter.|主人公は安定した仕事を捨てて画家になる。
+sediment|Layers of sediment record how the climate changed.|堆積物の層は、気候がどう変わったかを記録している。
+repress|People who repress their anger may feel it later as stress.|怒りを抑え込む人は、後でそれをストレスとして感じることがある。
+toddler|Toddlers learn words by watching where adults look.|よちよち歩きの幼児は、大人の視線を見て言葉を学ぶ。
+apparel|The apparel industry throws away mountains of unsold clothes.|衣料業界は売れ残った服を山のように捨てている。
+parameter|The team must work within the parameters set by the board.|チームは取締役会が定めた範囲の中で動かねばならない。
+veracity|Reporters questioned the veracity of the official account.|記者たちは公式発表の真実性を疑った。
+calculus|The new law changed the political calculus of both parties.|その新法は両党の政治的な計算を変えた。
+forage|Bears forage for berries before the winter.|クマは冬の前に木の実を探し回る。
+predicament|Small shops face the predicament of rising costs and fewer customers.|小さな店は、費用の増加と客の減少という苦境に直面している。
+invert|The lens inverts the image before it reaches the sensor.|そのレンズは、像がセンサーに届く前に上下を逆さまにする。
+physiology|He studies the physiology of animals that live in deserts.|彼は砂漠に住む動物の生理機能を研究している。
+ravage|The region was ravaged by years of civil war.|その地域は長年の内戦で荒廃した。
+revelation|The revelation that data had been sold shocked users.|データが売られていたという事実の発覚は、利用者に衝撃を与えた。
+slum|Nearly a third of the city's residents live in slums.|その都市の住民の3分の1近くが貧民街に住んでいる。
+superstitious|Some superstitious hotel owners skip the thirteenth floor.|迷信深いホテル経営者の中には、13階を設けない人もいる。
+susceptibility|Lack of sleep increases our susceptibility to colds.|睡眠不足だと風邪にかかりやすくなる。
+brink|The company was on the brink of collapse.|その会社は倒産の瀬戸際にあった。
+comprehensible|A good manual makes complex machines comprehensible.|よい説明書は複雑な機械を理解できるものにする。
+default|The country defaulted on its foreign debt last year.|その国は昨年、対外債務の不履行に陥った。
+detritus|Volunteers cleared the detritus left by the flood.|ボランティアが洪水の残したがれきを片づけた。
+flimsy|He gave a flimsy excuse for missing the meeting.|彼は会議に来なかったことに、説得力のない言い訳をした。
+haul|Trucks haul fresh vegetables to the capital overnight.|トラックが夜通しで新鮮な野菜を首都へ運ぶ。
+lucrative|Selling user data turned out to be a lucrative business.|利用者データの販売は、もうかる商売だとわかった。
+maneuver|She maneuvered the car into a tiny parking space.|彼女は車を巧みに操って狭い駐車スペースに入れた。
+preside|A retired judge will preside over the inquiry.|引退した裁判官がその調査を統括する。
+puff|A puff of wind blew the papers off the desk.|ひと吹きの風が机の書類を飛ばした。
+radiant|She looked radiant at her graduation ceremony.|卒業式で彼女は晴れやかに輝いて見えた。
+rehearse|The students rehearsed their presentation three times.|学生たちは発表の練習を3回した。
+wherein|They built a system wherein every member has a vote.|彼らは全員が一票を持つ仕組みを作った。
+seismic|Remote work brought a seismic shift in office culture.|リモートワークは職場文化に大きな変動をもたらした。
+affluence|Rising affluence in Asia has increased demand for travel.|アジアが豊かになり、旅行の需要が増えた。
+solidarity|Workers in other plants went on strike to show solidarity.|他の工場の労働者も、連帯を示すためにストライキをした。
+hearsay|The court refused to accept evidence based on hearsay.|裁判所は伝聞に基づく証拠を認めなかった。
+grassroots|What began as a grassroots campaign changed national law.|草の根の運動として始まったものが、国の法律を変えた。
+acquit|The jury acquitted her of all charges.|陪審は彼女をすべての罪状について無罪とした。
+deplete|Overfishing has depleted stocks of tuna.|乱獲によってマグロの資源は枯渇した。
+pharmaceutical|Pharmaceutical firms spend billions on developing a single drug.|製薬会社は一つの薬の開発に何十億もの金を使う。
+cubicle|Few people miss spending all day in a gray cubicle.|灰色の仕切り部屋で一日中過ごすのを懐かしむ人は少ない。
+itinerant|Itinerant traders once carried news from village to village.|かつては渡り歩く商人が、村から村へ知らせを運んだ。
+ambience|Soft lighting gives the café a relaxed ambience.|柔らかな照明が、そのカフェにくつろいだ雰囲気を与えている。
+auditory|Dogs respond to auditory signals that humans cannot detect.|犬は人間が感知できない聴覚信号に反応する。
+bustle|She missed the bustle of the city after moving to the farm.|農場に移ってから、彼女は都会の活気が恋しくなった。
+corpse|The detective found no wounds on the corpse.|刑事は死体に傷を一つも見つけなかった。
+exhaustive|An exhaustive search of the records turned up nothing.|記録を徹底的に調べたが、何も出てこなかった。
+flint|Early humans made knives out of flint.|初期の人類は火打ち石でナイフを作った。
+hedge|Many investors buy gold to hedge against inflation.|多くの投資家は、インフレの損失を防ぐために金を買う。
+marital|Employers should not ask about marital status in interviews.|雇用主は面接で結婚しているかどうかを聞くべきではない。
+partisan|Partisan loyalty often shapes how people read the news.|党派への忠誠心は、人々のニュースの読み方をしばしば左右する。
+psychiatry|Advances in psychiatry have reduced long hospital stays.|精神医学の進歩で、長期の入院は減った。
+sync|The sound was slightly out of sync with the picture.|音声が映像とわずかにずれていた。
+valve|A faulty valve caused the gas leak.|弁の不良がガス漏れの原因だった。
+akin|Learning to code is akin to learning a foreign language.|プログラミングを学ぶのは外国語を学ぶのに似ている。
+amend|Parliament voted to amend the immigration law.|議会は移民法を改正することを可決した。
+avalanche|The shop received an avalanche of orders after the TV show.|テレビ放送の後、その店に注文が殺到した。
+bacterial|Antibiotics work only against bacterial infections.|抗生物質は細菌による感染症にしか効かない。
+celestial|Sailors once found their way by watching celestial bodies.|かつて船乗りは天体を見て進路を知った。
+discrete|The process can be divided into five discrete steps.|その工程は五つの別々の段階に分けられる。
+flounder|The project floundered after its leader resigned.|責任者が辞めた後、その計画は行き詰まった。
+hack|Someone hacked into the school's computer system.|何者かが学校のコンピューターに不正侵入した。
+induction|Science often moves by induction from many small observations.|科学はしばしば、多くの小さな観察からの帰納によって進む。
+lever|Interest rates are the central bank's main policy lever.|金利は中央銀行の主な政策手段だ。
+narcissism|Critics say that social media encourages narcissism.|ソーシャルメディアは自己愛を助長すると批判する人もいる。
+nexus|The port became a nexus of trade between Asia and Europe.|その港はアジアとヨーロッパの交易を結ぶ場となった。
+omen|Falling sales were seen as a bad omen for the industry.|売上の低下は業界にとって悪い前兆と見られた。
+overt|Overt discrimination is rarer now, but subtle bias remains.|あからさまな差別は減ったが、見えにくい偏見は残っている。
+punctuate|His talk was punctuated by bursts of laughter.|彼の話の合間には、何度も笑いが起きた。
+ramp|The firm ramped up production to meet demand.|その会社は需要に応えるため増産した。
+sanitary|Poor sanitary conditions allowed the disease to spread.|衛生状態の悪さが病気の広がりを許した。
+spawn|The smartphone spawned a whole new range of industries.|スマートフォンはまったく新しい産業を数多く生み出した。
+traumatize|Many children were traumatized by the earthquake.|多くの子どもがその地震で心に傷を負った。
+agile|Small companies are often more agile than large ones.|小さな会社は大企業より機敏なことが多い。
+alchemy|Alchemy failed to make gold but helped give birth to chemistry.|錬金術は金を作れなかったが、化学の誕生に役立った。
+antidote|A walk in the woods is a good antidote to stress.|森の散歩はストレスのよい解消法だ。
+apiece|The tickets were sold for twenty dollars apiece.|その券は1枚20ドルで売られた。
+archipelago|Indonesia is the largest archipelago in the world.|インドネシアは世界最大の群島だ。
+attune|Good teachers are attuned to the mood of the class.|よい教師はクラスの雰囲気に敏感に合わせる。
+balk|Customers balked at paying extra for plastic bags.|客はレジ袋に余分な金を払うのをためらった。
+beneficiary|Exporters were the main beneficiaries of the weak yen.|輸出業者が円安の一番の受益者だった。
+bestow|The university bestowed an honorary degree on the author.|大学はその作家に名誉学位を授けた。
+buffer|Savings act as a buffer against sudden loss of income.|貯金は突然の収入減への緩衝材になる。
+capricious|Farmers are at the mercy of capricious weather.|農家は気まぐれな天候に振り回される。
+catalog|Scientists are racing to catalog species before they vanish.|科学者は、種が消える前に目録に載せようと急いでいる。
+clan|Power in the region was held by a few wealthy clans.|その地域の権力は、少数の裕福な一族が握っていた。
+concoct|He concocted a story to explain the missing money.|彼は消えた金の説明に作り話をでっち上げた。
+connote|For many people, the word "cheap" connotes poor quality.|多くの人にとって「安い」という語は質の悪さを含意する。
+coronary|High blood pressure can lead to coronary disease.|高血圧は冠動脈の病気につながることがある。
+cripple|A long strike could cripple the car industry.|長いストライキは自動車産業に深刻な打撃を与えかねない。
+defer|Some students defer university for a year to travel.|旅をするために大学入学を1年延期する学生もいる。
+delicacy|The fish is considered a delicacy in northern Europe.|その魚は北欧では珍味とされている。
+delude|Do not delude yourself into thinking that success is easy.|成功は簡単だなどと思い違いをしてはいけない。
+deplore|World leaders deplored the attack on civilians.|各国の首脳は民間人への攻撃を強く非難した。
+derail|A single tweet nearly derailed the trade talks.|たった一つのツイートが、貿易交渉を頓挫させかけた。
+dire|Cutting the budget now would have dire consequences.|今予算を削れば、悲惨な結果を招くだろう。
+disenfranchise|Strict ID rules may disenfranchise poor voters.|厳しい身分証の規則は、貧しい有権者の選挙権を奪いかねない。
+disposition|Her cheerful disposition made her popular with patients.|明るい気質のおかげで、彼女は患者に人気があった。
+dissect|The article dissects the causes of the financial crisis.|その記事は金融危機の原因を細かく分析している。
+distill|The editor distilled a long report into two pages.|編集者は長い報告書の要点を2ページにまとめた。
+distraught|Distraught parents waited outside the school for news.|取り乱した親たちが、学校の外で知らせを待っていた。
+dwarf|China's output of steel dwarfs that of any rival.|中国の鉄鋼生産量は、どの競争相手も小さく見せるほどだ。
+elongate|The artist elongated the figures to make them look graceful.|その画家は優美に見せるため、人物を長く引き伸ばした。
+epitomize|The empty town epitomizes the decline of rural Japan.|人のいないその町は、日本の地方の衰退を象徴している。
+ethos|Teamwork is at the heart of the company's ethos.|チームワークがその会社の気風の中心にある。
+exemplify|Her career exemplifies the power of persistence.|彼女の経歴は粘り強さの力を示すよい例だ。
+expend|We expend more energy in cold weather.|寒い時期、私たちはより多くのエネルギーを費やす。
+exponential|The virus spread at an exponential rate.|そのウイルスは急激な勢いで広がった。
+fringe|An idea once on the fringe is now accepted by most economists.|かつて非主流だった考えが、今では大半の経済学者に認められている。
+glitch|A software glitch left travelers stuck at the airport.|ソフトの不具合で、旅行者は空港で足止めされた。
+guise|Taxes were raised under the guise of protecting nature.|自然保護を装って増税が行われた。
+guru|Business gurus promised easy answers to hard problems.|経営の権威たちは、難問に簡単な答えを約束した。
+hound|The actor was hounded by reporters for months.|その俳優は何か月も記者に追い回された。
+hunch|She followed a hunch and found the missing file.|彼女は直感に従って、なくなったファイルを見つけた。
+hypothesize|Researchers hypothesize that sleep helps us to store memories.|研究者は、睡眠が記憶の保存を助けると仮定している。
+implicate|Two senior officials were implicated in the scandal.|2人の高官がその不祥事への関与を指摘された。
+infuse|The new coach infused the team with confidence.|新しい監督はチームに自信を吹き込んだ。
+ingrain|Respect for elders is deeply ingrained in the culture.|年長者への敬意は、その文化に深くしみ込んでいる。
+innocuous|An innocuous comment online led to a storm of anger.|ネット上の何気ない一言が、激しい怒りの嵐を招いた。
+insecticide|Heavy use of insecticide has killed many bees.|殺虫剤の大量使用で、多くのミツバチが死んだ。
+intrusion|Residents saw the cameras as an intrusion on their privacy.|住民はそのカメラを、私生活への侵入と見なした。
+invigorate|Young migrants have invigorated the aging town.|若い移住者が高齢化した町を活気づけた。
+lexical|Reading widely is the best way to gain lexical knowledge.|幅広く読むのが、語彙の知識を増やす一番の方法だ。
+majesty|Visitors are struck by the majesty of the mountains.|訪れた人は山々の雄大さに打たれる。
+modulate|A skilled speaker modulates her voice to hold attention.|うまい話し手は声を調節して注意を引きつける。
+mystify|Doctors were mystified by the patient's quick recovery.|医師たちは患者の早い回復に当惑した。
+negligence|The hospital was sued for negligence.|その病院は過失で訴えられた。
+nullify|The court nullified the results of the election.|裁判所はその選挙の結果を無効にした。
+opportune|The report came at an opportune moment for reformers.|その報告書は、改革派にとって好都合な時に出た。
+orchestrate|The protest was carefully orchestrated by a small group.|その抗議は、小さな集団によって周到に仕組まれていた。
+outrageous|Fans paid outrageous prices for the last tickets.|ファンは残りの券にとんでもない値段を払った。
+outright|Activists want an outright ban on the chemical.|活動家たちはその化学物質の全面禁止を求めている。
+perusal|A careful perusal of the contract revealed hidden fees.|契約書をよく読むと、隠れた手数料が見つかった。
+perverse|The rule gave hospitals a perverse incentive to delay treatment.|その規則は、治療を遅らせたほうが得だという誤った動機を病院に与えた。
+pier|Fishing boats were tied to the wooden pier.|漁船が木の桟橋につながれていた。
+pivot|The restaurant pivoted to home delivery during the crisis.|そのレストランは危機の間、宅配に方針転換した。
+pneumonia|The flu can develop into pneumonia in elderly patients.|高齢の患者では、インフルエンザが肺炎に進むことがある。
+preface|In the preface, the author explains why she wrote the book.|序文で著者は、その本を書いた理由を説明している。
+proclamation|The king issued a proclamation ending the war.|王は戦争を終わらせる布告を出した。
+prowess|The nation was proud of its technological prowess.|その国は自国の技術力を誇りにしていた。
+psyche|The disaster left a deep mark on the national psyche.|その災害は国民の心に深い跡を残した。
+recoil|Readers recoiled at the photographs of the battlefield.|読者は戦場の写真にひるんだ。
+saddle|Many graduates are saddled with student loans.|多くの卒業生が学生ローンを背負わされている。
+savagery|Historians still debate the savagery of the conquest.|歴史家は今もその征服の残忍さを論じている。
+scribble|He scribbled her number on the back of a receipt.|彼はレシートの裏に彼女の番号を走り書きした。
+seep|Chemicals from the dump seeped into the river.|ごみ処分場の化学物質が川にしみ出した。
+singularity|Some predict a singularity when machines surpass humans.|機械が人間を超える特異点を予測する人もいる。
+situate|The author situates the novel in its historical context.|著者はその小説を歴史的文脈の中に位置づけている。
+snobbish|His snobbish attitude toward local food annoyed everyone.|地元の料理を見下す彼の気取った態度に、皆がいらだった。
+stifle|Too many rules can stifle creativity.|規則が多すぎると創造性が抑え込まれることがある。
+stink|The whole street stinks on garbage day.|ごみの日には通り全体が悪臭を放つ。
+stump|The last question stumped even the best students.|最後の問題は、一番できる学生さえ困らせた。
+subside|The panic subsided once the facts were known.|事実がわかると、混乱はおさまった。
+subterranean|Subterranean water keeps the desert town alive.|地下の水がその砂漠の町を支えている。
+supersede|Streaming has largely superseded the sale of CDs.|配信がCDの販売にほぼ取って代わった。
+sustenance|The river provides sustenance to millions of people.|その川は何百万もの人々に食の糧を与えている。
+temperate|Most of the world's wheat grows in temperate regions.|世界の小麦の大半は温暖な地域で育つ。
+therein|Therein lies the main weakness of the theory.|その理論の最大の弱点はそこにある。
+tilt|The tower began to tilt as the ground sank.|地盤が沈み、塔が傾き始めた。
+treatise|He wrote a famous treatise on the nature of money.|彼は貨幣の本質について有名な論文を書いた。
+tribute|Musicians paid tribute to the late singer.|音楽家たちは亡き歌手に賛辞をささげた。
+trifle|The two brothers stopped speaking over a trifle.|その兄弟はささいなことで口をきかなくなった。
+veteran|Many veterans struggle to return to civilian life.|多くの退役軍人が、市民生活に戻るのに苦労している。
+vista|Gene research has opened up new vistas in medicine.|遺伝子研究は医学に新たな展望を開いた。
+zoology|He majored in zoology because he loved insects.|彼は昆虫が好きで動物学を専攻した。
+conspiracy|Conspiracy theories spread quickly in times of fear.|陰謀論は不安な時期に素早く広まる。
+juror|One juror was not convinced by the evidence.|1人の陪審員はその証拠に納得しなかった。
+smallpox|A global vaccine campaign wiped out smallpox.|世界的なワクチン運動が天然痘を根絶した。
+extraterrestrial|No clear sign of extraterrestrial life has been found.|地球外生命の明確な証拠は見つかっていない。
+anthropomorphism|Anthropomorphism leads us to see human feelings in robots.|擬人化によって、私たちはロボットに人間の感情を見てしまう。
+analog|Some musicians still prefer the warm sound of analog recordings.|アナログ録音の温かい音を今も好む音楽家がいる。
+helix|DNA has the shape of a double helix.|DNAは二重らせんの形をしている。
+monsoon|Rice farmers wait for the monsoon to arrive.|米農家は雨季が来るのを待つ。
+automaton|He was tired of working like an automaton.|彼は機械のように働くことに疲れていた。
+brood|She brooded over the mistake for weeks.|彼女は何週間もその失敗をくよくよ考えた。
+turbine|The island gets its power from wind turbines.|その島は風力タービンから電力を得ている。
+adversity|Communities often grow closer in times of adversity.|共同体は逆境のときに結びつきを強めることが多い。
+doodle|People who doodle may remember more of a dull lecture.|落書きをする人のほうが、退屈な講義をよく覚えているかもしれない。
+olfactory|Dogs have far more olfactory receptors than we do.|犬は私たちよりはるかに多くの嗅覚受容体を持つ。
+algebra|Algebra teaches students to think in abstract terms.|代数は生徒に抽象的に考えることを教える。
+barbarian|The Romans called the people beyond the border barbarians.|ローマ人は国境の外の人々を野蛮人と呼んだ。
+guerrilla|A small guerrilla force held off a much larger army.|小さなゲリラ部隊が、はるかに大きな軍を食い止めた。
+halve|The plan aims to halve food waste by 2030.|その計画は2030年までに食品廃棄を半減させることを目指す。
+pinnacle|Winning the prize was the pinnacle of her career.|その受賞は彼女の経歴の頂点だった。
+rumble|Thunder rumbled in the distance all night.|一晩中、遠くで雷がごろごろ鳴っていた。
+verdict|The jury took five days to reach a verdict.|陪審が評決に達するのに5日かかった。
+aquifer|Farmers are draining the aquifer faster than rain can refill it.|農家は雨が補うより速く帯水層の水をくみ出している。
+bogus|The site sold bogus medicine to desperate patients.|そのサイトは必死の患者に偽の薬を売った。
+impertinent|It seemed impertinent to ask about her salary.|彼女に給料のことを聞くのは無礼に思えた。
+orchard|Frost destroyed half of the apples in the orchard.|霜で果樹園のリンゴの半分がだめになった。
+tweak|A small tweak to the design doubled online sales.|デザインの小さな微調整で、ネットの売上が倍になった。
+affront|Many saw the law as an affront to human dignity.|多くの人がその法律を人間の尊厳への侮辱と見た。
+bronchitis|Years of smoking gave him chronic bronchitis.|長年の喫煙で彼は慢性気管支炎になった。
+canon|Few women were included in the literary canon.|文学の主要作品群に含まれる女性はほとんどいなかった。
+chromosome|Humans normally have forty-six chromosomes in each cell.|人間は通常、細胞ごとに46本の染色体を持つ。
+composure|She kept her composure even under hostile questioning.|彼女は敵意ある質問を受けても落ち着きを保った。
+corrosive|Constant suspicion has a corrosive effect on teamwork.|絶え間ない疑いは、チームワークをむしばむ。
+cortisol|Long working hours raise cortisol levels in the blood.|長時間労働は血中のコルチゾール値を上げる。
+deviate|Pilots must not deviate from the approved route.|操縦士は承認された航路からそれてはならない。
+diagonal|Draw a diagonal line across the square.|正方形に対角線を引きなさい。
+dichotomy|The dichotomy between work and play is a modern idea.|仕事と遊びの二分法は近代の考えだ。
+dissonance|Smokers who know the risks often feel cognitive dissonance.|危険を知っている喫煙者は、認知的不協和を感じることが多い。
+elasticity|Skin loses its elasticity as we grow older.|年を取ると肌は弾力を失う。
+endowment|The university has an endowment worth billions of dollars.|その大学は何十億ドルもの寄付基金を持つ。
+fiddle|He fiddled with his pen throughout the interview.|彼は面接の間ずっとペンをいじっていた。
+flair|She has a flair for explaining difficult ideas.|彼女には難しい考えを説明する才能がある。
+generic|Generic drugs cost far less than famous brands.|後発医薬品は有名ブランドよりずっと安い。
+palpable|There was a palpable sense of relief in the room.|部屋には、はっきり感じ取れる安堵感があった。
+quintessential|Baseball is the quintessential American sport.|野球はまさに典型的なアメリカのスポーツだ。
+raft|The government announced a raft of new measures.|政府は多数の新しい措置を発表した。
+retina|Strong sunlight can damage the retina.|強い日光は網膜を傷つけることがある。
+slumber|A loud noise woke the baby from her slumber.|大きな音で赤ん坊は眠りから覚めた。
+trope|The lonely genius is a common trope in films.|孤独な天才は映画でよくある決まり文句だ。
+amalgamation|The dish is an amalgamation of Indian and British cooking.|その料理はインドと英国の料理の融合だ。
+amygdala|The amygdala plays a central role in fear.|扁桃体は恐怖において中心的な役割を果たす。
+artifice|Her writing is simple and free of artifice.|彼女の文章は簡素で、技巧に走ったところがない。
+bladder|The bladder sends a signal to the brain when it is full.|ぼうこうはいっぱいになると脳に信号を送る。
+cardiac|Quick action can save a victim of cardiac arrest.|素早い行動で、心停止した人を救えることがある。
+chancellor|The chancellor promised to reform the pension system.|首相は年金制度の改革を約束した。
+communion|The poet sought communion with nature.|その詩人は自然との交わりを求めた。
+compress|The software compresses large files without losing quality.|そのソフトは質を落とさずに大きなファイルを圧縮する。
+curator|The curator chose fifty paintings for the exhibition.|学芸員は展覧会のために50点の絵を選んだ。
+detest|He detested the noise and crowds of the capital.|彼は首都の騒音と人混みをひどく嫌った。
+dovetail|The new course dovetails with the needs of local firms.|その新しい講座は地元企業の需要とぴったり合う。
+drudgery|Machines freed many women from the drudgery of housework.|機械は多くの女性を家事の骨折り仕事から解放した。
+ethology|Ethology looks at how animals behave in the wild.|動物行動学は、野生での動物の行動を調べる。
+eugenic|Eugenic ideas led to cruel laws in many countries.|優生学的な考えは、多くの国で残酷な法律を生んだ。
+exactitude|The map was drawn with scientific exactitude.|その地図は科学的な正確さで描かれていた。
+feign|He feigned illness to avoid the test.|彼は試験を避けるために病気のふりをした。
+ferment|Milk is fermented to make yogurt and cheese.|牛乳を発酵させてヨーグルトやチーズを作る。
+fiendishly|The puzzle was fiendishly difficult to solve.|そのパズルは恐ろしく難しかった。
+hippocampus|The hippocampus is essential for forming new memories.|海馬は新しい記憶を作るのに欠かせない。
+hitch|The opening ceremony went off without a hitch.|開会式は支障なく行われた。
+homicide|The homicide rate has fallen sharply since the 1990s.|殺人の発生率は1990年代以降、大きく下がった。
+idiosyncratic|His idiosyncratic spelling puzzled the editors.|彼の独特なつづりは編集者を困らせた。
+incandescent|LEDs use far less power than incandescent bulbs.|LEDは白熱電球よりはるかに少ない電力しか使わない。
+indictment|The report is a harsh indictment of the prison system.|その報告書は刑務所制度への厳しい告発だ。
+industrious|The industrious student finished the work in a week.|その勤勉な学生は1週間で課題を終えた。
+itch|After a year at a desk, she was itching to travel.|机に向かう1年を過ごし、彼女は旅をしたくてたまらなかった。
+jeer|The crowd jeered when the mayor began to speak.|市長が話し始めると、群衆はやじを飛ばした。
+larva|The larva feeds on leaves until it becomes a moth.|その幼虫はガになるまで葉を食べる。
+launder|The gang used small shops to launder money.|その一味は小さな店を使って資金を洗浄した。
+lava|Lava flowed down the mountain and buried the road.|溶岩が山を流れ下り、道路を埋めた。
+leniency|His lawyer asked the judge for leniency.|弁護士は裁判官に寛大な処置を求めた。
+malfunction|A sensor malfunction forced the plane to turn back.|センサーの故障で、飛行機は引き返さざるをえなかった。
+malpractice|Fear of malpractice suits makes doctors order extra tests.|医療過誤の訴訟を恐れて、医師は余分な検査を指示する。
+manifesto|The party's manifesto promised free childcare.|その政党の公約は無償の保育を約束していた。
+munch|The children munched on apples as they walked.|子どもたちは歩きながらリンゴをむしゃむしゃ食べた。
+obstinacy|Sheer obstinacy kept him from admitting the error.|彼はただの頑固さから誤りを認めなかった。
+pamper|Hotels pamper their guests with free drinks and massages.|ホテルは無料の飲み物やマッサージで客を甘やかす。
+pathology|Pathology helps doctors to understand how a disease develops.|病理学は、病気がどう進むかを医師が理解する助けになる。
+patronage|Many artists depended on the patronage of rich families.|多くの芸術家は裕福な一族の後援に頼っていた。
+pedantic|It may sound pedantic, but the difference matters.|細かすぎると聞こえるかもしれないが、その違いは大事だ。
+peripheral|Cost was only a peripheral issue in the debate.|その議論で費用は周辺的な問題にすぎなかった。
+phonological|Songs and rhymes build children's phonological awareness.|歌や韻は子どもの音韻意識を育てる。
+plankton|Some of the largest whales feed on tiny plankton.|最大級のクジラの中には、小さなプランクトンを食べるものがいる。
+pollinate|Bees pollinate a large share of our food crops.|ミツバチは食用作物の多くに受粉させる。
+promiscuous|Promiscuous use of antibiotics has created resistant bacteria.|抗生物質の無差別な使用が、耐性菌を生み出した。
+queer|The festival celebrates queer artists from across Asia.|その祭典はアジア各地の性的少数者の芸術家をたたえる。
+rehabilitation|Prisons should focus on rehabilitation rather than punishment.|刑務所は罰より社会復帰に重点を置くべきだ。
+remuneration|Care workers deserve better remuneration.|介護職の人々はもっとよい報酬を受けるべきだ。
+reset|A short nap can reset a tired mind.|短い昼寝は疲れた頭を切り替えてくれる。
+scavenge|Homeless children scavenged for food in the market.|家のない子どもたちが市場で食べ物をあさっていた。
+simile|"As brave as a lion" is a familiar simile.|「ライオンのように勇敢な」はよく知られた直喩だ。
+sloppy|Sloppy research can do real harm to patients.|ずさんな研究は患者に実害を与えることがある。
+sodium|Processed food often contains too much sodium.|加工食品にはナトリウムが多すぎることが多い。
+sporadic|Sporadic fighting continued despite the peace deal.|和平合意にもかかわらず、散発的な戦闘が続いた。
+stitch|The doctor stitched the wound in ten minutes.|医師は10分で傷を縫った。
+subliminal|There is little evidence that subliminal ads work.|潜在意識に働く広告に効果があるという証拠はほとんどない。
+synchronous|Synchronous classes require everyone to log in at once.|同時双方向の授業では、全員が同時にログインする必要がある。
+tomography|Computed tomography lets doctors see inside the body.|コンピューター断層撮影によって、医師は体の中を見られる。
+transgression|Even a minor transgression was severely punished.|ささいな違反でさえ厳しく罰せられた。
+uncanny|The robot's smile was so human that it felt uncanny.|そのロボットの笑顔は人間そっくりで、不気味に感じられた。
+viral|The clip went viral within hours of being posted.|その動画は投稿から数時間で急速に広まった。
+abbreviation|"NGO" is an abbreviation that needs no explanation.|NGOは説明のいらない略語だ。
+accentuate|The policy accentuated regional differences in income.|その政策は地域間の所得の差を際立たせた。
+accomplice|The driver was arrested as an accomplice to the robbery.|運転手は強盗の共犯者として逮捕された。
+adept|Children are adept at picking up new technology.|子どもは新しい技術を覚えるのがうまい。
+adulterate|Dishonest merchants adulterated flour with chalk.|不正直な商人は小麦粉に白墨の粉を混ぜた。
+affix|Affix a stamp to the top right corner.|右上の角に切手を貼りなさい。
+allay|The minister tried to allay fears about the vaccine.|大臣はワクチンへの不安を和らげようとした。
+allure|The allure of easy money draws people into fraud.|楽にもうかるという魅力が、人を詐欺に引き込む。
+ambivalent|Many workers feel ambivalent about returning to the office.|多くの働き手は、職場に戻ることに複雑な気持ちを抱いている。
+amenable|The manager was amenable to our suggestions.|部長は私たちの提案を快く受け入れてくれた。
+amidst|The company was founded amidst the chaos of war.|その会社は戦争の混乱のさなかに設立された。
+analogous|The heart is analogous to a pump.|心臓はポンプに似ている。
+anguish|The letters reveal the anguish of a mother in wartime.|その手紙は戦時下の母親の苦悩を明らかにしている。
+annihilate|A nuclear war could annihilate entire cities.|核戦争は都市をまるごと全滅させかねない。
+anthology|Her poem was included in an anthology of modern verse.|彼女の詩は現代詩の選集に収められた。
+antipathy|There was a deep antipathy between the two leaders.|2人の指導者の間には深い反感があった。
+antiquated|The court still relies on an antiquated paper system.|その裁判所はいまだに時代遅れの紙の仕組みに頼っている。
+appendix|The full survey results appear in the appendix.|調査の全結果は付録に載っている。
+appraisal|Honest appraisal of one's own ability is rare.|自分の能力を正直に評価することはめったにない。
+apprehend|Police apprehended the suspect near the border.|警察は国境付近で容疑者を逮捕した。
+apprehensive|New students are often apprehensive about making friends.|新入生は友人作りに不安を抱きがちだ。
+arable|Only a tenth of the country is arable land.|その国で耕作に適した土地は1割しかない。
+ardent|He was an ardent supporter of free trade.|彼は自由貿易の熱烈な支持者だった。
+assertive|Women are sometimes criticized for being assertive at work.|女性は職場で自己主張すると批判されることがある。
+assortment|The shop sells an odd assortment of old toys.|その店は古いおもちゃを雑多に取りそろえて売っている。
+astound|The speed of the recovery astounded economists.|回復の速さは経済学者を驚かせた。
+avert|Quick action by the bank averted a crisis.|銀行の素早い対応が危機を回避した。
+avian|The farm was closed after a case of avian flu.|鳥インフルエンザが出て、その農場は閉鎖された。
+babble|Babies babble in the rhythm of their native language.|赤ん坊は母語のリズムで喃語を話す。
+bankruptcy|The airline filed for bankruptcy after fuel costs doubled.|燃料費が倍になり、その航空会社は破産を申請した。
+barrage|The minister faced a barrage of questions from reporters.|大臣は記者から質問の集中砲火を浴びた。
+barrister|In court, the barrister argued that the search was illegal.|法廷でその弁護士は、捜索は違法だったと主張した。
+beget|Violence begets more violence.|暴力はさらなる暴力を生む。
