@@ -1,0 +1,136 @@
+paranoia|名|被害妄想||a sense of paranoia|被害妄想的な感覚|mp
+paternalism|名|温情的干渉主義||medical paternalism|医療の父権主義|hm
+penal|形|刑罰の|punitive|the penal code|刑法典|h
+perceptible|形|知覚できる|noticeable|a barely perceptible change|かろうじて気づく変化|p
+permutation|名|順列；並べ替え|arrangement|every possible permutation|あらゆる組み合わせ|r
+perpendicular|形|垂直の|vertical|be perpendicular to the ground|地面に垂直である|r
+perpetrate|動|（悪事）を犯す|commit|perpetrate a crime|犯罪を犯す|h
+persecution|名|迫害|oppression|religious persecution|宗教的迫害|h
+persona|名|仮面；外的人格|image|an online persona|ネット上の人格|p
+personification|名|擬人化；化身|embodiment|the personification of evil|悪の権化|p
+perturbation|名|動揺；かく乱|disturbance|a small perturbation|わずかな乱れ|r
+pestilence|名|疫病|plague|famine and pestilence|飢饉と疫病|m
+photon|名|光子||a single photon|単一の光子|r
+plaintiff|名|原告||the plaintiff's lawyer|原告側弁護士|h
+polarization|名|二極化；偏光|division|political polarization|政治的分極化|hs
+polymer|名|重合体；ポリマー||a synthetic polymer|合成高分子|r
+postulate|動名|を仮定する；仮説|assume|postulate a theory|理論を仮定する|r
+precept|名|教訓；指針|principle|a moral precept|道徳上の教え|p
+predicate|動名|（on で）に基づかせる；述語|base|be predicated on trust|信頼に基づいている|hp
+preoccupation|名|没頭；関心事|obsession|a preoccupation with status|地位へのとらわれ|p
+prescriptive|形|規範的な；指図する|normative|prescriptive grammar|規範文法|p
+primordial|形|原始の|primitive|primordial soup|原始スープ|r
+proclivity|名|（悪い）傾向|tendency|a proclivity for violence|暴力に走る傾向|p
+progeny|名|子孫|offspring|produce progeny|子孫を残す|mk
+prognosis|名|予後；見通し|forecast|a poor prognosis|芳しくない予後|m
+projectile|名|発射体|missile|launch a projectile|発射体を飛ばす|r
+prolific|形|多作の；多産の|productive|a prolific writer|多作の作家|p
+proscribe|動|を禁止する|ban|proscribe a practice|慣行を禁止する|h
+prosthesis|名|人工装具；義肢||a leg prosthesis|義足|m
+proton|名|陽子||protons and neutrons|陽子と中性子|r
+provocation|名|挑発|incitement|without provocation|挑発もないのに|h
+proxy|名|代理；代用指標|substitute|a proxy for wealth|富の代用指標|er
+psychoanalysis|名|精神分析||Freudian psychoanalysis|フロイトの精神分析|pm
+psychotherapist|名|心理療法士||consult a psychotherapist|心理療法士に相談する|m
+pungent|形|刺激臭の；辛辣な|sharp|a pungent smell|鼻をつくにおい|
+purge|名動|粛清；を追放する|expel|a political purge|政治的粛清|h
+purification|名|浄化|cleansing|water purification|水の浄化|kr
+purport|動|と称する|claim|purport to be scientific|科学的だと称する|h
+qualm|名|不安；良心の呵責|misgiving|have no qualms about|～に何のためらいもない|p
+reactor|名|原子炉；反応装置||a nuclear reactor|原子炉|r
+reagent|名|試薬||a chemical reagent|化学試薬|r
+rebate|名|払い戻し|refund|a tax rebate|税の還付|e
+rebuff|動名|を拒絶する|reject|rebuff an offer|申し出をはねつける|h
+rebuke|動名|を叱責する；叱責|reprimand|a sharp rebuke|厳しい叱責|h
+rebut|動|に反論する|refute|rebut an argument|議論に反論する|h
+recalcitrant|形|反抗的な；手に負えない|stubborn|a recalcitrant child|手に負えない子ども|
+reciprocate|動|に報いる；返礼する|return|reciprocate kindness|親切に報いる|p
+recompense|名動|報酬；に償う|compensate|in recompense for|～の償いとして|e
+recuperation|名|回復|recovery|a period of recuperation|回復期|m
+redress|名動|救済；を是正する|remedy|redress an imbalance|不均衡を正す|h
+refutation|名|論破；反証|rebuttal|a refutation of the theory|その理論の反証|r
+reinstate|動|を復職させる；を復活させる|restore|reinstate a worker|労働者を復職させる|eh
+relinquish|動|を手放す|give up|relinquish power|権力を手放す|h
+remedial|形|改善のための；補習の|corrective|remedial measures|改善策|m
+reminisce|動|思い出にふける|recollect|reminisce about childhood|子ども時代を懐かしむ|p
+repatriation|名|本国送還||voluntary repatriation|自発的帰還|h
+repayment|名|返済|reimbursement|loan repayment|ローンの返済|e
+repository|名|貯蔵庫；宝庫|storehouse|a data repository|データの保管場所|t
+reprisal|名|報復|retaliation|fear of reprisal|報復への恐れ|h
+resuscitation|名|蘇生||cardiopulmonary resuscitation|心肺蘇生|m
+retrench|動|経費を削減する|cut back|retrench during a recession|不況時に経費を削る|e
+rigor|名|厳密さ|strictness|scientific rigor|科学的厳密さ|r
+royalty|名|王族；印税||earn royalties|印税を得る|e
+sanitize|動|を消毒する；を無難にする|disinfect|sanitize one's hands|手を消毒する|m
+schizophrenia|名|統合失調症||a patient with schizophrenia|統合失調症の患者|m
+secretion|名|分泌（物）|discharge|hormone secretion|ホルモン分泌|m
+sedentary|形|座りがちな|inactive|a sedentary lifestyle|座りがちな生活|m
+seismology|名|地震学||advances in seismology|地震学の進歩|kr
+semantic|形|意味の||semantic meaning|意味論的な意味|p
+semantics|名|意味論||a matter of semantics|言葉の定義の問題|p
+sentient|形|感覚を持つ|conscious|sentient beings|感覚を持つ存在|p
+sequester|動|を隔離する；（炭素を）蓄える|isolate|sequester carbon|炭素を隔離する|kh
+skirmish|名|小競り合い|clash|a border skirmish|国境での小競り合い|h
+solicit|動|を求める|request|solicit donations|寄付を求める|e
+solvent|名形|溶剤；支払い能力のある||an organic solvent|有機溶剤|re
+spasm|名|けいれん|convulsion|a muscle spasm|筋肉のけいれん|m
+speculator|名|投機家||currency speculators|通貨投機家|e
+sponsorship|名|後援|patronage|corporate sponsorship|企業の後援|e
+stature|名|名声；身長|standing|international stature|国際的な名声|
+stockpile|名動|備蓄（する）|hoard|a nuclear stockpile|核の備蓄|h
+stoicism|名|禁欲主義；冷静さ|endurance|bear pain with stoicism|平然と痛みに耐える|p
+stupor|名|もうろう状態|daze|in a drunken stupor|泥酔して|m
+subdue|動|を制圧する；を抑える|conquer|subdue the crowd|群衆を鎮圧する|h
+subpoena|名動|召喚（状）；を召喚する|summon|issue a subpoena|召喚状を出す|h
+subset|名|部分集合||a subset of data|データの一部分|r
+supersonic|形|超音速の||supersonic flight|超音速飛行|rt
+supremacy|名|優位；至上|dominance|white supremacy|白人至上主義|h
+surmount|動|を克服する|overcome|surmount an obstacle|障害を克服する|
+symbolism|名|象徴（性）||religious symbolism|宗教的象徴|p
+symmetrical|形|左右対称の|balanced|a symmetrical pattern|対称的な模様|r
+synapse|名|シナプス||synapses in the brain|脳のシナプス|m
+syndicate|名|企業連合；組織||a crime syndicate|犯罪組織|eh
+syntax|名|統語論；構文||English syntax|英語の構文|p
+syphilis|名|梅毒||treat syphilis|梅毒を治療する|m
+syringe|名|注射器||a disposable syringe|使い捨て注射器|m
+tactile|形|触覚の||tactile sensation|触覚|mt
+tamper|動|（with で）を改ざんする|interfere|tamper with evidence|証拠を改ざんする|h
+tantamount|形|（to で）に等しい|equivalent|be tantamount to theft|盗みに等しい|h
+technocrat|名|技術官僚||a government of technocrats|技術官僚の政府|h
+tenacity|名|粘り強さ|persistence|admire her tenacity|彼女の粘り強さに感心する|
+tenure|名|在職（期間）；終身在職権||during his tenure|彼の在任中|eh
+theological|形|神学の||a theological debate|神学論争|p
+theorem|名|定理||prove a theorem|定理を証明する|r
+thermonuclear|形|熱核の||a thermonuclear reaction|熱核反応|r
+thicket|名|茂み|bush|a dense thicket|密生した茂み|k
+tidal|形|潮の||tidal power|潮力|kr
+topography|名|地形（学）|terrain|the local topography|その土地の地形|k
+toxin|名|毒素|poison|a bacterial toxin|細菌毒素|m
+trachea|名|気管|windpipe|the human trachea|ヒトの気管|m
+trample|動|を踏みつける|tread|trample on human rights|人権を踏みにじる|h
+transistor|名|トランジスタ||a transistor radio|トランジスタラジオ|t
+transpire|動|（～だと）判明する；起こる|happen|what actually transpired|実際に起こったこと|
+traverse|動|を横断する|cross|traverse a desert|砂漠を横断する|k
+triage|名|（負傷者などの）優先順位づけ||a triage nurse|トリアージ担当の看護師|m
+triangular|形|三角形の||a triangular shape|三角形|r
+truce|名|休戦|cease-fire|declare a truce|休戦を宣言する|h
+turmoil|名|混乱|upheaval|political turmoil|政治的混乱|h
+turnover|名|売上高；離職率||high staff turnover|高い離職率|e
+ulcer|名|潰瘍||a stomach ulcer|胃潰瘍|m
+unanimity|名|全会一致|consensus|reach unanimity|全会一致に達する|h
+unilateral|形|一方的な|one-sided|a unilateral decision|一方的な決定|h
+urine|名|尿||a urine test|尿検査|m
+variance|名|相違；分散|difference|statistical variance|統計的分散|r
+vegetarianism|名|菜食主義||practice vegetarianism|菜食主義を実践する|m
+venerable|形|由緒ある；尊敬すべき|respected|a venerable institution|由緒ある機関|p
+veneration|名|崇拝|reverence|the veneration of ancestors|祖先崇拝|p
+ventilate|動|を換気する||ventilate a room|部屋を換気する|m
+verbatim|副形|一語一句そのままに|word for word|quote it verbatim|一語一句そのまま引用する|p
+versatility|名|多用途性；多才さ|flexibility|the versatility of plastic|プラスチックの用途の広さ|t
+vestige|名|名残|trace|vestiges of the past|過去の名残|p
+vestigial|形|退化した；名残の||a vestigial organ|痕跡器官|m
+vindictive|形|復讐心に燃えた|vengeful|a vindictive act|報復的な行為|h
+virulent|形|毒性の強い；悪意に満ちた|toxic|a virulent virus|毒性の強いウイルス|m
+wavelength|名|波長||on the same wavelength|波長が合って|r
+whereabouts|名|居場所|location|his whereabouts are unknown|彼の行方は不明だ|h
+xenophobia|名|外国人嫌い||rising xenophobia|高まる外国人嫌い|sh

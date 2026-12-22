@@ -1,0 +1,337 @@
+geothermal|形|地熱の||geothermal energy|地熱エネルギー|kr
+parole|名|仮釈放||be released on parole|仮釈放される|h
+freelance|形|自由契約の|self-employed|a freelance writer|フリーの作家|e
+supernova|名|超新星||a supernova explosion|超新星爆発|r
+ultimatum|名|最後通告||issue an ultimatum|最後通告を出す|he
+dyslexia|名|読字障害||a child with dyslexia|読字障害の子ども|mp
+schema|名|（認知の）枠組み；図式|framework|a mental schema|心の中の枠組み|p
+ancestral|形|先祖の|hereditary|ancestral lands|先祖伝来の土地|s
+gerrymander|動|の選挙区を都合よく変える||gerrymander a district|選挙区を都合よく線引きする|h
+mangrove|名|マングローブ||a mangrove forest|マングローブ林|k
+fiduciary|形|受託者の；信任による||a fiduciary duty|受託者としての義務|eh
+bottleneck|名|障害；ボトルネック|obstacle|a production bottleneck|生産の障害|et
+inverse|形名|逆の；反対|opposite|an inverse relationship|反比例の関係|r
+jurisdiction|名|司法権；管轄（区域）|authority|have jurisdiction over|～に対する管轄権を持つ|h
+oscillator|名|発振器；振動子||a quartz oscillator|水晶発振器|r
+pollination|名|受粉||pollination by bees|ハチによる受粉|k
+proprietary|形|独占所有権のある|exclusive|proprietary technology|独自技術|et
+stratosphere|名|成層圏||enter the stratosphere|成層圏に入る|kr
+amphibian|名|両生類||an endangered amphibian|絶滅危惧の両生類|k
+antigen|名|抗原||an antigen test|抗原検査|m
+atrophy|名動|萎縮（する）|wither|muscle atrophy|筋萎縮|m
+deterrence|名|抑止|prevention|nuclear deterrence|核抑止|h
+impunity|名|処罰されないこと||act with impunity|罰を受けずにやりたい放題する|h
+incision|名|切開|cut|make an incision|切開する|m
+indoctrination|名|（思想の）教え込み|brainwashing|political indoctrination|政治的教化|h
+mucus|名|粘液||produce mucus|粘液を出す|m
+nicotine|名|ニコチン||nicotine addiction|ニコチン中毒|m
+pluralism|名|多元主義||religious pluralism|宗教的多元主義|hs
+punitive|形|懲罰的な|penal|punitive damages|懲罰的損害賠償|h
+supranational|形|超国家的な||a supranational body|超国家的機関|h
+veterinarian|名|獣医||take a dog to a veterinarian|犬を獣医に連れていく|m
+xenophobic|形|外国人嫌いの||xenophobic attitudes|外国人嫌いの態度|sh
+abdominal|形|腹部の||abdominal pain|腹痛|m
+aberration|名|逸脱；異常|anomaly|a temporary aberration|一時的な異常|r
+calibrate|動|を調整する；の目盛りを定める|adjust|calibrate an instrument|計器を調整する|r
+caveat|名|ただし書き；警告|warning|with one caveat|一つ条件つきで|h
+coercive|形|強制的な|forcible|coercive measures|強制的な手段|h
+confiscate|動|を没収する|seize|confiscate property|財産を没収する|h
+constriction|名|締めつけ；収縮|narrowing|constriction of blood vessels|血管の収縮|m
+decriminalize|動|を非犯罪化する|legalize|decriminalize drug use|薬物使用を非犯罪化する|h
+deity|名|神|god|worship a deity|神をあがめる|p
+dermatology|名|皮膚科（学）||a dermatology clinic|皮膚科医院|m
+derogatory|形|軽蔑的な|disparaging|a derogatory term|軽蔑語|ps
+differential|形名|差別的な；格差||a wage differential|賃金格差|e
+echolocation|名|反響定位||bats use echolocation|コウモリは反響定位を使う|k
+emergent|形|新たに現れる；創発の|emerging|emergent properties|創発的な性質|r
+fiasco|名|大失敗|debacle|a financial fiasco|財政上の大失敗|e
+fundamentalism|名|原理主義||religious fundamentalism|宗教的原理主義|hp
+hallucinate|動|幻覚を見る||AI models can hallucinate.|AIはもっともらしい誤りを出すことがある。|tm
+hepatitis|名|肝炎||hepatitis B|B型肝炎|m
+homeostasis|名|（生体の）恒常性||maintain homeostasis|恒常性を保つ|m
+imperil|動|を危険にさらす|endanger|imperil public safety|公共の安全を脅かす|h
+infiltrate|動|に侵入する|penetrate|infiltrate a network|ネットワークに侵入する|h
+inflexibility|名|柔軟性のなさ|rigidity|the inflexibility of rules|規則の融通のなさ|h
+intermittent|形|断続的な|sporadic|intermittent rain|断続的な雨|r
+latency|名|潜伏；（通信の）遅延|delay|low latency|低遅延|t
+lesion|名|病変；傷|wound|a brain lesion|脳の病変|m
+malaise|名|停滞感；不調|unease|economic malaise|経済の停滞|e
+mercantile|形|商業の|commercial|a mercantile class|商人階級|e
+metabolic|形|代謝の||metabolic rate|代謝率|m
+microelectronics|名|超小型電子技術||the microelectronics industry|超小型電子産業|t
+monoxide|名|一酸化物||carbon monoxide|一酸化炭素|r
+nausea|名|吐き気|sickness|a feeling of nausea|吐き気|m
+ordinance|名|条例|regulation|a city ordinance|市の条例|h
+palliative|形|緩和の||palliative care|緩和ケア|m
+pathogen|名|病原体|germ|a deadly pathogen|致死的な病原体|m
+payroll|名|給与支払い；従業員総数||a payroll tax|給与税|e
+perpetrator|名|加害者；犯人|offender|punish the perpetrator|加害者を罰する|h
+philanthropic|形|慈善の|charitable|a philanthropic foundation|慈善財団|es
+phoneme|名|音素||distinguish phonemes|音素を区別する|p
+phosphate|名|リン酸塩||phosphate fertilizer|リン酸肥料|kr
+precipitate|動|を引き起こす；を沈殿させる|trigger|precipitate a crisis|危機を引き起こす|hr
+prerogative|名|特権|privilege|a royal prerogative|国王の大権|h
+prosecution|名|起訴；検察側||face prosecution|起訴に直面する|h
+quotient|名|指数；商|ratio|intelligence quotient|知能指数|r
+rabies|名|狂犬病||a rabies vaccine|狂犬病ワクチン|m
+sabotage|名動|妨害工作（をする）|undermine|sabotage a plan|計画を妨害する|h
+saliva|名|唾液||a saliva sample|唾液の検体|m
+sarcasm|名|皮肉|irony|a hint of sarcasm|皮肉の気配|p
+squatter|名|不法占拠者||evict squatters|不法占拠者を立ち退かせる|h
+stigmatize|動|に汚名を着せる|brand|stigmatize the poor|貧しい人に烙印を押す|sm
+symbiotic|形|共生の|mutual|a symbiotic relationship|共生関係|k
+theoretician|名|理論家||a legal theoretician|法理論家|r
+thermodynamics|名|熱力学||the laws of thermodynamics|熱力学の法則|r
+trafficker|名|密売人||a drug trafficker|麻薬密売人|h
+treason|名|反逆（罪）|betrayal|commit treason|反逆罪を犯す|h
+umbilical|形|へその緒の||the umbilical cord|へその緒|m
+urinate|動|排尿する||frequent need to urinate|頻繁な尿意|m
+zeitgeist|名|時代精神||capture the zeitgeist|時代精神をとらえる|p
+abduction|名|誘拐|kidnapping|child abduction|子どもの誘拐|h
+accrue|動|（利益などが）生じる；を蓄積する|accumulate|accrue interest|利子がつく|e
+acquittal|名|無罪判決||win an acquittal|無罪判決を勝ち取る|h
+acumen|名|洞察力；手腕|shrewdness|business acumen|商才|e
+adjourn|動|を休会する|suspend|adjourn the trial|裁判を休廷する|h
+agglomeration|名|集積；かたまり|cluster|an industrial agglomeration|産業の集積|e
+alienation|名|疎外（感）|estrangement|a sense of alienation|疎外感|sp
+alkaline|形|アルカリ性の||an alkaline solution|アルカリ性の溶液|r
+allegory|名|寓話|parable|a political allegory|政治的寓話|p
+alliteration|名|頭韻||use alliteration|頭韻を使う|p
+allot|動|を割り当てる|allocate|allot time to each task|各作業に時間を割り当てる|e
+anachronistic|形|時代錯誤の|outdated|an anachronistic law|時代錯誤の法律|p
+annul|動|を無効にする|cancel|annul a marriage|婚姻を無効にする|h
+antagonism|名|敵意；対立|hostility|racial antagonism|人種間の対立|h
+antecedent|名|先行するもの；先行詞|precursor|historical antecedents|歴史的な先例|p
+antithesis|名|正反対|opposite|the antithesis of freedom|自由の正反対|p
+apathetic|形|無関心な|indifferent|apathetic voters|無関心な有権者|hp
+apocalyptic|形|終末論的な||an apocalyptic vision|終末論的な光景|p
+aptitude|名|適性；才能|talent|an aptitude test|適性検査|p
+arbiter|名|裁定者|judge|the final arbiter|最終的な裁定者|h
+archetype|名|原型|prototype|a cultural archetype|文化的な原型|p
+arrhythmia|名|不整脈||cardiac arrhythmia|心臓の不整脈|m
+assassinate|動|を暗殺する|murder|assassinate a president|大統領を暗殺する|h
+asymmetrical|形|非対称の|uneven|an asymmetrical shape|非対称な形|r
+attenuate|動|を弱める|weaken|attenuate a signal|信号を弱める|r
+attrition|名|（人員の）自然減；消耗||staff attrition|従業員の自然減|e
+atypical|形|典型的でない|unusual|atypical symptoms|非典型的な症状|m
+audit|名動|会計監査（をする）|inspection|a tax audit|税務調査|e
+autocracy|名|独裁政治|dictatorship|slide into autocracy|独裁に陥る|h
+autocratic|形|独裁的な|dictatorial|an autocratic ruler|独裁的な支配者|h
+avatar|名|分身；アバター||create an avatar|アバターを作る|t
+bail|名動|保釈（金）；（out で）救済する||be released on bail|保釈される|he
+benchmark|名|基準；指標|standard|a benchmark for success|成功の基準|et
+benevolence|名|慈悲心|kindness|an act of benevolence|慈善行為|p
+benign|形|良性の；温和な|harmless|a benign tumor|良性腫瘍|m
+bestseller|名|ベストセラー||an international bestseller|世界的ベストセラー|e
+bigotry|名|偏狭；偏見|intolerance|religious bigotry|宗教的偏見|s
+biodegradable|形|生分解性の||biodegradable plastic|生分解性プラスチック|k
+blackmail|名動|恐喝（する）|extortion|emotional blackmail|心理的脅迫|h
+bourgeoisie|名|中産階級；資本家階級||the rise of the bourgeoisie|ブルジョアの台頭|se
+boycott|名動|不買運動；をボイコットする|shun|a consumer boycott|消費者の不買運動|eh
+byproduct|名|副産物||a byproduct of growth|成長の副産物|er
+calcium|名|カルシウム||calcium deficiency|カルシウム不足|m
+calibration|名|（計器の）調整|adjustment|careful calibration|注意深い調整|r
+candidacy|名|立候補||announce one's candidacy|立候補を表明する|h
+cannabis|名|大麻||medical cannabis|医療用大麻|mh
+carcinogen|名|発がん性物質||a known carcinogen|既知の発がん性物質|m
+cardiopulmonary|形|心肺の||cardiopulmonary function|心肺機能|m
+catalyst|名|触媒；きっかけ|trigger|a catalyst for change|変化のきっかけ|re
+causation|名|因果関係||correlation and causation|相関と因果|r
+cavity|名|空洞；虫歯|hole|the nasal cavity|鼻腔|m
+charter|名動|憲章；を貸し切る||the UN Charter|国連憲章|h
+chlorophyll|名|葉緑素||contain chlorophyll|葉緑素を含む|k
+cholera|名|コレラ||a cholera epidemic|コレラの流行|m
+circumstantial|形|状況的な||circumstantial evidence|状況証拠|h
+circumvent|動|を回避する|bypass|circumvent the law|法の抜け道を通る|h
+clarification|名|明確化；説明|explanation|ask for clarification|説明を求める|h
+clientele|名|顧客（全体）|customers|a wealthy clientele|裕福な顧客層|e
+coerce|動|に強制する|force|coerce him into signing|彼に署名を強要する|h
+collusion|名|共謀；談合|conspiracy|collusion between firms|企業間の談合|eh
+combustion|名|燃焼|burning|an internal combustion engine|内燃機関|rk
+compatibility|名|互換性；相性|harmony|compatibility with old devices|旧機器との互換性|t
+complacency|名|自己満足；油断|smugness|guard against complacency|油断を戒める|
+complicity|名|共謀；加担|collusion|complicity in the crime|犯罪への加担|h
+concave|形|凹面の||a concave lens|凹レンズ|r
+concurrent|形|同時に起こる|simultaneous|concurrent events|同時に起こる出来事|r
+condemnation|名|激しい非難|denunciation|international condemnation|国際的な非難|h
+conjecture|名動|推測（する）|speculation|pure conjecture|単なる推測|r
+conscription|名|徴兵（制）|draft|military conscription|徴兵|h
+conspirator|名|共謀者|plotter|a fellow conspirator|共謀仲間|h
+contention|名|主張；争い|argument|a point of contention|争点|h
+contingent|形|（on で）次第の；不測の|dependent|be contingent on approval|承認次第である|h
+continuum|名|連続体|spectrum|along a continuum|連続体に沿って|r
+corollary|名|当然の結果|consequence|a natural corollary|当然の帰結|r
+corroborate|動|を裏づける|confirm|corroborate a claim|主張を裏づける|hr
+cosmic|形|宇宙の||cosmic radiation|宇宙放射線|r
+counterfeit|形名動|偽造の；を偽造する|fake|counterfeit money|偽札|he
+coup|名|クーデター；大成功|overthrow|a military coup|軍事クーデター|h
+covert|形|ひそかな|secret|a covert operation|秘密作戦|h
+cranium|名|頭蓋骨|skull|the human cranium|ヒトの頭蓋骨|m
+crystallography|名|結晶学||X-ray crystallography|X線結晶学|r
+culpability|名|有責性；罪|guilt|determine culpability|責任の有無を決める|h
+debunk|動|の誤りを暴く|disprove|debunk a myth|俗説の誤りを暴く|p
+decelerate|動|減速する|slow down|decelerate sharply|急に減速する|r
+defame|動|の名誉を傷つける|slander|defame a politician|政治家の名誉を傷つける|h
+defunct|形|消滅した；廃止された|extinct|a defunct company|消滅した会社|e
+degenerate|動形|悪化する；退化した|deteriorate|degenerate into chaos|混乱に陥る|m
+dehydrate|動|脱水状態になる||become dehydrated|脱水状態になる|m
+delineate|動|を描写する；の輪郭を示す|outline|delineate the scope|範囲を明確に示す|
+demarcation|名|境界（画定）|boundary|a line of demarcation|境界線|h
+denominator|名|分母||a common denominator|共通点|r
+depravity|名|堕落|corruption|moral depravity|道徳的堕落|p
+desegregation|名|人種差別撤廃|integration|school desegregation|学校の人種統合|hs
+destitution|名|極貧|poverty|live in destitution|極貧の中で暮らす|es
+detergent|名|洗剤||laundry detergent|洗濯洗剤|r
+deterrent|名|抑止力|disincentive|act as a deterrent|抑止力として働く|h
+deviant|形|逸脱した|abnormal|deviant behavior|逸脱行動|sp
+didactic|形|教訓的な|instructive|a didactic novel|教訓的な小説|p
+diffuse|動形|を拡散させる；広がった|spread|diffuse knowledge|知識を広める|r
+disingenuous|形|不誠実な|insincere|a disingenuous argument|不誠実な議論|h
+dislodge|動|を取り除く；を追い出す|remove|dislodge the leader|指導者を追い落とす|h
+disseminate|動|を広める|spread|disseminate information|情報を広める|t
+dissemination|名|普及；拡散|spread|the dissemination of knowledge|知識の普及|t
+divest|動|（資産を）手放す；から奪う||divest from fossil fuels|化石燃料から投資を引き揚げる|e
+domino|名|ドミノ||a domino effect|連鎖反応|e
+dramatist|名|劇作家|playwright|a Greek dramatist|ギリシャの劇作家|p
+duplicity|名|二枚舌；不誠実|deceit|accuse him of duplicity|彼の二枚舌を責める|h
+dysfunction|名|機能不全||brain dysfunction|脳の機能不全|m
+efficacious|形|効き目のある|effective|an efficacious drug|効き目のある薬|m
+egregious|形|目に余る|flagrant|an egregious error|とんでもない誤り|h
+electromagnetic|形|電磁気の||electromagnetic waves|電磁波|r
+emancipate|動|を解放する|liberate|emancipate slaves|奴隷を解放する|h
+emancipation|名|解放|liberation|the emancipation of women|女性の解放|h
+endemic|形|風土病の；固有の|native|a disease endemic to Africa|アフリカ固有の病気|mk
+enunciate|動|をはっきり述べる|articulate|enunciate a principle|原則を明確に述べる|h
+envisage|動|を心に描く|envision|envisage a new society|新しい社会を思い描く|
+equivocal|形|あいまいな|ambiguous|an equivocal reply|あいまいな返事|h
+eradication|名|根絶|elimination|the eradication of polio|ポリオの根絶|m
+espionage|名|スパイ活動|spying|industrial espionage|産業スパイ|he
+estrogen|名|エストロゲン（女性ホルモン）||estrogen levels|エストロゲン値|m
+etiology|名|病因（学）||the etiology of a disease|病気の原因|m
+etymological|形|語源の||an etymological dictionary|語源辞典|p
+euphemism|名|婉曲表現||a euphemism for death|死の婉曲表現|p
+evasion|名|回避；逃れること|avoidance|tax evasion|脱税|eh
+evict|動|を立ち退かせる|expel|evict tenants|借家人を立ち退かせる|h
+excise|名動|物品税；を切除する|remove|excise tax|物品税|em
+exhort|動|に熱心に勧める|urge|exhort people to vote|投票するよう強く促す|h
+exorbitant|形|法外な|excessive|exorbitant prices|法外な値段|e
+expedient|形名|都合のよい（手段）|convenient|politically expedient|政治的に都合がよい|h
+expedite|動|を迅速に進める|accelerate|expedite the process|手続きを早める|e
+expendable|形|使い捨ての；犠牲にしてよい|disposable|expendable workers|使い捨てられる労働者|e
+extermination|名|絶滅；根絶|annihilation|mass extermination|大量殺戮|h
+extortion|名|ゆすり；強要|blackmail|be charged with extortion|恐喝罪に問われる|h
+extremity|名|末端；手足；極端||the lower extremities|下肢|m
+extrinsic|形|外的な|external|extrinsic motivation|外発的動機づけ|p
+fallible|形|誤りうる|imperfect|Human memory is fallible.|人の記憶は誤りやすい。|p
+fauna|名|動物相|wildlife|native fauna|在来の動物相|k
+fetus|名|胎児||a developing fetus|発育中の胎児|m
+feud|名|（長い）不和|quarrel|a family feud|家同士の争い|h
+feudalistic|形|封建的な||a feudalistic system|封建制度|sh
+foliage|名|葉（全体）|leaves|autumn foliage|紅葉|k
+forensic|形|法医学の；科学捜査の||forensic evidence|科学捜査の証拠|h
+foreshadow|動|の前兆となる|presage|foreshadow the ending|結末を暗示する|p
+forgo|動|を控える；をあきらめる|give up|forgo a vacation|休暇をあきらめる|e
+fraudulent|形|詐欺の|deceptive|fraudulent claims|不正請求|eh
+genocide|名|大量虐殺|massacre|commit genocide|大量虐殺を行う|h
+geologist|名|地質学者||a field geologist|野外調査の地質学者|kr
+geopolitics|名|地政学||the geopolitics of oil|石油の地政学|h
+gout|名|痛風||suffer from gout|痛風を患う|m
+gradient|名|勾配；変化率|slope|a temperature gradient|温度勾配|r
+graphite|名|黒鉛||graphite electrodes|黒鉛電極|r
+grievance|名|不満；苦情|complaint|air a grievance|不満を訴える|h
+grotesque|形|異様な|bizarre|a grotesque figure|異様な姿|p
+gruesome|形|ぞっとする|horrifying|a gruesome murder|ぞっとする殺人|h
+hapless|形|不運な|unlucky|a hapless victim|不運な犠牲者|
+haphazard|形|場当たり的な|random|in a haphazard way|行き当たりばったりに|
+hedonism|名|快楽主義||mindless hedonism|考えのない快楽主義|p
+herbicide|名|除草剤|weed killer|resistant to herbicides|除草剤に耐性のある|k
+heterogeneous|形|異質な要素から成る|diverse|a heterogeneous group|多様な集団|s
+heyday|名|全盛期|prime|in its heyday|全盛期に|
+hideous|形|ひどく醜い|ugly|a hideous crime|おぞましい犯罪|
+hindrance|名|妨げ|obstacle|a hindrance to progress|進歩の妨げ|
+homage|名|敬意|tribute|pay homage to|～に敬意を表する|p
+hydraulic|形|水力の；油圧の||a hydraulic system|油圧装置|r
+hydrology|名|水文学||study hydrology|水文学を学ぶ|k
+hyperactive|形|過度に活動的な|overactive|a hyperactive child|多動の子ども|m
+hypertension|名|高血圧|high blood pressure|treat hypertension|高血圧を治療する|m
+hypothermia|名|低体温症||die of hypothermia|低体温症で死ぬ|m
+illicit|形|違法な|illegal|illicit drugs|違法薬物|h
+immanent|形|内在する|inherent|immanent in nature|自然に内在する|p
+immutable|形|不変の|unchangeable|an immutable law|不変の法則|r
+impeccable|形|非の打ちどころのない|flawless|impeccable manners|完璧な礼儀|
+impotent|形|無力な|powerless|politically impotent|政治的に無力な|h
+incineration|名|焼却||waste incineration|ごみの焼却|k
+incompatibility|名|不適合；非互換|conflict|system incompatibility|システムの非互換|t
+incongruous|形|不釣り合いな|inappropriate|look incongruous|場違いに見える|p
+incontrovertible|形|議論の余地のない|indisputable|incontrovertible evidence|動かぬ証拠|h
+increment|名|増加（量）|increase|in small increments|少しずつ|er
+incubator|名|保育器；起業支援施設||a startup incubator|起業支援施設|em
+indignant|形|憤慨した|angry|be indignant at the decision|決定に憤慨する|p
+inductive|形|帰納的な||inductive reasoning|帰納的推論|r
+infinitesimal|形|極微の|tiny|an infinitesimal amount|ごく微量|r
+inflate|動|を膨らませる；をつり上げる|exaggerate|inflate prices|価格をつり上げる|e
+infringement|名|侵害|violation|copyright infringement|著作権侵害|h
+innuendo|名|当てこすり|insinuation|sexual innuendo|性的なほのめかし|p
+inoculation|名|予防接種|vaccination|inoculation against smallpox|天然痘の予防接種|m
+instantaneous|形|即時の|immediate|instantaneous communication|瞬時の通信|t
+insufficiency|名|不足；機能不全|deficiency|heart insufficiency|心不全|m
+interim|形名|暫定の；合間|temporary|an interim government|暫定政府|h
+interlocutor|名|対話の相手||a trusted interlocutor|信頼できる対話相手|p
+intermediary|名|仲介者|mediator|act as an intermediary|仲介役を務める|e
+interstellar|形|恒星間の||interstellar space|恒星間空間|r
+intolerance|名|不寛容；（食物の）不耐症|bigotry|religious intolerance|宗教的不寛容|sm
+intravenous|形|静脈内の||an intravenous drip|点滴|m
+introspective|形|内省的な|reflective|an introspective person|内省的な人|p
+isomer|名|異性体||a chemical isomer|化学異性体|r
+iteration|名|反復；（改良）版|repetition|the latest iteration|最新版|t
+jeopardy|名|危険|danger|put it in jeopardy|それを危険にさらす|h
+judicious|形|賢明な；思慮深い|prudent|judicious use of water|賢明な水の使用|h
+juxtapose|動|を並べて対比する||juxtapose two images|2つの像を並べて対比する|p
+ledger|名|元帳；台帳||a digital ledger|電子台帳|e
+leukemia|名|白血病||childhood leukemia|小児白血病|m
+lexicon|名|語彙；辞書|vocabulary|the English lexicon|英語の語彙|p
+libertarian|名形|自由至上主義者（の）||a libertarian view|自由至上主義の見方|h
+liquidity|名|流動性||a liquidity crisis|流動性危機|e
+lithium|名|リチウム||a lithium battery|リチウム電池|r
+litigate|動|訴訟を起こす|sue|litigate a claim|訴訟で争う|h
+locomotion|名|移動（運動）|movement|animal locomotion|動物の移動運動|m
+logistical|形|物流の；段取り上の||logistical problems|段取り上の問題|e
+lynch|動|（私刑で）を殺す||be lynched by a mob|暴徒に私刑で殺される|h
+magnetism|名|磁気；魅力||the earth's magnetism|地磁気|r
+malady|名|病気；弊害|ailment|a social malady|社会の病|m
+malice|名|悪意|spite|out of malice|悪意から|h
+malign|動形|を中傷する；有害な|slander|a much maligned group|散々中傷される集団|h
+maritime|形|海事の；海の|nautical|maritime trade|海上貿易|he
+mechanistic|形|機械論的な||a mechanistic view|機械論的な見方|rp
+megalopolis|名|巨大都市（帯）||a sprawling megalopolis|広がる巨大都市帯|s
+meritocracy|名|能力主義（社会）||a true meritocracy|真の能力主義社会|es
+methane|名|メタン||methane emissions|メタン排出|kr
+metropolis|名|大都市|city|a modern metropolis|近代的な大都市|s
+microbiology|名|微生物学||a microbiology lab|微生物学研究室|m
+microcosm|名|縮図|miniature|a microcosm of society|社会の縮図|s
+minuscule|形|ごく小さい|tiny|a minuscule fraction|ごくわずかな割合|
+misapprehension|名|誤解|misunderstanding|under a misapprehension|誤解して|p
+misdemeanor|名|軽犯罪|minor offense|be charged with a misdemeanor|軽犯罪で起訴される|h
+misnomer|名|誤った呼び名||a complete misnomer|まったくの誤称|p
+mnemonic|名形|記憶術；記憶を助ける||a mnemonic device|記憶の助け|p
+modulation|名|調節；変調|adjustment|frequency modulation|周波数変調|r
+monogamy|名|一夫一婦制||practice monogamy|一夫一婦制をとる|s
+morbid|形|病的な|unhealthy|a morbid curiosity|病的な好奇心|m
+mutate|動|突然変異する|change|The virus mutated.|ウイルスが変異した。|m
+mythology|名|神話（体系）|myths|Greek mythology|ギリシャ神話|p
+neurotic|形|神経質な|anxious|neurotic behavior|神経症的な行動|mp
+nihilism|名|虚無主義||moral nihilism|道徳的虚無主義|p
+normative|形|規範的な|prescriptive|a normative theory|規範理論|hp
+numeracy|名|計算能力||literacy and numeracy|読み書き計算の力|r
+nutritionist|名|栄養士||consult a nutritionist|栄養士に相談する|m
+obliterate|動|を完全に消し去る|erase|obliterate a town|町を消し去る|h
+obscene|形|わいせつな；法外な|indecent|obscene profits|法外な利益|h
+obsolescence|名|陳腐化||planned obsolescence|計画的陳腐化|et
+obviate|動|（必要）をなくす|eliminate|obviate the need for|～の必要をなくす|
+omission|名|省略；脱落|exclusion|errors and omissions|誤りと脱落|
+omnipresent|形|至る所にある|ubiquitous|omnipresent surveillance|至る所にある監視|t
+onerous|形|負担の重い|burdensome|an onerous duty|重い義務|h
+opaque|形|不透明な|cloudy|an opaque process|不透明な手続き|re
+oscillate|動|揺れ動く|fluctuate|oscillate between two extremes|両極端の間を揺れ動く|r
+ostensibly|副|表向きは|apparently|ostensibly for safety|表向きは安全のため|h
+oust|動|を追放する|expel|oust the president|大統領を追放する|h

@@ -1,0 +1,20 @@
+const {chromium,devices}=require('playwright');(async()=>{const b=await chromium.launch();const er=[];
+const c=await b.newContext({...devices['iPhone 13']});const p=await c.newPage();p.on('pageerror',e=>er.push(e.message));
+await p.goto('http://localhost:8123/');await p.waitForSelector('#fgo');await p.waitForTimeout(500);await p.screenshot({path:'/tmp/1.png'});
+await p.click('#fgo');await p.waitForTimeout(200);await p.screenshot({path:'/tmp/2.png'});
+const fit=()=>p.evaluate(()=>{const s=document.querySelector('#stage');return[s.scrollHeight,s.clientHeight]});
+console.log('home',await p.evaluate(()=>{const s=document.querySelector('#v-home');return[s.scrollHeight,s.clientHeight]}));
+await p.click('#goMain');await p.waitForSelector('.ch:not(.hid)');await p.waitForTimeout(200);await p.screenshot({path:'/tmp/3.png'});console.log('fit',await fit());
+await p.click('#acts .idk');await p.waitForTimeout(100);await p.screenshot({path:'/tmp/4.png'});await p.click('.hdw .word');await p.waitForTimeout(100);console.log('tap-next',await p.textContent('#pn'));
+const ans=async good=>{await p.waitForSelector('.ch:not(.hid)');if(good){await p.evaluate(()=>{const w=document.querySelector('#stage .word').textContent;return fetch('words.json').then(r=>r.json()).then(W=>{const id=W.find(x=>x.w===w).id;document.querySelector(`.ch [data-c="${id}"]`).click()})});await p.waitForTimeout(600)}else{await p.click('#acts .idk');await p.click('#acts .pri')}};
+const st=()=>p.evaluate(()=>document.querySelector('.res')?'res':document.querySelector('#cd')?'card':'q');
+let i=0;while(await st()==='q')await ans(i++%6);await p.screenshot({path:'/tmp/5.png'});await p.click('#acts .pri');await p.click('#cd');await p.waitForTimeout(100);await p.screenshot({path:'/tmp/6.png'});
+while(await st()==='card'){if(await p.$('#acts .yes'))await p.click('#acts .yes');else await p.click('#cd')}
+while(await st()==='q')await ans(true);console.log(await p.textContent('.res h3'));await p.click('#acts button');await p.waitForTimeout(200);console.log(await p.textContent('#goMain'));await p.screenshot({path:'/tmp/7.png'});
+for(const m of['map','list','set']){await p.click(`[data-v=${m}]`);await p.waitForTimeout(150);await p.screenshot({path:`/tmp/8${m}.png`})}
+await p.click('#fac2');await p.click('[data-fc="0"]');await p.click('[data-fc="9"]');await p.click('[data-fc="1"]');await p.click('#fgo');await p.click('[data-v=home]');console.log(await p.textContent('#fac'),await p.textContent('#days'),await p.textContent('#hk'));
+for(const m of['syn','typ','ej','fl']){await p.click(`[data-m=${m}]`);await p.click('[data-rg=sel][data-val=\'"all"\']');await p.click('[data-start]');await p.waitForTimeout(200);if(m==='typ')await p.screenshot({path:'/tmp/9.png'});await p.click('#x')}
+await p.click('[data-v=list]');await p.fill('#q','refute');await p.waitForTimeout(100);await p.click('#list .li');await p.waitForTimeout(200);await p.screenshot({path:'/tmp/10.png'});console.log('w',await p.evaluate(()=>document.documentElement.scrollWidth));
+await p.clock.install({time:new Date(Date.now()+86400000)});await p.reload();await p.waitForTimeout(500);console.log('rev',await p.textContent('#goMain'),await p.textContent('#fac'));
+for(const[n,vw,vh,cs]of[['a',320,568,'dark'],['b',375,667,'light'],['c',430,932,'dark']]){const c2=await b.newContext({viewport:{width:vw,height:vh},colorScheme:cs,hasTouch:true});const q=await c2.newPage();q.on('pageerror',e=>er.push(e.message));await q.goto('http://localhost:8123/');await q.click('#fgo');await q.waitForTimeout(200);await q.screenshot({path:`/tmp/s${n}1.png`});const h=await q.evaluate(()=>{const s=document.querySelector('#v-home');return[s.scrollHeight,s.clientHeight]});await q.click('#goMain');await q.waitForSelector('.ch:not(.hid)');await q.waitForTimeout(100);await q.screenshot({path:`/tmp/s${n}2.png`});console.log(vw,h,await q.evaluate(()=>{const s=document.querySelector('#stage');return[s.scrollHeight,s.clientHeight]}))}
+console.log('errors',er);await b.close()})()
