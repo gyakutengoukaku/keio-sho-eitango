@@ -71,38 +71,28 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card)
 .fs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.fs button{background:var(--soft);border-radius:16px;text-align:left;font:600 18px/1.3 var(--mi);padding:7px 12px}.fs small{display:block;font:400 14px/1.3 var(--ja);color:var(--sub)}.fs [aria-pressed=true]{background:var(--nv);color:#fff;box-shadow:inset 0 0 0 2px light-dark(#001e62,#f1c400)}.fs [aria-pressed=true] small{color:#fff}
 .err{background:var(--ngb);padding:14px;border-radius:12px;margin:14px}
 #typ{font:600 24px var(--en);text-align:center;letter-spacing:.04em;margin-top:10px}
-/* 起動の演出: 曜日の漢字にちなんだ7種類(月火水木金土日)。上に学部と入試までの日数、下に曜日の絵 → 絵が動いて銀杏並木が現れる。動かすのは位置・回転・拡大・透明度だけ(スマホで滑らか) */
-#op{position:absolute;inset:0;z-index:60;color:#fff;overflow:hidden;cursor:pointer;perspective:900px;--so:cubic-bezier(.16,1,.3,1)}
-#op .dr{position:absolute;top:0;bottom:0;width:50.2%;background:linear-gradient(#000d2c,#001a55 46%,#000f35);backface-visibility:hidden}#op .l{left:0;transform-origin:0 50%}#op .r{right:0;transform-origin:100% 50%}
-#op .dr::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#ffffff00 0 26px,#ffffff0d 26px 27px,#00061c66 27px 29px)}#op .dr::after{content:"";position:absolute;top:0;bottom:0;width:46%;opacity:.0;background:linear-gradient(90deg,#f1b82f00,#f1b82f6b);animation:og 1s .55s ease-out both}#op .l::after{right:0}#op .r::after{left:0;transform:scaleX(-1)}
-#op .sm{position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:linear-gradient(#ffd84a00,#ffe9b0 30%,#fff6d8 50%,#ffe9b0 70%,#ffd84a00);animation:os .95s .4s cubic-bezier(.6,0,.2,1) both}
-#op .tx{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding-top:min(25vh,190px);text-align:center;z-index:5}#op .tx>*{position:relative}
-#op .tx::before{content:"";position:absolute;left:50%;top:calc(min(25vh,190px) - 40px);width:340px;height:330px;margin-left:-170px}#op.k5 .tx::before{background:radial-gradient(closest-side,#001a55 55%,#001a5500)}
-#op h2{font:600 24px/1.4 var(--mi);letter-spacing:.06em;animation:oc .7s .05s var(--so) both}#op p{font-size:16px;letter-spacing:.1em;color:#cfd8f0;margin-top:6px;animation:oc .7s .15s var(--so) both}
-#op b{display:block;font:600 min(148px,20vh)/.92 var(--ga);color:var(--gd);margin-top:min(30px,3.6vh);font-variant-numeric:tabular-nums;position:relative;animation:on .9s .1s var(--so) both}#op b i{position:absolute;left:100%;bottom:.55em;margin-left:8px;font:600 22px/1 var(--mi);color:#fff}#op b.t{font:600 40px/1.4 var(--mi);margin-top:44px;color:#fff}#op small{font:600 18px/1.4 var(--mi);letter-spacing:.1em;margin-top:14px;animation:oc .7s .25s var(--so) both}
-#op.out{pointer-events:none}#op.out .tx{animation:oq .24s ease-in forwards}#op.out .sm{animation:ob .34s ease-out forwards}#op.out .l{animation:odl 1.2s .06s cubic-bezier(.5,0,.15,1) forwards}#op.out .r{animation:odr 1.2s .06s cubic-bezier(.5,0,.15,1) forwards}#op.out .dr::after{animation:none;opacity:1}
-@keyframes og{to{opacity:1}}@keyframes os{from{opacity:0;transform:scaleY(0)}}@keyframes oc{from{opacity:0;transform:translateY(12px)}}@keyframes on{from{opacity:0;transform:scale(1.14)}}
-@keyframes oq{to{opacity:0;transform:scale(1.05)}}@keyframes ob{to{opacity:0;transform:scaleX(26)}}@keyframes odl{to{transform:rotateY(-96deg)}}@keyframes odr{to{transform:rotateY(96deg)}}
-#op .bg,#op .lit{position:absolute;inset:0}#op .bg{background:linear-gradient(#000d2c,#001a55 60%,#0a2a78)}#op.out .bg{animation:o0 .7s .2s ease-in-out forwards}@keyframes o0{to{opacity:0}}@keyframes o1{from{opacity:0}}
-#op .c{position:absolute;left:50%;top:75%}#op.out :is(.c,.w,.h){animation-delay:0s}
-/* 月 */#op .mo{width:150px;height:150px;margin:-75px;border-radius:50%;background:radial-gradient(circle at 38% 34%,#fffdf0,#f6e7b4 62%,#e2c77a);box-shadow:0 0 60px 14px #ffe9b03d;overflow:hidden;animation:m1 1.5s var(--so) both}#op .mo i{position:absolute;border-radius:50%;background:radial-gradient(closest-side,#b8954a55,#b8954a00)}#op .mo u{position:absolute;inset:-4px;border-radius:50%;background:#04174c;animation:m2 1.35s .1s cubic-bezier(.45,0,.2,1) both}
-@keyframes m1{from{transform:translateY(70px)}}@keyframes m2{to{transform:translate(-108%,-14%)}}#op.k1.out .mo{animation:m3 1s cubic-bezier(.6,0,.3,1) forwards}@keyframes m3{55%{opacity:1}to{transform:scale(11);opacity:0}}#op.k1.out .bg{animation-delay:.42s;animation-duration:.25s}
-/* 火 */#op.k2 .bg{background:linear-gradient(#00091f,#0a1238 55%,#3a1420 88%,#5a1b18)}#op .em{position:absolute;bottom:-12px;border-radius:50%;background:#ffb02e;box-shadow:0 0 10px 3px #ff7a1a88;animation:f1 linear infinite}@keyframes f1{from{transform:translate(0,0) scale(1)}60%{opacity:1}to{transform:translate(var(--x),-62vh) scale(.2);opacity:0}}
-#op.k2 .pn,#op.k3 .pn{position:absolute;inset:0;animation:none}#op.k2 .pn svg{position:absolute;left:0;top:calc(100% - 1px);width:100%;height:150px}#op.k2 .hb{animation:f2 1.1s ease-in-out infinite alternate;transform-origin:50% 100%;opacity:.8;position:absolute;left:-20%;right:-20%;bottom:0;height:34vh;background:radial-gradient(50% 100% at 50% 100%,#ff8a1f80,#e0431f40 50%,#e0431f00)}@keyframes f2{from{transform:scale(1,.86)}to{transform:scale(1.06,1.08)}}
-#op.k2.out .pn{animation:f3 1.15s cubic-bezier(.55,0,.35,1) forwards}#op.k2.out .hb{animation:o0 .22s forwards}#op.k2.out .bg,#op.k3.out .bg{animation:none}@keyframes f3{to{transform:translateY(calc(-100% - 160px))}}
-/* 水 */#op.k3 .bg{background:linear-gradient(#000f33,#00256b 68%,#0b4a9c 68.2%,#052a6a)}#op .dp{width:12px;height:18px;margin:-18px -6px;background:linear-gradient(#cfe6ff,#fff);border-radius:50% 50% 50% 50%/70% 70% 34% 34%;animation:w1 .5s .12s cubic-bezier(.6,0,.9,.5) both}@keyframes w1{from{transform:translateY(-15vh) scale(.7,1.2);opacity:0}30%{opacity:1}98%{opacity:1}to{opacity:0}}
-#op .rg{width:320px;height:84px;margin:-42px -160px;border:2px solid #dcebff;border-radius:50%;animation:w2 1.5s calc(.6s + var(--i)*.2s) cubic-bezier(.15,.6,.4,1) both}@keyframes w2{from{transform:scale(.02);opacity:0}8%{opacity:1}to{transform:scale(1.25);opacity:0}}#op.k3 .pn svg{position:absolute;left:-60%;bottom:calc(100% - 1px);width:220%;height:34px}
-#op.k3.out .p2{animation:w3 1.2s cubic-bezier(.5,0,.25,1) forwards}#op.k3.out .p1{animation:w3 1.2s .07s cubic-bezier(.5,0,.25,1) forwards}@keyframes w3{to{transform:translate(0,calc(100% + 80px))}}#op.k3.out :is(.rg,.dp){animation:o0 .15s forwards}
-/* 木 */#op .lf{width:150px;height:138px;margin:-69px -75px;overflow:visible;animation:t1 1.4s var(--so) both}#op .lf path{fill:none;stroke:#ffd84a;stroke-width:.7;stroke-linecap:round;stroke-dasharray:1;animation:t2 .85s cubic-bezier(.5,0,.2,1) both}#op .lf .f{fill:#f1c400;stroke:none;animation:o1 .5s .55s ease-out both}#op .lf .v{stroke:#d39f00;stroke-width:.32;animation:t2 .5s .7s ease-out both}@keyframes t1{from{transform:translateY(-30px) rotate(-22deg)}}@keyframes t2{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
-#op.k4.out .lf{animation:t3 .95s cubic-bezier(.6,0,.4,1) forwards}#op.k4.out .lf *{animation:none}@keyframes t3{50%{opacity:1}to{transform:translateY(-22vh) scale(9) rotate(24deg);opacity:0}}#op.k4.out .bg{animation-delay:.3s;animation-duration:.45s}
-/* 土 */#op.k6 .bg{background:linear-gradient(#000d2c,#0b2a78 48%,#8a6a7a 72%,#ffcf86 86%)}#op .h{position:absolute;left:-4%;width:108%;height:34vh;bottom:-2vh;animation:g1 1.3s calc(var(--i)*.09s) var(--so) both}@keyframes g1{from{transform:translateY(60%)}}#op.k6.out .h{animation:g2 1s calc((3 - var(--i))*.09s) cubic-bezier(.6,0,.4,1) forwards}@keyframes g2{to{transform:translateY(125%)}}#op.k6.out .bg{animation-delay:.42s;animation-duration:.6s}
-/* 日 */#op .hf{position:absolute;left:0;right:0;overflow:hidden}#op .up{top:0;height:75.1%;background:linear-gradient(#000d2c,#0b2f86 58%,#c98a5a 90%,#ffd98f)}#op .dn{top:75%;bottom:0;background:linear-gradient(#0d2f7c,#000f35)}#op .dn{border-top:1px solid #ffe9b0}#op .dn i{position:absolute;left:50%;height:2px;border-radius:2px;background:#ffdf9a;animation:s5 .9s calc(.35s + var(--i)*.06s) var(--so) both}@keyframes s5{from{transform:scaleX(0);opacity:0}}
-#op .sn{position:absolute;left:50%;top:100%;width:170px;height:170px;margin:-85px;border-radius:50%;background:radial-gradient(#fff8dd 40%,#ffe08a);box-shadow:0 0 70px 26px #ffd98f80;animation:s1 1.35s cubic-bezier(.2,.7,.2,1) both}@keyframes s1{from{transform:translateY(110px)}}#op .ry{position:absolute;left:50%;top:100%;width:900px;height:900px;margin:-450px;background:radial-gradient(closest-side,#ffd98fa0,#ffb86b40 42%,#ffb86b00);animation:s2 1.5s ease-out both}@keyframes s2{from{opacity:0;transform:scale(.5)}}
-#op.k0.out .up{animation:s3 1.1s cubic-bezier(.55,0,.2,1) forwards}#op.k0.out .dn{animation:s4 1.1s cubic-bezier(.55,0,.2,1) forwards}@keyframes s3{to{transform:translateY(-101%)}}@keyframes s4{to{transform:translateY(101%)}}
-.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 70%,#fff3cf,#ffe2a0aa 30%,#ffe2a000 75%);opacity:0;pointer-events:none}.in .hero::after{animation:ofs 1.25s .1s ease-out}@keyframes ofs{from{opacity:1}to{opacity:0}}
-.in #av{animation:oa 1.9s cubic-bezier(.16,1,.3,1) both}@keyframes oa{from{transform:scale(1.34)}}.in :is(.hero .t,.pg,.go,.modes,nav){animation:ou .8s var(--d) cubic-bezier(.16,1,.3,1) both}.in .hero .t{--d:.5s}.in .pg{--d:.56s}.in .go{--d:.62s}.in .modes{--d:.68s}.in nav{--d:.74s}@keyframes ou{from{opacity:0;transform:translateY(26px)}}
-#av{transform-origin:50% 70%}.fl{position:absolute;inset:0;pointer-events:none;overflow:hidden}.fl svg{position:absolute;top:24%;animation:ofl linear both}@keyframes ofl{0%{opacity:0;transform:translate(0,0) rotate(0)}12%{opacity:1}80%{opacity:1}to{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r))}}
-@media(prefers-reduced-motion:reduce){#op,.fl{display:none}.in *{animation:none!important}}
+/* 起動の演出: 3Dで描いた絵(op/<曜日><a暗い|b明るい>.webp)を重ね、暗い絵に光が入り、カメラがゆっくり寄ってホームへ抜ける。
+   文字は左に残り日数、右に縦書きの大学・学部。動かすのは位置・回転・拡大・透明度だけ(スマホで滑らか) */
+#op{position:absolute;inset:0;z-index:60;overflow:hidden;background:#010612;color:#f4ecd8;cursor:pointer;perspective:1100px}
+#op .cam,#op .im,#op .im img{position:absolute;inset:0;width:100%;height:100%}#op .im img{object-fit:cover}#op .cam{transform-origin:50% var(--oy,55%)}
+#op .im,#op .tx{opacity:0}#op.opg .im{animation:pi .5s ease-out both}#op.opg .cam{animation:pc 4.6s cubic-bezier(.25,.5,.6,1) both}@keyframes pi{to{opacity:1}}@keyframes pc{from{transform:var(--c0,scale(1.02))}to{transform:var(--c1,scale(1.12))}}
+#op .b{opacity:0}#op.opg .b{animation:pi 1.25s .3s cubic-bezier(.5,0,.3,1) both}
+#op::after{content:"";position:absolute;inset:0;background:linear-gradient(#010718c9,#01071866 30%,#01071800 52%);pointer-events:none;transition:opacity .5s}#op.out::after{opacity:0}
+#op.k1{--oy:47%}#op.k2{--oy:80%;--c0:scale(1.1) translateY(1.5%);--c1:scale(1.14) translateY(-3%)}#op.k3{--oy:63%}#op.k4{--oy:72%;--c0:scale(1.04) rotate(-1.4deg);--c1:scale(1.13) rotate(1.2deg)}#op.k5{--oy:55%;--c1:scale(1.09)}#op.k6{--oy:70%;--c0:scale(1.08) translateY(3%);--c1:scale(1.1) translateY(-1%)}#op.k0{--oy:54%;--c1:scale(1.16)}
+#op .tx{position:absolute;inset:0;z-index:2}#op.opg .tx{opacity:1}
+#op .dn{position:absolute;left:28px;top:calc(13vh + env(safe-area-inset-top))}#op .dn p{font:400 12px/1.5 -apple-system,system-ui,sans-serif;letter-spacing:.08em;color:#f4ecd8c4}#op .dn b{display:block;font:300 92px/1 SSerifL,var(--ga);letter-spacing:-.03em;margin:8px 0 0 -4px}#op .dn i{font:600 17px/1 var(--mi);margin-left:8px;letter-spacing:0}
+#op .nm{position:absolute;right:28px;top:calc(13vh + env(safe-area-inset-top));writing-mode:vertical-rl;font-feature-settings:normal}#op .nm span{display:block;font:600 13px/1 var(--mi);letter-spacing:.34em;color:#f4ecd8c4;margin-left:14px;padding-top:3px}#op .nm h2{font:600 27px/1 var(--mi);letter-spacing:.2em;font-feature-settings:normal}
+#op.opg .nm{animation:pt 1.1s .15s ease-out both}#op.opg .dn{animation:pt 1.1s .55s ease-out both}@keyframes pt{from{opacity:0}}
+#op .hl{position:absolute;inset:0}#op .hl.l{clip-path:inset(0 49.9% 0 0);transform-origin:0 50%}#op .hl.r{clip-path:inset(0 0 0 49.9%);transform-origin:100% 50%}
+/* 抜ける: 文字が先に消え、カメラが加速して光の中へ */
+#op .tx{transition:opacity .28s}#op.out .tx{opacity:0}#op .go2{position:absolute;inset:0;transform-origin:50% var(--oy,55%)}#op.out .go2{animation:px .95s cubic-bezier(.55,0,.35,1) forwards}@keyframes px{12%{opacity:1}78%{opacity:0}to{transform:scale(1.5);opacity:0}}
+/* ホームの下半分(白い操作面)を先に暗い地面で隠しておき、並木が見えてから下から白を上げる */
+#op .gd{position:absolute;left:0;right:0;top:var(--hh,60%);bottom:0;background:linear-gradient(#1f2032,#0b0e1c);transform-origin:50% 0;opacity:0}#op.out .gd{opacity:1;animation:gd .85s .5s cubic-bezier(.7,0,.15,1) forwards}@keyframes gd{to{transform:scaleY(0)}}
+#op.k2::after{background:linear-gradient(#010718f0,#010718b8 32%,#01071800 58%)}
+#op.out{background:none}#op.k5.out .go2{animation:none}#op.k5 .go2,#op.k5 .cam{transform-style:preserve-3d}#op.k5 .go2{perspective:1100px}#op.k5.out .hl.l{animation:dl 1.15s cubic-bezier(.6,0,.2,1) forwards}#op.k5.out .hl.r{animation:dr 1.15s cubic-bezier(.6,0,.2,1) forwards}@keyframes dl{85%{opacity:1}to{transform:rotateY(82deg);opacity:0}}@keyframes dr{85%{opacity:1}to{transform:rotateY(-82deg);opacity:0}}
+.in #av{animation:oa 2s cubic-bezier(.16,1,.3,1) both}@keyframes oa{from{transform:scale(1.22)}}.in :is(.hero .t,.pg,.go,.modes,nav){animation:ou .9s var(--d) ease-out both}.in .hero .t{--d:.4s}.in :is(.pg,.go,.modes,nav){--d:.55s}@keyframes ou{from{opacity:0}}
+#av{transform-origin:50% 52%;position:absolute;inset:0}#av img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 56%}.hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(#001039e0,#00103980 26%,#00103900 52%)}.hero .t{z-index:2}
+@media(prefers-reduced-motion:reduce){#op{display:none}.in *{animation:none!important}}
 #rot{display:none}@media(orientation:landscape) and (max-height:480px) and (pointer:coarse){#rot{display:grid;place-items:center;position:fixed;inset:0;z-index:50;background:var(--nv);color:#fff;font:600 20px/1.5 var(--mi)}}
 @media(max-height:700px){.ch button{min-height:52px;font-size:18px}.go{min-height:68px}.hero{min-height:170px}}
 @media(max-height:600px){.word,.word.l{font-size:33px}.ch button{min-height:46px;font-size:16px}.ch{gap:6px}.rh h3 b{font-size:58px}#stage{padding-top:4px}.days b{font-size:46px}.hero{min-height:130px}}
@@ -111,9 +101,9 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card)
 IC={'home':'<path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/>','map':'<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>','list':'<path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM9 9h6M9 13h6"/>','set':'<path d="M5 20v-7h3v7zM10.500 20V9h3v11zM16 20V4h3v16z"/>'}
 BODY='''
 <div id="app">
-<div id="op" aria-hidden="true" style="background:#000d2c"></div>
+<div id="op" aria-hidden="true"></div>
 <section class="view on" id="v-home">
-<div class="hero"><svg id="av" preserveAspectRatio="xMidYMax slice" viewBox="0 0 390 420" role="img" aria-label="銀杏並木。覚えた割合だけ木が黄色くなる"></svg>
+<div class="hero"><div id="av" role="img" aria-label="銀杏並木。覚えた割合だけ木が黄色くなる"></div>
 <div class="t"><div><h1>最高水準英単語</h1><button id="fac" aria-label="志望学部を変える">商学部</button></div><div class="days" id="days"></div></div></div>
 <div class="pg"><div><span id="hk"></span><span id="hp"></span></div><div class="bar"><i id="hbar"></i></div></div>
 <div class="dock"><div id="load" class="cnt">単語を読み込んでいます…</div><button class="go" id="goMain" hidden></button><div class="modes" id="modes"></div></div>
@@ -149,8 +139,6 @@ r("let W=[],BY={}","let W=[],L=[],TI=new Map(),BY={}")
 r("const left=()=>Math.round((EXAM-pd(today()))/864e5);","""const facs1=()=>S.fac&&S.fac.length?S.fac:[0];
 const left=()=>{const d=facs1().map(f=>Math.round((new Date(2027,1,FD[f])-pd(today()))/864e5)).sort((a,b)=>a-b);return d.find(x=>x>=0)??d[d.length-1]};
 const lastLeft=()=>Math.max(...facs1().map(f=>Math.round((new Date(2027,1,FD[f])-pd(today()))/864e5)));
-// 設定から、選んだ曜日の演出を見る
-function replay(d){$('#op')?.remove();$('#app').classList.remove('in');go('home');const o=document.createElement('div');o.id='op';$('#app').prepend(o);T0=performance.now();opening(d,true);clearTimeout(OPT);OPT=setTimeout(openUp,1450)}
 function setFac(){const F=facs1();TI=new Map();W.forEach(w=>{const t=Math.min(...F.map(f=>w.t[f]||9));if(t<9)TI.set(w.id,t)});const n=w=>F.reduce((a,f)=>a+w.by[f],0);
   L=W.filter(w=>TI.has(w.id)).sort((a,b)=>TI.get(a.id)-TI.get(b.id)||n(b)-n(a)||b.nx-a.nx||a.id-b.id)}
 const facName=()=>{const F=facs1();return F.length===1?FN[F[0]]:F.length===2?F.map(f=>FAC[f]).join('・')+'学部':`${FAC[F[0]]}ほか${F.length-1}学部`};""")
@@ -259,20 +247,9 @@ r("else if(d.o){S[d.o]=JSON.parse(d.val);saveLocal();sets()}","else if(d.o){S[d.
 # ---- 銀杏の葉(全画面で使う印)と、夕暮れの並木
 i=js.index("// 銀杏並木。");j=js.index("function home()")
 js=js[:i]+"""const leaf=(c='',st='',p)=>`<svg class="leaf ${c}" style="${st}" viewBox="0 0 48 44" aria-hidden="true">${p?`<defs><linearGradient id="${p[0]}" x1="0" y1="1" x2="0" y2="0"><stop offset="${p[1]}" stop-color="#f1c400"/><stop offset="${p[1]}" stop-color="transparent"/></linearGradient></defs>`:''}<path d="M24 32C17 30 7 28 1.500 17C4 8 13 2.500 22 3Q23 5 24 9Q25 5 26 3C35 2.500 44 8 46.500 17C41 28 31 30 24 32z"/>${p?`<path style="fill:url(#${p[0]});stroke:none" d="M24 32C17 30 7 28 1.500 17C4 8 13 2.500 22 3Q23 5 24 9Q25 5 26 3C35 2.500 44 8 46.500 17C41 28 31 30 24 32z"/>`:''}<path d="M24 31Q24 38 28 42"/></svg>`;
-// 銀杏並木。夕日へ向かう道に10本ずつ並び、覚えた割合だけ手前から黄色くなる。遠い木ほど空の色に近づける
-const mix=(a,b,t)=>'#'+[1,3,5].map(i=>Math.round(parseInt(a.substr(i,2),16)*(1-t)+parseInt(b.substr(i,2),16)*t).toString(16).padStart(2,'0')).join('');
-function avenue(q){const T=[],H=296;for(let i=0;i<10;i++){const z=1/(1+(9-i)*.5);for(const s of[-1,1])T.push([195+s*186*z,H+104*z,z,s])}
-  const lit=Math.round(q*T.length+(q>0?.49:0)),on=new Set([...T.keys()].reverse().slice(0,lit));
-  let Q=11;const rq=()=>(Q=Q*16807%2147483647)/2147483647;
-  // 円錐形の葉むら: 高さtでの幅に沿って小さな葉のかたまりを重ね、夕日側ほど明るくする
-  const tree=([x,y,z,s],i)=>{const g=on.has(i),far=Math.max(0,.62-z*1.1),C=(g?['#bd8100','#dfa600','#f1c400','#ffe071']:['#04174c','#0b2568','#163781','#2f54a8']).map(k=>mix(k,g?'#f3c65a':'#7f93cc',far)),w=78*z,h=262*z,by=y-h*.13,n=.5+z*2.4;
-    const wd=t=>w*Math.min(1,(1-t)*1.25+.06)*(t<.12?.7+t*2.5:1);
-    const lay=(k,sz,f,dx,lo)=>{let d='';for(let m=0;m<k*n;m++){const t=lo+(1-lo)*rq()**1.15,a=(rq()*2-1),q=wd(t),R=sz*w*(.75+.5*rq())*(1-t*.45)/(n**.5),X=x+a*q*.86+dx*q,Y=by-t*h*.9;d+=`M${(X-R).toFixed(1)} ${Y.toFixed(1)}a${R.toFixed(1)} ${(R*.8).toFixed(1)} 0 1 0 ${(2*R).toFixed(1)} 0a${R.toFixed(1)} ${(R*.8).toFixed(1)} 0 1 0 ${(-2*R).toFixed(1)} 0`}return `<path d="${d}" fill="${f}"/>`};
-    const pt=[...Array(9)].map((_,k)=>k/8),env=`<path d="M${pt.map(t=>`${(x-wd(t)*.92).toFixed(1)} ${(by-t*h*.93).toFixed(1)}`).concat(pt.reverse().map(t=>`${(x+wd(t)*.92).toFixed(1)} ${(by-t*h*.93).toFixed(1)}`)).join('L')}z" fill="${C[0]}"/>`;
-    return `<path d="M${x-4*z} ${y}L${x-3*z} ${y-h*.4}h${6*z}L${x+5*z} ${y}z" fill="${mix('#000b2e','#5a6fae',far)}"/>`+env+lay(46,.2,C[0],0,0)+lay(44,.17,C[1],-s*.08,.02)+lay(34,.12,C[2],-s*.24,.05)+lay(26,.065,C[3],-s*.4,.08)};
-  const sh=([x,y,z,s])=>`<path d="M${x-5*z} ${y}h${10*z}L${x+s*70*z+34*z} ${y+90*z}H${x+s*70*z-44*z}z" fill="#04164a" opacity=".34"/>`;
-  let R=7;const rnd=()=>(R=R*16807%2147483647)/2147483647,fall=[...Array(Math.round(q*90))].map(()=>{const t=rnd()**.6,y=H+8+t*118,z=.15+t*.85,x=195+(rnd()*2-1)*200*z*1.1;return `<ellipse cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" rx="${(4.6*z).toFixed(1)}" ry="${(1.8*z).toFixed(1)}" fill="${rnd()<.5?'#f1c400':'#ffdd66'}"/>`}).join('');
-  $('#av').innerHTML=`<defs><linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#001e62"/><stop offset=".45" stop-color="#0d3288"/><stop offset=".78" stop-color="#5a7ccb"/><stop offset="1" stop-color="#ffe2a0"/></linearGradient><radialGradient id="su"><stop offset="0" stop-color="#fff6d8"/><stop offset=".25" stop-color="#ffe6a6" stop-opacity=".8"/><stop offset=".6" stop-color="#ffdb8a" stop-opacity=".25"/><stop offset="1" stop-color="#ffdb8a" stop-opacity="0"/></radialGradient><linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6d83bf"/><stop offset=".4" stop-color="#17367f"/><stop offset="1" stop-color="#061c57"/></linearGradient><linearGradient id="pa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0c4"/><stop offset=".35" stop-color="#c9d3ec"/><stop offset="1" stop-color="#8fa3d3"/></linearGradient></defs><path d="M0 0h390v${H}H0z" fill="url(#sk)"/><circle cx="195" cy="${H-14}" r="165" fill="url(#su)"/><path d="M0 ${H}h390v128H0z" fill="url(#gr)"/><path d="M176 ${H}v-17h7v-8l12-9 12 9v8h7v17h-13v-9a6 6 0 0 0-12 0v9z" fill="#2b4590"/><path d="M188 ${H}h14L322 420H68z" fill="url(#pa)"/><path d="M193.500 ${H}h3L221 420h-52z" fill="#fff" opacity=".28"/>`+T.map(sh).join('')+fall+T.map(tree).join('')}
+// 銀杏並木。青い並木の絵に黄葉の絵を重ね、覚えた割合だけ色づかせる(最初から少しだけ色を見せる)
+const PIC=new Map(),pic=n=>{if(!PIC.has(n)){const i=new Image();i.src='op/'+n+'.webp';i.alt='';i.decoding='sync';PIC.set(n,i)}return PIC.get(n)};
+function avenue(q){const b=pic('hb'),g=pic('hg');g.style.opacity=(.45+.55*Math.min(1,q)).toFixed(3);if(!b.isConnected)$('#av').replaceChildren(b,g)}
 """+js[j:]
 r("`${CH[chapOf(c)]}語・${sids(c).length}語・約4分`" if "`${CH[chapOf(c)]}語・" in js else "<small>${CH[chapOf(c)]}語・${sids(c).length}語・約4分</small>","<small>${(x=>x<sids(c).length?`あと${x}語でクリア`:`${CH[chapOf(c)]}語・${x}語`)(sids(c).filter(id=>!(P[id]&&P[id].c>0)).length)}・約4分</small>")
 r("function map(){const c=cur(),n=nst();","function map(){const c=cur(),n=nst();$('#mh').innerHTML=`<b>${[...Array(n).keys()].filter(cleared).length}</b> / ${n}`;")
@@ -289,30 +266,23 @@ r("<h3>${ok} / ${n} 正解</h3>","<h3>正解<b>${ok}<small> / ${n}</small></b></
 r("<h3>あと${r.bad.length}語</h3>","<h3>クリアまで<b>${r.bad.length}<small> 語</small></b></h3>")
 r("$('#q').addEventListener","document.addEventListener('touchstart',()=>{},{passive:true});   // iOSで:active(押した反応)を効かせる\n$('#q').addEventListener")
 # ---- 起動の演出
-r("function setFac()","""let OPT=0,T0=performance.now();
-const LFP='M28 42Q24 38 24 32C17 30 7 28 1.500 17C4 8 13 2.500 22 3Q23 5 24 9Q25 5 26 3C35 2.500 44 8 46.500 17C41 28 31 30 24 32';
-const WV=c=>`<svg viewBox="0 0 440 40" preserveAspectRatio="none"><path d="M0 40V22${[0,1,2,3].map(i=>`q27.500 -30 55 0t55 0`).join('')}V40z" fill="${c}"/><path d="M0 22${[0,1,2,3].map(i=>`q27.500 -30 55 0t55 0`).join('')}" fill="none" stroke="#bcd9ff" stroke-width="1.500" vector-effect="non-scaling-stroke"/></svg>`;
-// 0日 1月 2火 3水 4木 5金 6土
-const SCENE=[()=>'<div class="hf up"><div class="ry"></div><div class="sn"></div></div><div class="hf dn">'+[128,96,140,84,108,60,76,40,50,26].map((w,i)=>`<i style="--i:${i};width:${w}px;margin-left:${-w/2+(i%3-1)*7}px;top:${6+i*9+i*i}px;opacity:${1-i*.08}"></i>`).join('')+'</div>',
-()=>`<div class="bg">${[...Array(26)].map((_,i)=>`<i style="position:absolute;left:${(Math.sin(i*12.9)*4375%1+1)%1*100}%;top:${(Math.sin(i*78.2+1)*4375%1+1)%1*100}%;width:${1+i%3}px;height:${1+i%3}px;border-radius:50%;background:#fff;opacity:${.25+i%4*.15}"></i>`).join('')}</div><div class="c mo"><i style="left:6%;top:10%;width:88px;height:74px"></i><i style="left:38%;top:16%;width:70px;height:46px"></i><i style="left:62%;top:36%;width:44px;height:56px"></i><i style="left:20%;top:44%;width:52px;height:30px"></i><u></u></div>`,
-()=>`<div class="pn"><div class="bg"></div><svg viewBox="0 0 390 150" preserveAspectRatio="none">${(()=>{let e='';for(let i=0;i<=65;i++)e+=`L${i*6} ${(26+13*Math.sin(i*.31)+7*Math.sin(i*.83+1)+4*Math.sin(i*2.3)).toFixed(1)}`;return `<path fill="url(#fg)" d="M0 0${e.replace(/ ([\\d.]+)/g,(m,y)=>' '+(+y+85))}V0z"/><path fill="#5a1b18" d="M0 0${e}V0z"/><path fill="none" stroke="#ff7a1a" stroke-width="7" opacity=".55" d="M${e.slice(1)}"/><path fill="none" stroke="#fff0c0" stroke-width="2" d="M${e.slice(1)}"/>`})()}<defs><linearGradient id="fg" x2="0" y2="1"><stop offset=".2" stop-color="#ffb347"/><stop offset=".42" stop-color="#f0621f" stop-opacity=".5"/><stop offset=".7" stop-color="#e0431f" stop-opacity="0"/></linearGradient></defs></svg><div class="hb"></div>${[...Array(20)].map((_,i)=>`<i class="em" style="left:${(i*53+7)%100}%;width:${3+i%4}px;height:${3+i%4}px;--x:${(i*47%90)-45}px;animation-duration:${1.3+i%5*.32}s;animation-delay:-${i*.27%2}s"></i>`).join('')}</div>`,
-()=>`<div class="pn p1" style="background:#0b4a9c">${WV('#0b4a9c')}</div><div class="pn p2">${WV('#000f33')}<div class="bg"></div>${[0,1,2,3].map(i=>`<div class="c rg" style="--i:${i}"></div>`).join('')}<div class="c dp"></div></div>`,
-()=>`<div class="bg"></div><svg class="c lf" viewBox="0 0 48 44"><path class="f" d="${LFP}z"/><path pathLength="1" d="${LFP}"/>${[[5,16],[10,10],[16,6.5],[21,6],[27,6],[32,6.5],[38,10],[43,16]].map(([x,y])=>`<path class="v" pathLength="1" d="M24 31Q${(24+x)/2} ${(31+y)/2+3} ${x} ${y}"/>`).join('')}</svg>`,
-()=>'<div class="dr l"></div><div class="dr r"></div><div class="sm"></div>',
-()=>`<div class="bg"></div>${[['#5d5a8c','M0 100V44Q60 8 130 34T260 22T400 40V100z'],['#33458a','M0 100V56Q80 24 170 50T330 36T400 52V100z'],['#152f78','M0 100V70Q90 44 200 66T400 58V100z'],['#04174c','M0 100V84Q120 64 230 80T400 76V100z']].map(([c,d],i)=>`<svg class="h" style="--i:${i}" viewBox="0 0 400 100" preserveAspectRatio="none"><path fill="${c}" d="${d}"/></svg>`).join('')}`];
-// 門の前の文字。受験する学部・試験日・残り日数。数字は大きい方から数え下ろして、残り日数で止める
+r("function setFac()","""let OPT=0,OPR=0;
+// 曜日の絵: 0日=朝日の並木 1月=海の満月 2火=火の粉 3水=波紋 4木=銀杏の葉 5金=光の漏れる門 6土=夜明けの山並み
 function opening(day=new Date().getDay(),force){const o=$('#op');if(!force&&(!S.op||matchMedia('(prefers-reduced-motion:reduce)').matches)){o.remove();return}
-  o.className='k'+day;o.innerHTML=SCENE[day]()+'<div class="tx" id="opt"></div>';
+  o.className='k'+day;OPR=0;const im=`<div class="im"><img src="op/${day}a.webp" alt=""><img class="b" src="op/${day}b.webp" alt=""></div>`;
   const l=S.fac&&S.fac.length?left():-1,f=l>=0&&facs1().find(f=>Math.round((new Date(2027,1,FD[f])-pd(today()))/864e5)===l);o.onclick=()=>openUp(true);
-  if(l<0){$('#opt').innerHTML='<b class="t">最高水準英単語</b><small>慶應合格のための単語帳</small>';return}
-  $('#opt').innerHTML=`<h2>慶應義塾大学 ${FN[f]}</h2><p>2027年2月${FD[f]}日の入試${l?'まで':'当日'}</p><b><span>${l}</span><i>日</i></b>`;
-  const b=$('#opt b span'),n=Math.min(45,Math.max(8,l)),t0=T0+120;const st=()=>{if(!b.isConnected)return;const q=Math.min(1,Math.max(0,(performance.now()-t0)/850));b.textContent=l+Math.round(n*(1-q)**3);if(q<1)requestAnimationFrame(st)};st()}
+  o.innerHTML=`<div class="gd"></div><div class="go2"><div class="cam">${day===5?`<div class="hl l">${im}</div><div class="hl r">${im}</div>`:im}</div></div><div class="tx">`+(l<0?'<div class="nm"><span>慶應合格のための単語帳</span><h2>最高水準英単語</h2></div>':`<div class="dn"><p>2027年2月${FD[f]}日<br>入試${l?'まで':'当日'}</p><b>${l}<i>日</i></b></div><div class="nm"><span>慶應義塾大学</span><h2>${FN[f]}</h2></div>`)+'</div>';
+  // 絵が読めてから始める。電波が悪いときは1.2秒で待つのをやめ、文字だけで進む
+  const go=()=>{if(OPR||!o.isConnected)return;OPR=performance.now();o.classList.add('opg');plan()};
+  Promise.allSettled([...o.querySelectorAll('img')].map(i=>i.decode())).then(go);setTimeout(go,1200);pic('hb');pic('hg')}
+// 絵と単語の両方がそろったら、始まりから1.9秒で抜ける
+function plan(){clearTimeout(OPT);if(OPR&&L.length&&$('#op'))OPT=setTimeout(openUp,Math.max(0,1900-performance.now()+OPR))}
 function openUp(now){const o=$('#op');if(!o||o.classList.contains('out')||(!L.length&&!now))return;clearTimeout(OPT);if(now&&!L.length){o.remove();return}
-  o.classList.add('out');const a=$('#app');a.classList.add('in');
-  const f=document.createElement('div');f.className='fl';f.innerHTML=[...Array(9)].map((_,i)=>{const s=12+Math.random()*13;return leaf('g',`left:${5+i*10+Math.random()*6}%;width:${s}px;height:${s*.92}px;--x:${(Math.random()*90-45)|0}px;--y:${(260+Math.random()*170)|0}px;--r:${(Math.random()*560-280)|0}deg;animation-duration:${(2.2+Math.random()*1.5).toFixed(2)}s;animation-delay:${(.25+Math.random()*.7).toFixed(2)}s`)}).join('');$('.hero').append(f);
-  setTimeout(()=>o.remove(),1300);setTimeout(()=>a.classList.remove('in'),2400);setTimeout(()=>f.remove(),4800)}
+  o.style.setProperty('--hh',$('.hero').offsetHeight+'px');o.classList.add('out');const a=$('#app');a.classList.add('in');setTimeout(()=>o.remove(),1380);setTimeout(()=>a.classList.remove('in'),2200)}
+// 設定から、選んだ曜日の演出を見る
+function replay(d){$('#op')?.remove();$('#app').classList.remove('in');go('home');const o=document.createElement('div');o.id='op';$('#app').prepend(o);opening(d,true)}
 function setFac()""")
-r("setFac();go('home');if(!S.fac)facSheet(true);","setFac();go('home');if(!S.fac)facSheet(true);if($('#op')){clearTimeout(OPT);OPT=setTimeout(openUp,Math.max(0,1450-performance.now()+T0))}")
+r("setFac();go('home');if(!S.fac)facSheet(true);","setFac();go('home');if(!S.fac)facSheet(true);plan();")
 r("loadLocal();\nfetch","loadLocal();opening();\nfetch")
 r("+o('voice',",'''+o('op','起動の演出（曜日で変わる）',[[1,'あり'],[0,'なし']])+`<div class="opt"><span>演出を見る</span><div class="chips dy">${[1,2,3,4,5,6,0].map(d=>`<button data-dy="${d}">${'日月火水木金土'[d]}</button>`).join('')}</div></div>`+o('voice',''')
 r("S={tl:3,","S={tl:3,op:1,")
@@ -321,5 +291,5 @@ head=re.sub(r'<meta name="claude:search"[^>]*>','<meta name="claude:search" cont
 head=re.sub(r'<link[^>]*fonts\.g[^>]*>\n?','',head)   # フォントは外から取らず、下で中に埋め込む
 import base64
 b64=lambda n:base64.b64encode(open(f'fonts/{n}.woff2','rb').read()).decode()
-CSS=''.join(f'@font-face{{font-family:{f};font-weight:{w};font-display:block;src:url(data:font/woff2;base64,{b64(n)}) format("woff2")}}\n' for f,w,n in [('SSerifD',600,'ss-d'),('SSerif',400,'ss-r'),('SSerif',600,'ss-b'),('ZenM',600,'zen')])+CSS
+CSS=''.join(f'@font-face{{font-family:{f};font-weight:{w};font-display:block;src:url(data:font/woff2;base64,{b64(n)}) format("woff2")}}\n' for f,w,n in [('SSerifL',300,'ss-l'),('SSerifD',600,'ss-d'),('SSerif',400,'ss-r'),('SSerif',600,'ss-b'),('ZenM',600,'zen')])+CSS
 open('index.html','w',encoding='utf8').write(head+'<style>'+CSS+'</style>\n</head>\n<body>'+BODY+'<script>\n'+js+'</script>\n</body>\n</html>\n')

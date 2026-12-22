@@ -1,0 +1,7 @@
+// 絵が読めないとき・遅いとき・初回・長い学部名でも進むか
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const er=[];const mk=async()=>{const p=await(await b.newContext({viewport:{width:320,height:568}})).newPage();p.on('pageerror',e=>er.push(e.message));return p};
+let p=await mk();await p.goto('http://localhost:8123/');await p.waitForTimeout(1300);await p.screenshot({path:'/tmp/f1.png'});await p.click('#fgo');
+const st=await p.evaluate(()=>{for(const[k,v]of Object.entries(localStorage))if(v.includes('"S"'))return [k,v]});
+for(const [n,mode] of [['読めない','abort'],['遅い','slow']]){const q=await mk();await q.addInitScript(s=>localStorage.setItem(s[0],s[1]),st);await q.route('**/op/*',async r=>{if(mode=='abort')return r.abort();await new Promise(x=>setTimeout(x,4000));r.continue().catch(()=>{})});const t=Date.now();await q.goto('http://localhost:8123/',{waitUntil:'commit'});await q.waitForSelector('#op',{state:'attached'});await q.waitForSelector('#op',{state:'detached'});console.log(n,Date.now()-t);await q.close()}
+for(const f of [3,9,7]){const q=await mk();const v=st[1].replace(/"fac":\[[^\]]*\]/,`"fac":[${f}]`);await q.addInitScript(s=>localStorage.setItem(s[0],s[1]),[st[0],v]);await q.goto('http://localhost:8123/');await q.waitForTimeout(1500);await q.screenshot({path:`/tmp/f${f}.png`});console.log(f,await q.locator('#op h2').textContent().catch(()=>'-'))}
+console.log(st[1].slice(0,160),er);await b.close()})()

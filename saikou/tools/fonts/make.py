@@ -10,5 +10,6 @@ def out(f,chars,name):
 lat=''.join(map(chr,range(32,127)))+'éæðŋɑɔəɛɜɡɪʃʊʌʒʤʧˈˌθ–—’“”・＿'
 for n,w,o in(('ss-d',600,46),('ss-r',400,16),('ss-b',600,18)):
     out(instantiateVariableFont(TTFont(sys.argv[1]),{'wght':w,'opsz':o}),lat,n)
+out(instantiateVariableFont(TTFont(sys.argv[1]),{'wght':300,'opsz':60}),'0123456789','ss-l')   # 起動の演出の大きな数字
 src=open(f'{D}/../index_v1.html',encoding='utf8').read()+open(f'{D}/../ui.py',encoding='utf8').read()
 out(TTFont(sys.argv[2]),''.join(sorted(set(re.findall('[぀-ヿ一-龥々]',src))|set(map(chr,range(32,127)))|set('、。・（）？「」ー'))),'zen')
