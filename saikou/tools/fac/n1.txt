@@ -1,0 +1,370 @@
+syllable|名|音節||a three-syllable word|3音節の語|p
+aging|名形|高齢化；老化（の）||an aging population|高齢化する人口|sm
+bracket|名|（所得などの）階層；かっこ|category|a high income bracket|高所得層|e
+imperative|形名|絶対に必要な；急務|vital|a moral imperative|道徳上の義務|h
+broadly|副|大まかに；広く|generally|broadly speaking|大まかに言えば|
+neuroscientist|名|神経科学者||a cognitive neuroscientist|認知神経科学者|m
+hormone|名|ホルモン||a stress hormone|ストレスホルモン|m
+refute|動|を論破する；に反証する|disprove|refute a claim|主張を論破する|h
+sensor|名|感知器；センサー|detector|a motion sensor|動きを感知するセンサー|t
+nest|名動|巣；巣を作る||build a nest|巣を作る|k
+mechanics|名|力学；仕組み||quantum mechanics|量子力学|r
+specify|動|を明確に述べる；を指定する|stipulate|specify a date|日付を指定する|
+linguist|名|言語学者||a leading linguist|一流の言語学者|p
+lengthy|形|長い；長ったらしい|prolonged|a lengthy process|長い手続き|
+donor|名|寄付者；（臓器などの）提供者|contributor|an organ donor|臓器提供者|m
+molecular|形|分子の||molecular biology|分子生物学|rm
+robotic|形|ロボットの；機械的な|mechanical|robotic surgery|ロボット手術|t
+blindness|名|失明；気づかないこと|sightlessness|color blindness|色覚異常|m
+axle|名|車軸||a wheel and axle|車輪と車軸|r
+cruelty|名|残酷さ；虐待|brutality|cruelty to animals|動物虐待|
+sympathetic|形|同情的な；共感する|compassionate|a sympathetic listener|親身に聞いてくれる人|p
+cascade|名動|連鎖；滝；次々に伝わる|chain|a cascade of effects|連鎖的な影響|k
+evidently|副|どうやら；明らかに|apparently|He was evidently tired.|彼は明らかに疲れていた。|
+microscope|名|顕微鏡||under a microscope|顕微鏡で|r
+neurological|形|神経（学）の||a neurological disorder|神経疾患|m
+resonance|名|共鳴；響き|echo|emotional resonance|感情への響き|r
+ripple|名動|さざ波；波及する|wave|a ripple effect|波及効果|e
+explosive|形名|爆発的な；爆発物|volatile|explosive growth|爆発的な成長|
+quantify|動|を数量で表す|measure|quantify the impact|影響を数量化する|r
+altruism|名|利他主義|selflessness|reciprocal altruism|互恵的利他主義|p
+reservoir|名|貯水池；蓄え|supply|a reservoir of knowledge|知識の蓄え|k
+caregiver|名|介護者；世話をする人|carer|a family caregiver|家族の介護者|m
+glucose|名|ブドウ糖||blood glucose levels|血糖値|m
+diagnostic|形|診断の||a diagnostic test|診断検査|m
+neuroscience|名|神経科学||advances in neuroscience|神経科学の進歩|m
+automation|名|自動化|mechanization|factory automation|工場の自動化|te
+prophecy|名|予言|prediction|a self-fulfilling prophecy|自己成就的予言|p
+receptor|名|受容体；感覚器||a taste receptor|味覚受容体|m
+exceedingly|副|非常に|extremely|exceedingly rare|きわめてまれな|
+implant|動名|を埋め込む；移植片|embed|implant a device|装置を埋め込む|m
+multilingual|形|多言語の||a multilingual society|多言語社会|ps
+unrealistic|形|非現実的な|impractical|unrealistic expectations|非現実的な期待|
+cord|名|ひも；コード|rope|the spinal cord|脊髄|m
+scar|名動|傷あと；に傷を残す|mark|leave a scar|傷あとを残す|m
+vaccinate|動|に予防接種をする|immunize|vaccinate children|子どもに予防接種をする|m
+cardiovascular|形|心臓血管の||cardiovascular disease|心血管疾患|m
+cerebral|形|脳の；知的な|intellectual|the cerebral cortex|大脳皮質|m
+crank|動名|（crank out で）を大量に作る；変わり者||crank out reports|報告書を次々に作る|
+creep|動|忍び寄る；はう|crawl|creep into daily life|日常生活に忍び込む|
+jeopardize|動|を危険にさらす|endanger|jeopardize the deal|取引を危うくする|e
+monoculture|名|単一栽培；単一文化||monoculture farming|単一栽培農業|k
+pharmacist|名|薬剤師|chemist|consult a pharmacist|薬剤師に相談する|m
+stride|名動|大きな一歩；大またで歩く|step|make great strides|大きく前進する|
+taxpayer|名|納税者||taxpayer money|税金|eh
+therapeutic|形|治療の；心をいやす|healing|therapeutic effects|治療効果|m
+academia|名|学問の世界|the academic world|work in academia|学界で働く|
+cacophony|名|不協和音；騒々しさ|discord|a cacophony of voices|騒々しい声|
+falter|動|つまずく；弱まる；口ごもる|waver|The economy faltered.|景気が失速した。|e
+fixation|名|執着；固定|obsession|a fixation on success|成功への執着|p
+gently|副|優しく；穏やかに|softly|gently touch|優しく触れる|
+grin|動名|にっこり笑う|smile|grin from ear to ear|満面の笑みを浮かべる|
+gulf|名|隔たり；湾|divide|a gulf between rich and poor|貧富の隔たり|s
+lethal|形|致命的な|deadly|a lethal dose|致死量|m
+onward|副形|前へ；以降|forward|from 1990 onward|1990年以降|
+proudly|副|誇らしげに||proudly announce|誇らしげに発表する|
+relevance|名|関連性；妥当性|pertinence|have relevance to daily life|日常生活に関連がある|
+socioeconomic|形|社会経済的な||socioeconomic status|社会経済的地位|es
+spike|名動|急増（する）；くぎ|surge|a spike in prices|価格の急騰|e
+stagnate|動|停滞する|stall|Wages have stagnated.|賃金が伸び悩んでいる。|e
+totality|名|全体|entirety|in its totality|全体として|
+transit|名|輸送；通過|transportation|public transit|公共交通機関|s
+humanoid|形名|人間に似た（ロボット）||a humanoid robot|人型ロボット|t
+etiquette|名|礼儀作法|manners|business etiquette|ビジネスマナー|
+optimist|名|楽天家||a born optimist|生まれつきの楽天家|p
+protagonist|名|主人公；中心人物|main character|the novel's protagonist|小説の主人公|p
+embryo|名|胚；胎児||a human embryo|ヒトの胚|m
+metric|名|（測定の）指標|measure|a performance metric|業績指標|er
+sediment|名|堆積物；沈殿物|deposit|river sediment|川の堆積物|k
+perceptual|形|知覚の|sensory|perceptual ability|知覚能力|p
+repress|動|を抑圧する|suppress|repress emotions|感情を抑え込む|p
+repression|名|抑圧|suppression|political repression|政治的抑圧|h
+toddler|名|よちよち歩きの幼児|infant|a two-year-old toddler|2歳の幼児|m
+apparel|名|衣服|clothing|the apparel industry|アパレル産業|e
+contextual|形|文脈上の||contextual clues|文脈上の手がかり|p
+hectare|名|ヘクタール||hectares of forest|何ヘクタールもの森林|k
+parameter|名|限界；変数|limit|set parameters|範囲を決める|r
+rewire|動|の配線を変える；を作り替える||rewire the brain|脳の回路を作り替える|m
+veracity|名|真実性|truthfulness|doubt the veracity of a story|話の真実性を疑う|h
+calculus|名|微積分学；（損得の）計算||political calculus|政治的な計算|r
+electronics|名|電子工学；電子機器||consumer electronics|家電|t
+forage|動|食べ物を探し回る|search|forage for food|食べ物を探し回る|k
+predicament|名|苦境|plight|a financial predicament|財政的苦境|e
+surgical|形|外科の；手術の||a surgical procedure|外科手術|m
+tuberculosis|名|結核||die of tuberculosis|結核で死ぬ|m
+affiliation|名|所属；提携|association|political affiliation|支持政党|h
+backing|名|支援；後ろ盾|support|financial backing|資金援助|e
+destabilize|動|を不安定にする|undermine|destabilize a government|政府を不安定にする|h
+durability|名|耐久性；永続性|toughness|test the durability|耐久性を試す|r
+herb|名|薬草；ハーブ||medicinal herbs|薬草|m
+invert|動|を逆さまにする|reverse|invert the order|順序を逆にする|r
+persuasion|名|説得|convincing|the art of persuasion|説得術|p
+physiology|名|生理学；生理機能||human physiology|人体の生理機能|m
+ravage|動名|を荒廃させる；惨害|devastate|a region ravaged by war|戦争で荒廃した地域|h
+revelation|名|意外な事実；暴露|disclosure|a shocking revelation|衝撃的な新事実|
+revival|名|復活；再流行|resurgence|an economic revival|経済の復興|e
+slum|名|貧民街||urban slums|都市のスラム街|s
+superstitious|形|迷信深い||superstitious beliefs|迷信|p
+susceptibility|名|影響されやすさ；感受性|vulnerability|susceptibility to disease|病気へのかかりやすさ|m
+ambiguity|名|あいまいさ|vagueness|moral ambiguity|道徳的なあいまいさ|p
+brink|名|瀬戸際|verge|on the brink of extinction|絶滅の瀬戸際で|k
+clinician|名|臨床医|physician|an experienced clinician|経験豊富な臨床医|m
+comprehensible|形|理解できる|intelligible|comprehensible input|理解可能な入力|p
+default|名動|初期設定；債務不履行（になる）|nonpayment|default on a loan|借金を返済しない|e
+detritus|名|がれき；残骸|debris|the detritus of war|戦争の残骸|k
+elevation|名|高度；高めること|altitude|at high elevations|標高の高い所で|k
+encapsulate|動|を要約する；を包み込む|epitomize|encapsulate an idea|考えを端的に表す|
+energize|動|に活力を与える|invigorate|energize the team|チームを活気づける|
+expansive|形|広大な；拡張的な|extensive|an expansive view|広大な眺め|
+flimsy|形|薄っぺらな；説得力のない|weak|a flimsy excuse|見え透いた言い訳|
+genome|名|全遺伝情報；ゲノム||the human genome|ヒトゲノム|m
+haul|動名|を引っ張る；を運ぶ|drag|over the long haul|長期的には|
+hygienic|形|衛生的な|sanitary|hygienic conditions|衛生的な環境|m
+liken|動|をたとえる|compare|liken life to a journey|人生を旅にたとえる|
+lucrative|形|もうかる|profitable|a lucrative business|もうかる商売|e
+maneuver|動名|を巧みに操る；策略|tactic|political maneuvering|政治的駆け引き|h
+obsessive|形|強迫的な；取りつかれた|compulsive|obsessive behavior|強迫的な行動|p
+poetic|形|詩的な|lyrical|poetic language|詩的な言葉|p
+preside|動|議長を務める；統括する|officiate|preside over a meeting|会議で議長を務める|h
+puff|名動|ひと吹き；ぷっと吹く||a puff of smoke|ひと吹きの煙|
+radiant|形|光り輝く；晴れやかな|glowing|a radiant smile|輝く笑顔|r
+rehearse|動|をけいこする|practice|rehearse a speech|演説を練習する|
+seamlessly|副|切れ目なく；滑らかに|smoothly|work together seamlessly|滑らかに連携する|t
+verifiable|形|検証できる|provable|verifiable evidence|検証可能な証拠|r
+visibility|名|可視性；認知度|prominence|raise the visibility of women|女性の存在感を高める|
+wherein|副|その中で；そこにおいて||a system wherein all vote|全員が投票する制度|
+secrecy|名|秘密（にすること）|confidentiality|in secrecy|秘密裏に|h
+seismic|形|地震の；重大な|momentous|a seismic shift|激変|k
+affluence|名|豊かさ|wealth|rising affluence|高まる豊かさ|e
+pediatrics|名|小児科||work in pediatrics|小児科で働く|m
+robotics|名|ロボット工学||advances in robotics|ロボット工学の進歩|t
+solidarity|名|連帯|unity|social solidarity|社会的連帯|sh
+hearsay|名|うわさ；伝聞|rumor|based on hearsay|伝聞に基づいた|h
+grassroots|形名|草の根の；一般大衆||a grassroots movement|草の根運動|hs
+acquit|動|を無罪にする|clear|be acquitted of murder|殺人罪で無罪になる|h
+deplete|動|を枯渇させる|exhaust|deplete natural resources|天然資源を枯渇させる|k
+hydroelectric|形|水力発電の||a hydroelectric dam|水力発電ダム|kr
+pharmaceutical|形名|製薬の；医薬品||a pharmaceutical company|製薬会社|me
+cubicle|名|仕切られた小部屋||an office cubicle|職場の仕切られた席|e
+itinerant|形|巡回する；渡り歩く|traveling|an itinerant worker|渡り労働者|
+vibration|名|振動|tremor|sound vibrations|音の振動|r
+ambience|名|雰囲気|atmosphere|a relaxed ambience|くつろいだ雰囲気|
+auditory|形|聴覚の||auditory signals|聴覚信号|m
+biochemical|形|生化学の||a biochemical reaction|生化学反応|mr
+bustle|動名|せわしなく動く；活気||the hustle and bustle|雑踏の喧騒|s
+corpse|名|死体|dead body|discover a corpse|死体を発見する|
+exhaustive|形|徹底的な；網羅的な|thorough|an exhaustive search|徹底的な調査|
+flint|名|火打ち石||flint tools|石器|
+hedge|名動|生け垣；損失を防ぐ|safeguard|hedge against inflation|インフレに備える|e
+marital|形|結婚の|matrimonial|marital status|配偶者の有無|h
+microscopic|形|微小な；顕微鏡の|minute|microscopic organisms|微生物|mr
+partisan|形名|党派的な；熱心な支持者|biased|partisan politics|党派政治|h
+psychiatry|名|精神医学||child psychiatry|児童精神医学|m
+spiritually|副|精神的に||spiritually fulfilled|精神的に満たされた|p
+sync|名動|同期（する）|synchronization|out of sync|ずれている|t
+valve|名|弁；バルブ||a heart valve|心臓弁|m
+vibrate|動|振動する|quiver|vibrate rapidly|速く振動する|r
+akin|形|似ている|similar|akin to magic|魔法に近い|
+amend|動|を修正する；を改正する|revise|amend the constitution|憲法を改正する|h
+avalanche|名|雪崩；殺到|flood|an avalanche of data|大量のデータ|k
+bacterial|形|細菌の||a bacterial infection|細菌感染|m
+celestial|形|天体の；天上の|heavenly|celestial bodies|天体|r
+discrete|形|別々の；離散的な|separate|discrete units|別々の単位|r
+feasibility|名|実現可能性|viability|a feasibility study|実現可能性の調査|e
+feminism|名|男女同権主義||the history of feminism|フェミニズムの歴史|sh
+flounder|動|もがく；まごつく|struggle|flounder in debt|借金でもがく|
+hack|動名|に不正侵入する；こつ|break into|hack into a system|システムに侵入する|t
+induction|名|帰納法；就任；誘発||reason by induction|帰納法で推論する|r
+legislator|名|立法者；議員|lawmaker|state legislators|州議会議員|h
+lever|名|てこ；手段|tool|a policy lever|政策手段|re
+loudness|名|音の大きさ|volume|measure loudness|音の大きさを測る|r
+mythical|形|神話の；架空の|legendary|a mythical creature|架空の生き物|p
+narcissism|名|自己愛；うぬぼれ|vanity|collective narcissism|集団的な自己愛|p
+nexus|名|つながり；結びつき|link|the nexus of money and power|金と権力の結びつき|h
+nostalgic|形|郷愁を誘う|wistful|nostalgic memories|懐かしい思い出|p
+offense|名|違反；侮辱；攻撃|crime|take offense|腹を立てる|h
+omen|名|前兆|sign|a bad omen|不吉な前兆|p
+overdo|動|をやりすぎる|exaggerate|overdo exercise|運動をしすぎる|
+overt|形|あからさまな；公然の|explicit|overt racism|あからさまな人種差別|s
+postal|形|郵便の||the postal service|郵便事業|
+punctuate|動|にときどき割り込む；に句読点をつける|interrupt|be punctuated by laughter|時々笑い声が入る|p
+ramp|動名|（ramp up で）を増やす；傾斜路||ramp up production|生産を増やす|e
+sanitary|形|衛生の|hygienic|poor sanitary conditions|悪い衛生状態|m
+spawn|動|を生み出す；産卵する|generate|spawn new industries|新産業を生み出す|ek
+specificity|名|特異性；具体性||lack specificity|具体性を欠く|r
+traumatize|動|に心の傷を負わせる||be traumatized by war|戦争で心に傷を負う|m
+absurdity|名|ばかばかしさ；不合理|nonsense|the absurdity of the rule|その規則のばかばかしさ|p
+agile|形|機敏な|nimble|an agile company|機動力のある会社|e
+alchemy|名|錬金術||medieval alchemy|中世の錬金術|r
+antidote|名|解毒剤；対抗策|remedy|an antidote to stress|ストレスの解消法|m
+apiece|副|1つ（1人）につき|each|cost $5 apiece|1つ5ドルする|e
+archipelago|名|群島||the Japanese archipelago|日本列島|k
+attune|動|を適応させる|adapt|be attuned to change|変化に敏感である|
+backfire|動|裏目に出る|boomerang|The plan backfired.|計画は裏目に出た。|
+balk|動|ためらう；尻込みする|hesitate|balk at the price|値段に尻込みする|e
+beneficiary|名|受益者|recipient|the main beneficiary|主な受益者|eh
+bestow|動|を授ける|confer|bestow an honor on him|彼に名誉を授ける|
+buffer|名動|緩衝（材）；を和らげる|cushion|a buffer against stress|ストレスの緩衝材|e
+capricious|形|気まぐれな|fickle|a capricious ruler|気まぐれな支配者|p
+catalog|名動|目録；を目録に載せる|list|catalog the species|種の目録を作る|
+ceremonial|形|儀式の|ritual|a ceremonial role|儀礼的な役割|p
+clan|名|氏族；一族|tribe|a powerful clan|有力な一族|s
+concoct|動|をでっち上げる；を混ぜて作る|devise|concoct a story|話をでっち上げる|
+connote|動|を暗に意味する|imply|The word connotes luxury.|その語はぜいたくさを連想させる。|p
+coronary|形|冠動脈の||coronary disease|冠動脈疾患|m
+cripple|動|に深刻な損害を与える|paralyze|cripple the economy|経済をまひさせる|e
+defer|動|を延期する；（to で）従う|postpone|defer payment|支払いを延期する|e
+delicacy|名|珍味；繊細さ|treat|a local delicacy|地元の珍味|
+delude|動|を惑わす|deceive|delude oneself|自分を欺く|p
+demerit|名|短所|drawback|merits and demerits|長所と短所|
+deplore|動|を嘆く；を強く非難する|condemn|deplore violence|暴力を強く非難する|h
+derail|動|を頓挫させる；を脱線させる|disrupt|derail the talks|交渉を頓挫させる|h
+dire|形|悲惨な；差し迫った|grave|dire consequences|悲惨な結果|
+disclosure|名|開示；暴露|revelation|full disclosure|全面開示|eh
+disenfranchise|動|の選挙権を奪う||disenfranchise minorities|少数派の選挙権を奪う|h
+disinfect|動|を消毒する|sterilize|disinfect the wound|傷口を消毒する|m
+disposition|名|気質；傾向|temperament|a cheerful disposition|明るい気質|p
+dissect|動|を解剖する；を分析する|analyze|dissect a problem|問題を細かく分析する|m
+distill|動|を抽出する；を蒸留する|extract|distill the essence|本質を抽出する|r
+distraught|形|取り乱した|upset|the distraught parents|取り乱した両親|p
+dwarf|動名|を小さく見せる；こびと|overshadow|be dwarfed by rivals|競争相手に比べ小さく見える|
+eccentricity|名|風変わり（な行動）|oddness|tolerate eccentricity|風変わりさを許容する|p
+elongate|動|を長くする|lengthen|elongate the neck|首を長くする|
+epitomize|動|の典型である|exemplify|epitomize success|成功を絵に描いたようである|
+escalation|名|段階的拡大|intensification|an escalation of violence|暴力の激化|h
+ethos|名|気風；精神|spirit|a company's ethos|会社の気風|s
+exemplify|動|のよい例となる|illustrate|exemplify the trend|傾向をよく示す|
+expend|動|を費やす|spend|expend energy|エネルギーを費やす|r
+exponential|形|急激な；指数関数的な|rapid|exponential growth|急激な成長|r
+footnote|名|脚注；ささいなこと||add a footnote|脚注をつける|
+fringe|名形|周辺；非主流の|margin|on the fringes of society|社会の周辺で|s
+glitch|名|（機械の）不具合|malfunction|a technical glitch|技術的な不具合|t
+gravitation|名|引力；引き寄せられること|gravity|the law of gravitation|万有引力の法則|r
+guise|名|見せかけ；装い|pretense|under the guise of reform|改革を装って|h
+guru|名|指導者；権威|expert|a management guru|経営の権威|e
+hasten|動|を早める；急ぐ|accelerate|hasten the decline|衰退を早める|
+hound|名動|猟犬；を追い回す|harass|be hounded by the press|報道陣に追い回される|
+hunch|名|直感；勘|intuition|follow a hunch|勘に従う|p
+hypothesize|動|と仮定する|suppose|hypothesize a link|関連を仮定する|r
+idiomatic|形|慣用的な||an idiomatic expression|慣用表現|p
+illumination|名|照明；解明|lighting|artificial illumination|人工照明|r
+implicate|動|の関与を示す；を巻き込む|incriminate|be implicated in a crime|犯罪への関与が疑われる|h
+inflame|動|をあおる；に炎症を起こさせる|provoke|inflame public opinion|世論をあおる|m
+infuse|動|を吹き込む；を満たす|instill|infuse a team with energy|チームに活力を吹き込む|
+ingrain|動|を深くしみ込ませる||deeply ingrained habits|深く根づいた習慣|p
+innocuous|形|無害な|harmless|a seemingly innocuous remark|一見無害な発言|m
+insecticide|名|殺虫剤|pesticide|spray insecticide|殺虫剤をまく|k
+intrusion|名|侵入；じゃま|invasion|an intrusion on privacy|プライバシーの侵害|h
+invigorate|動|を活気づける|energize|invigorate the economy|経済を活気づける|e
+lexical|形|語彙の||lexical knowledge|語彙の知識|p
+lone|形|ただ一人の；孤独な|solitary|a lone voice|たった一人の声|
+loner|名|孤独を好む人|recluse|a bit of a loner|少し孤独を好む人|p
+majesty|名|威厳；雄大さ|grandeur|the majesty of nature|自然の雄大さ|
+mechanize|動|を機械化する|automate|mechanize agriculture|農業を機械化する|t
+miraculously|副|奇跡的に|amazingly|miraculously survive|奇跡的に助かる|
+mitigation|名|緩和；軽減|alleviation|climate change mitigation|気候変動の緩和|k
+modulate|動|を調節する|adjust|modulate one's voice|声の調子を変える|r
+mystic|名形|神秘主義者；神秘的な||a religious mystic|宗教的神秘家|p
+mystify|動|を当惑させる|baffle|be mystified by the result|結果に当惑する|
+negligence|名|過失；怠慢|carelessness|medical negligence|医療過失|hm
+nomadic|形|遊牧の；放浪の|wandering|a nomadic people|遊牧民|s
+nullify|動|を無効にする|invalidate|nullify a contract|契約を無効にする|h
+oddity|名|奇妙なもの（人）|peculiarity|a historical oddity|歴史上の珍事|
+opportune|形|好都合な；時宜を得た|timely|at an opportune moment|ちょうどよい時に|
+orchestrate|動|を（ひそかに）計画・指揮する|organize|orchestrate a campaign|運動を巧みに指揮する|h
+outrageous|形|とんでもない；法外な|shocking|an outrageous price|法外な値段|e
+outright|形副|完全な；率直に|absolute|an outright ban|全面禁止|h
+perusal|名|熟読；精査|scrutiny|a careful perusal|注意深い精読|
+perverse|形|ひねくれた；誤った|contrary|a perverse incentive|逆効果の誘因|e
+pier|名|桟橋；橋脚|dock|walk along the pier|桟橋を歩く|
+pivot|動名|方針転換する；要|shift|pivot to online sales|オンライン販売に転換する|e
+pneumonia|名|肺炎||die of pneumonia|肺炎で死ぬ|m
+preface|名動|序文；の前置きとする|introduction|the preface to a book|本の序文|
+proclamation|名|宣言；布告|declaration|issue a proclamation|布告を出す|h
+proportional|形|比例した|commensurate|proportional representation|比例代表制|rh
+prospective|形|見込みのある；将来の|potential|prospective customers|見込み客|e
+prowess|名|優れた能力|skill|athletic prowess|優れた運動能力|
+psyche|名|精神；心|mind|the human psyche|人間の心|p
+psychiatric|形|精神医学の||psychiatric treatment|精神科治療|m
+recoil|動|ひるむ；反動ではね返る|flinch|recoil in horror|恐怖でひるむ|p
+refrigeration|名|冷蔵||keep under refrigeration|冷蔵保存する|r
+reliant|形|依存している|dependent|be reliant on imports|輸入に頼っている|e
+rosy|形|楽観的な；バラ色の|optimistic|a rosy future|バラ色の未来|
+saddle|動名|に（重荷を）負わせる；くら|burden|be saddled with debt|借金を背負う|e
+savagery|名|残忍さ；野蛮|brutality|acts of savagery|残忍な行為|
+scribble|動名|を走り書きする|scrawl|scribble a note|メモを走り書きする|
+seep|動|しみ出る|leak|seep into the soil|土にしみ込む|k
+segregation|名|（人種）隔離；分離|separation|racial segregation|人種隔離|hs
+shoplift|動|を万引きする||catch someone shoplifting|万引きの現場を押さえる|e
+singularity|名|特異点；特異性|uniqueness|the technological singularity|技術的特異点|rt
+situate|動|を位置づける；を置く|locate|be situated near the river|川の近くにある|
+snobbish|形|上流気取りの|arrogant|a snobbish attitude|お高くとまった態度|s
+sovereign|形名|主権のある；君主|autonomous|a sovereign state|主権国家|h
+stifle|動|を抑え込む；を窒息させる|suppress|stifle innovation|革新を抑え込む|e
+stink|動名|悪臭を放つ；悪臭|reek|stink of smoke|煙のひどいにおいがする|
+stump|名動|切り株；を困らせる|baffle|a tree stump|木の切り株|k
+subside|動|おさまる；沈下する|abate|The storm subsided.|嵐がおさまった。|k
+subterranean|形|地下の|underground|subterranean water|地下水|k
+subtitle|名|字幕；副題|caption|watch with subtitles|字幕つきで見る|
+supersede|動|に取って代わる|replace|supersede old methods|古い方法に取って代わる|t
+sustenance|名|食物；生計|nourishment|provide sustenance|栄養を与える|m
+temperate|形|温暖な；節度ある|mild|a temperate climate|温帯気候|k
+theatrical|形|演劇の；大げさな|dramatic|a theatrical gesture|芝居がかった身ぶり|p
+therein|副|その中に；その点に||Therein lies the problem.|そこに問題がある。|h
+tilt|動名|を傾ける；傾き|lean|tilt one's head|首をかしげる|
+treatise|名|論文|dissertation|a treatise on ethics|倫理学の論文|p
+tribute|名|賛辞；貢ぎ物|homage|pay tribute to|～に敬意を表する|
+trifle|名|ささいなこと|triviality|quarrel over trifles|ささいなことでけんかする|
+trustworthiness|名|信頼できること|reliability|judge trustworthiness|信頼性を判断する|ep
+ubiquity|名|至る所にあること|prevalence|the ubiquity of smartphones|スマートフォンの普及|t
+undeniably|副|否定しようもなく|unquestionably|undeniably true|疑いなく本当の|
+unduly|副|過度に|excessively|unduly harsh|過度に厳しい|h
+unpalatable|形|受け入れがたい；まずい|unpleasant|an unpalatable truth|受け入れがたい真実|
+veteran|名形|退役軍人；熟練者|expert|a war veteran|退役軍人|h
+vista|名|展望；眺め|prospect|open up new vistas|新たな展望を開く|
+zoology|名|動物学||a zoology professor|動物学の教授|k
+conspiracy|名|陰謀|plot|a conspiracy theory|陰謀論|h
+juror|名|陪審員||persuade the jurors|陪審員を説得する|h
+smallpox|名|天然痘||eradicate smallpox|天然痘を根絶する|m
+extraterrestrial|形名|地球外の；宇宙人|alien|extraterrestrial life|地球外生命|r
+hormonal|形|ホルモンの||hormonal changes|ホルモンの変化|m
+anthropomorphism|名|擬人化|personification|avoid anthropomorphism|擬人化を避ける|p
+analog|形名|アナログの；類似物|counterpart|analog devices|アナログ機器|t
+helix|名|らせん|spiral|the double helix|二重らせん|mr
+monsoon|名|季節風；雨季||the monsoon season|雨季|k
+eugenics|名|優生学||the eugenics movement|優生学運動|mh
+automaton|名|自動機械；機械的に動く人|robot|act like an automaton|機械のように動く|t
+brood|動名|くよくよ考える；ひとかえりのひな|ponder|brood over a mistake|失敗をくよくよ考える|pk
+figurative|形|比喩的な|metaphorical|figurative language|比喩表現|p
+serial|形|連続の；通しの|consecutive|a serial number|通し番号|
+turbine|名|タービン||a wind turbine|風力タービン|r
+adversity|名|逆境|hardship|overcome adversity|逆境を乗り越える|p
+cyclical|形|周期的な|recurring|cyclical unemployment|循環的失業|e
+doodle|動名|落書き（する）|scribble|doodle in class|授業中に落書きする|
+olfactory|形|嗅覚の||olfactory receptors|嗅覚受容体|m
+unicellular|形|単細胞の||unicellular organisms|単細胞生物|m
+airborne|形|空気で運ばれる；空中の||airborne particles|空中の微粒子|mk
+algebra|名|代数||solve algebra problems|代数の問題を解く|r
+barbarian|名形|野蛮人；野蛮な|savage|barbarian invaders|野蛮な侵略者|p
+epidemiologist|名|疫学者||a leading epidemiologist|一流の疫学者|m
+guerrilla|名形|ゲリラ（の）||guerrilla warfare|ゲリラ戦|h
+halve|動|を半分にする||halve the cost|費用を半減させる|e
+helical|形|らせん形の|spiral|a helical structure|らせん構造|r
+pinnacle|名|頂点；絶頂|peak|the pinnacle of success|成功の絶頂|
+rumble|動名|ごろごろ鳴る；とどろき|roar|a rumble of thunder|雷のとどろき|
+verdict|名|評決；判断|judgment|a guilty verdict|有罪の評決|h
+aquifer|名|帯水層||drain an aquifer|帯水層の水を抜く|k
+aristocratic|形|貴族の|noble|an aristocratic family|貴族の家|s
+bogus|形|偽の|fake|a bogus claim|うその主張|h
+cholesterol|名|コレステロール||high cholesterol|高コレステロール|m
+crater|名|噴火口；クレーター||a lunar crater|月のクレーター|r
+determinism|名|決定論||genetic determinism|遺伝子決定論|p
+exasperation|名|いら立ち|frustration|sigh in exasperation|いら立ってため息をつく|p
+heroin|名|ヘロイン||heroin addiction|ヘロイン中毒|m
+homosexual|形名|同性愛の（人）|gay|homosexual couples|同性カップル|s
+impertinent|形|無礼な；生意気な|rude|an impertinent question|無礼な質問|
+narcissistic|形|自己陶酔の|self-absorbed|a narcissistic personality|自己愛的な性格|p
+orchard|名|果樹園||an apple orchard|リンゴ園|k
+permissive|形|寛大な；甘い|lenient|permissive parents|甘い親|s
+syntactic|形|統語的な；文構造の||syntactic structure|統語構造|p
+tweak|動名|を微調整する|adjust|tweak the design|設計を微調整する|t

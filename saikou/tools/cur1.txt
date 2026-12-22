@@ -1,0 +1,226 @@
+norm|名|規範；標準|standard, convention|normal 形, normative 形 規範的な|social norms「社会規範」は社会系長文の核になる語
+inequality|名|不平等；格差|disparity, gap|equal 形, unequal 形|income inequality「所得格差」
+hypothesis|名|仮説|assumption, theory|hypothetical 形 仮定の, hypothesize 動|複数形は hypotheses
+voluntary|形|自発的な；無償の|willing, optional|voluntarily 副, volunteer 名|反 compulsory, mandatory
+coordinate|動|を調整する；を連携させる|organize, harmonize|coordination 名, coordinator 名|
+incompetent|形|無能な|incapable, inept|incompetence 名|反 competent「有能な」
+scarce|形|乏しい|insufficient, rare|scarcity 名 不足, scarcely 副 ほとんど〜ない|scarce resources「希少な資源」は経済学の出発点
+intellect|名|知性|mind, reason|intellectual 形, intelligent 形|intelligence より「論理的に考える力」に重点
+conserve|動|を保護する；を節約する|preserve, save|conservation 名, conservative 形 保守的な|
+hierarchical|形|階層的な|ranked, stratified|hierarchy 名 階層制|反 egalitarian「平等主義の」
+dominant|形|支配的な；優勢な|prevailing, leading|dominate 動, dominance 名|
+seemingly|副|一見したところ|apparently|seeming 形|「実はそうではない」という展開の合図になる
+thereby|副|それによって|thus, by doing so||〜, thereby doing の形で結果を表す
+civic|形|市民の|municipal, public|civil 形, citizen 名|civic duty「市民の義務」
+illusion|名|錯覚；幻想|delusion, misconception|illusory 形|allusion「ほのめかし」と区別
+maximize|動|を最大化する|optimize, boost|maximum 名|反 minimize
+flourish|動|栄える|thrive, prosper|flourishing 形|
+deter|動|を思いとどまらせる|discourage, prevent|deterrent 名 抑止力, deterrence 名|deter A from doing
+manifestation|名|表れ|expression, sign|manifest 動形|
+indifference|名|無関心|apathy, unconcern|indifferent 形|be indifferent to A「Aに無関心だ」。different の反対ではない
+anew|副|新たに；改めて|again, afresh||
+oblige|動|に義務を負わせる|compel, require|obligation 名, obligatory 形|be obliged to do「〜せざるをえない」
+nuance|名|微妙な違い|subtlety, shade|nuanced 形|
+fluctuation|名|変動|variation, instability|fluctuate 動|price fluctuations「価格変動」
+mechanism|名|仕組み|system, process|mechanical 形|
+ultra|形|極端な|extreme||接頭辞 ultra- は「超〜」
+scenario|名|想定される状況；筋書き|situation, case||the worst-case scenario「最悪の事態」
+bias|名|偏見；偏り|prejudice, partiality|biased 形|反 impartiality「公平」
+stance|名|立場|position, attitude||take a stance on A
+inclusion|名|包摂；含めること|incorporation|include 動, inclusive 形|反 exclusion「排除」
+theoretical|形|理論上の|hypothetical, abstract|theory 名, theoretically 副|反 practical, empirical
+whatsoever|副|少しも（〜ない）|at all||no A whatsoever の形で否定を強める
+collectively|副|集団で；まとめて|jointly, together|collective 形|反 individually
+predecessor|名|前任者；前身|forerunner||反 successor「後継者」
+solitary|形|孤独な；単独の|isolated, lone|solitude 名|
+linguistic|形|言語の|verbal|linguistics 名 言語学, linguist 名|
+lag|動|遅れをとる|trail, fall behind||lag behind A。a time lag「時間のずれ」
+intuition|名|直感|instinct, gut feeling|intuitive 形, intuitively 副|反 reasoning「推論」
+rationale|名|論理的根拠|justification, grounds|rational 形|the rationale behind A
+visionary|形|先見の明のある；空想的な|farsighted|vision 名|「先見の明のある人」の名詞用法もある
+divisive|形|対立を生む|controversial, contentious|divide 動, division 名|
+affirm|動|を断言する；を肯定する|assert, confirm|affirmative 形, affirmation 名|反 deny
+correlate|動|相関する|correspond, be linked|correlation 名|相関は因果関係（causation）ではない、が評論の定番
+incline|動|の気持ちを傾けさせる|dispose, predispose|inclination 名, inclined 形|
+conjure|動|を呼び起こす|evoke, summon||conjure up an image「像を思い浮かべさせる」
+monolingual|形|一言語だけを話す|||反 bilingual, multilingual
+alien|形|なじみのない；異質な|foreign, unfamiliar|alienate 動 を疎外する|be alien to A
+civilian|名|民間人|noncombatant|civil 形|反 soldier, military
+bulk|名|大部分；大量|majority|bulky 形 かさばる|the bulk of A「Aの大部分」。in bulk「大量に」
+propaganda|名|政治的宣伝|disinformation|propagate 動 を広める|
+statistical|形|統計の|numerical|statistics 名, statistically 副|
+cognitive|形|認知の|mental|cognition 名|cognitive ability「認知能力」
+median|形|中央値の|||mean「平均値」, mode「最頻値」と区別
+sentiment|名|感情；心情|feeling, opinion|sentimental 形|public sentiment「国民感情」
+threshold|名|境界値；出発点|limit, brink||on the threshold of A「Aの入り口に」
+algorithm|名|計算手順；アルゴリズム|procedure|algorithmic 形|
+inappropriate|形|不適切な|unsuitable, improper|inappropriately 副|反 appropriate
+doctrine|名|教義；基本原則|creed, principle|doctrinal 形|
+aggregate|形|総計の|total, combined|aggregation 名|aggregate demand「総需要」は経済学の基本語
+robust|形|堅調な；頑丈な|strong, sturdy|robustly 副|a robust economy「堅調な経済」。反 fragile
+inability|名|できないこと|incapacity|unable 形|inability to do
+demographic|形|人口統計の|population-related|demography 名|demographic change「人口構成の変化」
+reliability|名|信頼性|dependability|reliable 形, rely 動|
+albeit|接|〜ではあるが|although, though||節ではなく句を続けることが多い（albeit slowly）
+coordination|名|調整；連携|organization, cooperation|coordinate 動|
+inclined|形|〜したい気持ちの；傾向がある|disposed, prone|inclination 名|be inclined to do
+logistics|名|物流；実施の段取り|distribution|logistical 形|
+incomplete|形|不完全な|partial, unfinished|incompletely 副|反 complete
+evolutionary|形|進化の|gradual|evolve 動, evolution 名|revolutionary「革命的な」と区別
+methodology|名|方法論|approach, procedure|method 名|
+injustice|名|不正；不公平|unfairness|unjust 形|反 justice
+inconsistent|形|矛盾した；一貫しない|contradictory|inconsistency 名|be inconsistent with A
+disciplinary|形|懲戒の；学問分野の|punitive|discipline 名動|
+textile|名|織物|fabric, cloth||the textile industry「繊維産業」
+reconciliation|名|和解；調和|settlement, harmony|reconcile 動|
+volatile|形|変動の激しい|unstable, erratic|volatility 名|volatile markets「値動きの激しい市場」
+instability|名|不安定|volatility|unstable 形|反 stability
+tactic|名|戦術|method, maneuver|tactical 形|全体の strategy に対し、個々の手段が tactic
+volcanic|形|火山の|eruptive|volcano 名|
+comprehend|動|を理解する|grasp, understand|comprehension 名, comprehensible 形|comprehensive「包括的な」と区別
+archaeological|形|考古学の||archaeology 名, archaeologist 名|
+staple|名|主食；主要産物|basic, mainstay||形容詞で「主要な」（a staple food）
+commentator|名|解説者|analyst, critic|commentary 名, comment 動|
+imminent|形|差し迫った|impending, approaching|imminently 副|eminent「著名な」と区別
+erase|動|を消す|delete, remove|eraser 名|
+theoretically|副|理論上は|in theory, hypothetically|theoretical 形|反 practically
+fertile|形|肥沃な；豊かな|productive, rich|fertility 名, fertilizer 名 肥料|fertility rate「出生率」。反 barren
+factual|形|事実に基づく|objective, true|fact 名, factually 副|反 fictional
+utmost|形|最大限の|greatest, maximum||of the utmost importance「きわめて重要」
+authoritarian|形|権威主義的な|dictatorial, autocratic|authority 名, authoritarianism 名|authoritative「権威ある」と区別。反 democratic
+dissent|名|異議；反対意見|disagreement, opposition|dissenter 名, dissenting 形|反 consent, assent「同意」
+insecurity|名|不安；不安定|uncertainty, anxiety|insecure 形|food insecurity「食料不安」
+aura|名|独特の雰囲気|atmosphere, air||
+civilized|形|文明化した；礼儀正しい|refined, cultured|civilization 名|反 barbaric
+pivotal|形|きわめて重要な|crucial, central|pivot 名動 軸・方向転換する|play a pivotal role
+corrosion|名|腐食|decay, rust|corrode 動, corrosive 形|erosion「浸食」と区別
+imbalance|名|不均衡|disproportion|balance 名|a trade imbalance「貿易不均衡」
+stabilize|動|を安定させる|steady, settle|stable 形, stability 名|
+imaginative|形|想像力豊かな|creative, inventive|imagine 動|imaginary「架空の」, imaginable「想像できる」と区別
+imperfect|形|不完全な|flawed, defective|imperfection 名|imperfect information「不完全情報」
+implicit|形|暗黙の|implied, unspoken|implicitly 副, imply 動|反 explicit「明示的な」
+insensitive|形|無神経な；鈍感な|thoughtless, callous|insensitivity 名|反 sensitive
+mistakenly|副|誤って|wrongly, erroneously|mistake 名動|
+austerity|名|緊縮財政；質素|frugality, strictness|austere 形 質素な・厳格な|austerity measures「緊縮策」
+diffusion|名|普及；拡散|spread, dissemination|diffuse 動|
+entrepreneurial|形|起業家精神のある|enterprising|entrepreneur 名, entrepreneurship 名|
+skepticism|名|懐疑的な態度|doubt, distrust|skeptical 形, skeptic 名|
+brilliance|名|卓越した才能；輝き|genius, radiance|brilliant 形|
+reborn|形|生まれ変わった|revived, renewed|rebirth 名|
+soften|動|を和らげる|ease, moderate|soft 形|t は発音しない
+impoverished|形|貧困に陥った|destitute, needy|impoverish 動, poverty 名|反 affluent
+millennial|名|ミレニアル世代の人||millennium 名|おおむね1980年代〜90年代半ば生まれ
+simplistic|形|単純化しすぎた|oversimplified|simple 形, simplify 動|simple と違い、つねに批判的な語
+stagnant|形|停滞した|sluggish, static|stagnate 動, stagnation 名|stagnant wages「伸びない賃金」
+woe|名|苦難；悩みの種|misery, trouble|woeful 形, woefully 副|economic woes「経済的苦境」
+cohesion|名|結束|unity, solidarity|cohesive 形|social cohesion「社会的結束」
+evoke|動|を呼び起こす|arouse, elicit|evocative 形|provoke「を挑発する」, invoke「を引き合いに出す」と区別
+emit|動|を放出する|release, discharge|emission 名|
+inconsistency|名|矛盾；一貫性のなさ|contradiction, discrepancy|inconsistent 形|
+millennia|名|数千年|||millennium「千年」の複数形
+allege|動|と（証拠なしに）主張する|claim, assert|allegation 名, allegedly 副 伝えられるところでは|筆者が事実と認めていないことを示す
+deport|動|を国外追放する|expel, banish|deportation 名|
+transnational|形|国境を越えた|multinational, cross-border||
+diversify|動|を多様化する|vary, broaden|diversification 名, diverse 形|
+fable|名|寓話|parable, tale|fabulous 形|
+intensify|動|を強める；激化する|heighten, escalate|intense 形, intensification 名|
+grapple|動|取り組む|wrestle, struggle||grapple with A「Aに懸命に取り組む」
+philanthropist|名|慈善家|benefactor, donor|philanthropy 名, philanthropic 形|
+transcend|動|を超える|surpass, go beyond|transcendent 形|
+revere|動|をあがめる|venerate, admire|reverence 名, reverent 形|反 despise
+paradoxically|副|逆説的だが|ironically|paradox 名, paradoxical 形|文頭に置いて文全体を修飾する
+ilk|名|種類；同類|kind, type||of that ilk「その種の」
+confide|動|を打ち明ける|disclose, reveal|confidence 名, confidential 形 秘密の|confide in A「Aに秘密を打ち明ける」
+argumentative|形|議論好きな；けんか腰の|quarrelsome|argue 動, argument 名|
+thrifty|形|倹約な|frugal, economical|thrift 名|反 wasteful
+bureaucrat|名|官僚|official|bureaucracy 名, bureaucratic 形|
+laborious|形|骨の折れる|arduous, strenuous|labor 名|
+dweller|名|居住者|resident, inhabitant|dwell 動|city dwellers「都市住民」
+recur|動|再発する；繰り返し起こる|reappear, return|recurrence 名, recurrent 形|
+dwindle|動|だんだん減る|shrink, diminish|dwindling 形|反 increase, grow
+raze|動|を完全に取り壊す|demolish, level||raise と同じ発音で、意味はほぼ反対
+inattentive|形|不注意な|careless, distracted|inattention 名|反 attentive
+maximization|名|最大化|optimization|maximize 動|profit maximization「利潤最大化」
+ingeniously|副|巧妙に|cleverly, inventively|ingenious 形, ingenuity 名|ingenuous「無邪気な」と区別
+digitize|動|をデジタル化する|computerize|digital 形|
+multilingualism|名|多言語使用||multilingual 形|
+impoverish|動|を貧しくする|bankrupt, deplete|impoverished 形|反 enrich
+destine|動|を運命づける|fate|destiny 名, destination 名|be destined to do「〜する運命にある」
+dual|形|二重の|double, twofold|duality 名|
+spectrum|名|範囲；連続体|range, gamut||a broad spectrum of A「幅広いA」
+warrant|動|を正当化する；に値する|justify, merit|warranty 名 保証|名詞は「令状」
+imperial|形|帝国の|colonial|empire 名, imperialism 名|imperative「必須の」と区別
+solely|副|もっぱら；〜だけで|only, exclusively|sole 形|
+census|名|国勢調査|||consensus「合意」と区別
+commentary|名|論評；解説|analysis, critique|comment 動|
+congressional|形|議会の|legislative|Congress 名|
+metropolitan|形|大都市の|urban|metropolis 名|
+marvel|動|驚嘆する|wonder, be amazed|marvelous 形|marvel at A
+vertical|形|垂直の|upright, perpendicular|vertically 副|反 horizontal
+feminist|名|男女平等主義者||feminism 名|
+linear|形|直線的な|straight|line 名|反 nonlinear, cyclical
+facial|形|顔の||face 名|
+provincial|形|地方の；視野の狭い|regional, narrow-minded|province 名|反 cosmopolitan
+administrator|名|管理者|manager, executive|administer 動, administration 名|
+momentum|名|勢い|impetus, drive||gain momentum「勢いを増す」
+quantum|形|量子の|||a quantum leap「飛躍的な進歩」
+realm|名|領域|domain, sphere||in the realm of A
+orientation|名|方向性；志向|direction, inclination|orient 動, oriented 形|
+peninsula|名|半島||peninsular 形|
+aesthetic|形|美的な；美学の|artistic|aesthetics 名 美学, aesthetically 副|
+ego|名|自尊心；自我|self-esteem|egoism 名, egocentric 形|
+subscribe|動|定期購読する；賛同する|sign up|subscription 名, subscriber 名|subscribe to a view「見解に賛同する」が狙われる
+timber|名|木材|lumber, wood||
+magnitude|名|大きさ；重大さ|scale, extent||
+asylum|名|亡命；保護|refuge, sanctuary||seek asylum「亡命を求める」
+cluster|名|集団；かたまり|group, bunch||an industrial cluster「産業集積」
+referendum|名|国民投票|plebiscite, vote||
+polar|形|極地の；正反対の|opposite|pole 名, polarize 動 を二極化する|
+amid|前|〜のさなかに|in the midst of||
+synthetic|形|合成の；人工の|artificial, man-made|synthesis 名, synthesize 動|反 natural
+subsidiary|名|子会社|affiliate, branch||反 parent company「親会社」。subsidy「補助金」と区別
+coordinator|名|調整役|organizer|coordinate 動|
+feminine|形|女性的な|womanly|femininity 名|反 masculine
+advocacy|名|擁護；提唱|support, promotion|advocate 動名|
+brigade|名|旅団；隊|unit, squad||a fire brigade「消防隊」
+clarity|名|明快さ|lucidity, precision|clear 形, clarify 動|反 ambiguity「あいまいさ」
+heir|名|相続人；後継者|successor, inheritor|heiress 名|h は発音しない。inherit「を相続する」と同語源
+renaissance|名|復興|revival, rebirth||the Renaissance「文芸復興」
+sovereignty|名|主権|autonomy, independence|sovereign 形名|
+arbitrary|形|恣意的な|random, capricious|arbitrarily 副|言語学では記号の「恣意性」の意味で使う
+niche|名|すき間市場；適所|gap in the market||a niche market
+decree|名|法令；布告|order, edict||動詞で「を布告する」
+stimulus|名|刺激（策）|incentive, spur|stimulate 動, stimulation 名|複数形は stimuli。a stimulus package「景気刺激策」
+inferior|形|劣った|lower, substandard|inferiority 名|than ではなく inferior to A
+predominantly|副|主に|mainly, chiefly|predominant 形, predominate 動|
+foremost|形|第一の；最も重要な|leading, principal||first and foremost「何よりもまず」
+hierarchy|名|階層制；序列|ranking, pecking order|hierarchical 形|
+prevalent|形|広く行き渡った|widespread, common|prevail 動, prevalence 名|反 rare
+render|動|を（ある状態に）する|make, turn||render A useless「Aを役立たなくする」。make と同じ第5文型
+sociology|名|社会学||sociological 形, sociologist 名|
+ideological|形|イデオロギーの|doctrinal|ideology 名|
+scripture|名|聖典|holy writ||
+simplicity|名|単純さ；質素|plainness, ease|simple 形, simplify 動|反 complexity
+neural|形|神経の||neuron 名, neuroscience 名|
+phenomenal|形|驚異的な|extraordinary, remarkable|phenomenon 名|
+twitch|動|ぴくぴく動く|jerk, quiver||
+cue|名|合図；手がかり|signal, hint||take one's cue from A「Aを手本にする」
+eligibility|名|資格があること|qualification|eligible 形|eligible for A「Aの資格がある」
+migrant|名|移住者|settler|migrate 動, migration 名|
+splendid|形|すばらしい|magnificent, superb|splendor 名|
+whereby|副|それによって〜する|by which||a system whereby S V「それによってSがVする制度」
+analytical|形|分析的な|systematic, logical|analyze 動, analysis 名|
+asthma|名|ぜんそく|||th は発音しない
+eventual|形|最終的な|ultimate, final|eventually 副|
+quantitative|形|量的な|numerical|quantity 名|反 qualitative「質的な」
+awakening|名|目覚め；自覚|realization|awaken 動|a rude awakening「手痛い現実認識」
+insecure|形|自信がない；不安定な|anxious, unsafe|insecurity 名|反 secure
+tract|名|広い土地；（体の）管|expanse, area||trait「特性」と区別
+prairie|名|大草原|grassland, plain||
+vulnerability|名|弱さ；脆弱性|weakness, susceptibility|vulnerable 形|
+constituency|名|選挙区；支持層|electorate|constituent 名|
+hemisphere|名|半球|half|sphere 名|
+inconvenience|名|不便|trouble, nuisance|inconvenient 形|
+terminology|名|専門用語|jargon, vocabulary|term 名|
+alas|間|ああ、残念ながら|unfortunately, sadly||
+insulation|名|断熱；隔離|isolation, protection|insulate 動|insulate A from B「AをBから守る」

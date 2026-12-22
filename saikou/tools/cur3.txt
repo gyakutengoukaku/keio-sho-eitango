@@ -1,0 +1,68 @@
+unprecedented|形|前例のない|unparalleled, novel|precedent 名 前例|on an unprecedented scale「かつてない規模で」
+autonomous|形|自律的な；自治の|independent, self-governing|autonomy 名|
+withhold|動|を差し控える；を与えない|hold back, retain||活用は withhold-withheld-withheld
+proposition|名|主張；命題；提案|assertion, proposal|propose 動|
+shortcoming|名|短所|flaw, defect||ふつう複数形
+synonymous|形|同義の|equivalent|synonym 名|be synonymous with A「Aと同義だ」
+underlie|動|の根底にある|be the basis of|underlying 形|活用は underlie-underlay-underlain
+disruption|名|混乱；中断|disturbance, interruption|disrupt 動, disruptive 形|disruptive innovation「破壊的イノベーション」
+exploitation|名|搾取；開発利用|abuse, utilization|exploit 動|
+faction|名|派閥|group, camp||fraction「一部」, friction「摩擦」と区別
+aftermath|名|（災害などの）余波|consequences, wake||in the aftermath of A「Aの直後に」
+commonplace|形|ありふれた|ordinary, everyday||反 extraordinary
+conformity|名|同調；順応|compliance, obedience|conform 動, conformist 名|conform to A
+hostility|名|敵意|antagonism, animosity|hostile 形|反 friendliness
+compelling|形|説得力のある；抗しがたい|convincing, persuasive|compel 動|compelling evidence「有力な証拠」
+misguided|形|見当違いの|mistaken, ill-advised|misguide 動|
+perishable|形|腐りやすい|short-lived|perish 動 滅びる|反 nonperishable「保存のきく」
+degradation|名|悪化；劣化|deterioration, decline|degrade 動|environmental degradation「環境の悪化」
+deprivation|名|欠乏；剝奪|poverty, lack|deprive 動|deprive A of B
+counteract|動|を打ち消す|offset, neutralize|counteraction 名|
+coexist|動|共存する|live side by side|coexistence 名|
+posterity|名|後世の人々|future generations||反 ancestors。prosperity「繁栄」と区別
+preponderance|名|優勢；圧倒的多数|majority, predominance|preponderant 形|
+stakeholder|名|利害関係者|interested party||shareholder「株主」より広い概念で、商学部の定番
+subsidy|名|補助金|grant, aid|subsidize 動|
+systemic|形|組織全体に及ぶ|structural, system-wide|system 名|systematic「体系的な」と区別
+tentatively|副|暫定的に；ためらいがちに|provisionally, hesitantly|tentative 形|反 definitively
+tranquility|名|静けさ|calm, serenity|tranquil 形|
+unanimous|形|満場一致の|undivided|unanimously 副, unanimity 名|
+windfall|名|思いがけない大金|bonanza||windfall profits「たなぼた利益」
+validate|動|の正しさを確認する|confirm, verify|valid 形, validity 名|反 invalidate
+unleash|動|を解き放つ|release, let loose||leash「引き綱」を外すイメージ
+hotbed|名|（悪いものの）温床|breeding ground||a hotbed of A
+inherently|副|本質的に|intrinsically, essentially|inherent 形|
+incessantly|副|絶え間なく|ceaselessly, constantly|incessant 形|
+indisputably|副|議論の余地なく|undeniably, unquestionably|dispute 動名|
+persevere|動|根気よく続ける|persist, keep going|perseverance 名|persevere in A
+entitlement|名|（受ける）権利|right, claim|entitle 動|be entitled to A「Aの資格がある」
+entity|名|（独立した）存在；組織体|being, body||a legal entity「法人」
+exemption|名|免除|exception, immunity|exempt 形動|tax exemption「免税」
+containment|名|封じ込め；抑制|control, restriction|contain 動|
+crackdown|名|厳しい取り締まり|clampdown|crack down 動|a crackdown on A
+dismay|名|落胆；ろうばい|distress, consternation|dismayed 形|to one's dismay「がっかりしたことに」
+assimilation|名|同化；吸収|integration, absorption|assimilate 動|
+anecdotal|形|（証拠が）逸話的な|unscientific, unreliable|anecdote 名|anecdotal evidence「（統計に基づかない）個人の体験談による証拠」
+abstraction|名|抽象概念|generalization, concept|abstract 形|反 concreteness
+accountability|名|説明責任|responsibility, liability|accountable 形|
+streamline|動|を合理化する|simplify, rationalize|streamlined 形|
+outnumber|動|に数でまさる|exceed||
+notoriously|副|悪名高く|infamously|notorious 形, notoriety 名|notoriously difficult「難しいことで有名な」
+pronounced|形|際立った|marked, noticeable|pronounce 動|「発音された」ではなく「はっきりした」が狙われる
+pressing|形|差し迫った|urgent, critical|press 動|a pressing issue「緊急の課題」
+oppressive|形|抑圧的な|tyrannical, harsh|oppress 動, oppression 名|
+capitalize|動|（好機を）利用する|exploit, take advantage|capital 名|capitalize on A「Aに乗じる」
+momentous|形|きわめて重大な|significant, historic|moment 名|momentary「つかの間の」と区別
+proportionate|形|釣り合った|corresponding, balanced|proportion 名|反 disproportionate「不釣り合いな」
+saturated|形|飽和した|soaked, full|saturate 動, saturation 名|a saturated market「飽和市場」
+populist|形|大衆迎合的な||populism 名|popular「人気のある」と区別
+interdependence|名|相互依存|mutual reliance|interdependent 形|
+equitable|形|公平な|fair, just|equity 名|equal は「等しい」、equitable は「公正な」
+consumerism|名|消費主義|materialism|consumer 名, consume 動|
+staggering|形|驚異的な|astonishing, astounding|stagger 動 よろめく|
+patronize|動|をひいきにする；を見下す|frequent, condescend to|patron 名|正反対に見える2つの意味に注意
+discernible|形|識別できる|noticeable, perceptible|discern 動|
+predominate|動|優勢である|prevail, dominate|predominant 形|
+vocational|形|職業に関する|occupational|vocation 名 天職|vocational training「職業訓練」
+markedly|副|著しく|significantly, noticeably|marked 形|
+expectancy|名|期待；見込み|anticipation|expect 動|life expectancy「平均寿命」

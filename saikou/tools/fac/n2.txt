@@ -1,0 +1,336 @@
+affront|名動|侮辱（する）|insult|an affront to dignity|尊厳への侮辱|h
+bronchitis|名|気管支炎||chronic bronchitis|慢性気管支炎|m
+canon|名|規範；主要作品群||the literary canon|文学の正典|p
+chromosome|名|染色体||a pair of chromosomes|一対の染色体|m
+circularity|名|循環性||the circularity of the argument|論証の循環|p
+composure|名|落ち着き|calmness|regain one's composure|落ち着きを取り戻す|p
+corrosive|形|腐食性の；むしばむ|destructive|a corrosive effect|むしばむような影響|r
+cortisol|名|コルチゾール（ストレスホルモン）||cortisol levels|コルチゾール値|m
+deviate|動|それる；逸脱する|diverge|deviate from the norm|標準から逸脱する|
+deviation|名|逸脱；偏差|departure|standard deviation|標準偏差|r
+diagonal|形名|対角線（の）；斜めの|slanting|a diagonal line|対角線|r
+dichotomy|名|二分法；対立|division|a false dichotomy|誤った二分法|p
+dissonance|名|不協和；不一致|discord|cognitive dissonance|認知的不協和|p
+drone|名動|ドローン；単調に話す||deliver goods by drone|ドローンで品物を届ける|t
+elasticity|名|弾力性|flexibility|price elasticity|価格弾力性|er
+endowment|名|寄付金；才能|donation|the endowment effect|保有効果|e
+fiddle|動|いじくる||fiddle with a phone|電話をいじる|
+flair|名|才能；センス|talent|a flair for design|デザインの才能|
+generic|形|一般的な；ノーブランドの|general|generic drugs|後発医薬品|me
+meteor|名|流星||a meteor shower|流星群|r
+olfaction|名|嗅覚|smell|human olfaction|ヒトの嗅覚|m
+palpable|形|はっきり感じ取れる；明白な|tangible|a palpable tension|肌で感じる緊張|
+photosynthesis|名|光合成||energy from photosynthesis|光合成によるエネルギー|kr
+polemic|名|論争；激しい批判|diatribe|a political polemic|政治的論争|h
+quintessential|形|典型的な|typical|the quintessential American city|典型的なアメリカの都市|
+raft|名|いかだ；多数|multitude|a raft of measures|数々の対策|
+retina|名|網膜||damage the retina|網膜を傷つける|m
+slumber|名動|眠り；まどろむ|sleep|a deep slumber|深い眠り|
+synchronization|名|同期；同時性||synchronization of clocks|時計の同期|r
+treadmill|名|単調な仕事；ランニングマシン||run on a treadmill|ランニングマシンで走る|
+trope|名|比喩；決まり文句|cliche|a common trope|よくある表現|p
+unequivocal|形|明確な|unambiguous|an unequivocal answer|明確な答え|h
+amalgamation|名|融合；合併|merger|an amalgamation of cultures|文化の融合|e
+amygdala|名|（脳の）扁桃体||activate the amygdala|扁桃体を活性化する|m
+artifice|名|策略；巧妙さ|trickery|without artifice|策を用いずに|
+bladder|名|ぼうこう||a bladder infection|ぼうこう炎|m
+cardiac|形|心臓の||cardiac arrest|心停止|m
+chancellor|名|首相；大学総長||the German chancellor|ドイツの首相|h
+communion|名|（精神的な）交わり||communion with nature|自然との交感|p
+compress|動|を圧縮する|squeeze|compress data|データを圧縮する|t
+contemplation|名|熟考|reflection|quiet contemplation|静かな熟考|p
+curator|名|学芸員；館長||a museum curator|美術館の学芸員|p
+deceleration|名|減速|slowdown|rapid deceleration|急激な減速|r
+decompose|動|分解する；腐敗する|decay|decompose in soil|土の中で分解する|k
+detest|動|をひどく嫌う|loathe|detest violence|暴力を憎む|
+disequilibrium|名|不均衡|imbalance|economic disequilibrium|経済の不均衡|e
+dovetail|動|ぴったり合う|fit|dovetail with the plan|計画と合致する|
+downpour|名|どしゃ降り|deluge|a sudden downpour|突然のどしゃ降り|k
+drudgery|名|単調な骨折り仕事|toil|the drudgery of housework|家事の単調な苦労|e
+egocentric|形|自己中心的な|self-centered|an egocentric view|自己中心的な見方|p
+electoral|形|選挙の||electoral reform|選挙制度改革|h
+elegance|名|優雅さ|grace|simple elegance|簡素な優雅さ|
+ethology|名|動物行動学||a founder of ethology|動物行動学の創始者|k
+eugenic|形|優生学の||eugenic policies|優生政策|hm
+exactitude|名|正確さ|precision|scientific exactitude|科学的な正確さ|r
+feign|動|のふりをする|pretend|feign ignorance|知らないふりをする|p
+ferment|動名|発酵する；動揺|brew|fermented foods|発酵食品|m
+fiendishly|副|ひどく；恐ろしく|extremely|fiendishly difficult|恐ろしく難しい|
+gallantly|副|勇敢に|bravely|fight gallantly|勇敢に戦う|
+geometric|形|幾何学的な||a geometric pattern|幾何学模様|r
+hallucination|名|幻覚|delusion|visual hallucinations|幻視|mt
+hippocampus|名|（脳の）海馬||shrink the hippocampus|海馬を萎縮させる|m
+hitch|名動|障害；をつなぐ|snag|without a hitch|滞りなく|
+homicide|名|殺人|murder|homicide rates|殺人発生率|h
+idiosyncratic|形|特異な；独特の|peculiar|an idiosyncratic style|独特の文体|p
+immortal|形|不死の；不滅の|eternal|an immortal soul|不滅の魂|p
+impersonate|動|になりすます|imitate|impersonate a police officer|警官になりすます|h
+inaccuracy|名|不正確さ|error|historical inaccuracies|史実の誤り|
+incandescent|形|白熱の|glowing|an incandescent lamp|白熱電球|r
+indictment|名|起訴（状）；告発|charge|an indictment of society|社会への告発|h
+industrious|形|勤勉な|hardworking|industrious workers|勤勉な労働者|e
+insulin|名|インスリン||produce insulin|インスリンを作る|m
+insurer|名|保険会社||a health insurer|医療保険会社|e
+itch|名動|かゆみ；かゆい；したくてたまらない||itch to travel|旅をしたくてうずうずする|m
+jeer|動名|やじる；あざける|mock|jeer at a speaker|話し手をやじる|
+journalistic|形|報道の||journalistic ethics|報道倫理|h
+larva|名|幼虫；幼生||insect larvae|昆虫の幼虫|k
+launder|動|を洗濯する；（資金を）洗浄する||launder money|資金を洗浄する|eh
+lava|名|溶岩||molten lava|溶けた溶岩|kr
+legislate|動|法律を制定する||legislate against pollution|汚染を防ぐ法を作る|h
+leniency|名|寛大さ|mercy|show leniency|寛大さを示す|h
+linkage|名|結びつき；連結|connection|a linkage between A and B|AとBの結びつき|r
+malfunction|名動|故障（する）|breakdown|a computer malfunction|コンピューターの故障|t
+malpractice|名|医療過誤；不正行為|misconduct|a malpractice lawsuit|医療過誤訴訟|hm
+manifesto|名|宣言（書）；公約|declaration|a political manifesto|政治的宣言|h
+medicinal|形|薬用の|curative|medicinal plants|薬用植物|m
+microbiome|名|（体内の）微生物叢||the gut microbiome|腸内細菌叢|m
+munch|動|をむしゃむしゃ食べる|chew|munch on snacks|お菓子をむしゃむしゃ食べる|
+nanotechnology|名|ナノテクノロジー||advances in nanotechnology|ナノテクの進歩|rt
+nobility|名|貴族（階級）；気高さ|aristocracy|the nobility|貴族階級|s
+obstinacy|名|頑固さ|stubbornness|sheer obstinacy|まったくの頑固さ|p
+pamper|動|を甘やかす|spoil|pamper a child|子どもを甘やかす|
+pathology|名|病理（学）；異常||social pathology|社会病理|m
+patronage|名|後援；ひいき|sponsorship|royal patronage|王室の後援|e
+pedantic|形|学者ぶった；細かすぎる||a pedantic teacher|細かいことにうるさい教師|p
+peripheral|形|周辺の；重要でない|marginal|a peripheral issue|周辺的な問題|t
+permanence|名|永続性|durability|a sense of permanence|永続するという感覚|
+phonological|形|音韻の||phonological awareness|音韻意識|p
+physiologist|名|生理学者||a plant physiologist|植物生理学者|m
+plankton|名|プランクトン||feed on plankton|プランクトンを食べる|k
+pollinate|動|に受粉させる||pollinate flowers|花に受粉させる|k
+primatologist|名|霊長類学者||a Dutch primatologist|オランダの霊長類学者|k
+promiscuous|形|相手を選ばない；無差別の|indiscriminate|promiscuous behavior|見境のない行動|
+queer|形|性的少数者の；奇妙な|odd|queer theory|クィア理論|s
+radiology|名|放射線医学||the radiology department|放射線科|m
+rehabilitation|名|社会復帰；リハビリ|recovery|drug rehabilitation|薬物からの更生|m
+remuneration|名|報酬|payment|fair remuneration|正当な報酬|e
+reset|動|を再設定する|restart|reset a password|パスワードを再設定する|t
+scavenge|動|をあさる|rummage|scavenge for food|食べ物をあさる|k
+simile|名|直喩|comparison|use a simile|直喩を使う|p
+sloppy|形|ずさんな|careless|sloppy work|ずさんな仕事|
+sodium|名|ナトリウム||reduce sodium intake|塩分摂取を減らす|mr
+sporadic|形|散発的な|occasional|sporadic violence|散発的な暴力|
+stitch|名動|針目；を縫う|sew|stitch a wound|傷を縫う|m
+subliminal|形|潜在意識に働く|subconscious|subliminal advertising|サブリミナル広告|pe
+synchronous|形|同時に起こる|simultaneous|synchronous communication|同時双方向の通信|t
+tomography|名|断層撮影||computed tomography|コンピューター断層撮影|m
+transgression|名|違反；逸脱|violation|a moral transgression|道徳違反|h
+uncanny|形|不気味な；驚くほどの|eerie|an uncanny resemblance|不気味なほどの類似|p
+viral|形|ウイルスの；急速に広まる||go viral|急速に拡散する|mt
+volatility|名|変動の激しさ；不安定さ|instability|market volatility|市場の変動|e
+abbreviation|名|略語；省略|short form|a common abbreviation|よくある略語|p
+absorption|名|吸収；没頭|engrossment|the absorption of nutrients|栄養の吸収|mr
+accentuate|動|を際立たせる|emphasize|accentuate the difference|違いを際立たせる|
+accomplice|名|共犯者|collaborator|an accomplice to murder|殺人の共犯者|h
+adept|形|熟達した|skilled|be adept at languages|語学に長けている|
+adulterate|動|に混ぜ物をする|contaminate|adulterated milk|混ぜ物をした牛乳|m
+affix|動名|を貼り付ける；接辞|attach|affix a label|ラベルを貼る|p
+alcoholism|名|アルコール依存症||suffer from alcoholism|アルコール依存症を患う|m
+allay|動|を和らげる|ease|allay fears|不安を和らげる|p
+allure|名動|魅力；を魅了する|attraction|the allure of city life|都会生活の魅力|
+ambivalence|名|相反する感情；ためらい|uncertainty|ambivalence toward change|変化への複雑な思い|p
+ambivalent|形|相反する感情を持つ|undecided|feel ambivalent about it|それに複雑な気持ちを抱く|p
+amenable|形|従順な；受け入れる|receptive|be amenable to change|変化を受け入れる|
+amidst|前|～の真ん中に；～のさなかに|among|amidst the chaos|混乱のさなかに|
+analogous|形|類似した|comparable|be analogous to a game|ゲームに似ている|r
+anguish|名|苦悩|agony|mental anguish|精神的苦痛|p
+annihilate|動|を全滅させる|obliterate|annihilate an enemy|敵を全滅させる|h
+antagonist|名|敵対者|opponent|the hero's antagonist|主人公の敵|p
+antagonistic|形|敵対する|hostile|an antagonistic relationship|敵対関係|h
+anthology|名|選集|collection|an anthology of poems|詩選集|p
+anthropomorphic|形|擬人化された|humanlike|anthropomorphic animals|擬人化された動物|p
+antipathy|名|反感|hostility|antipathy toward outsiders|よそ者への反感|p
+antiquated|形|時代遅れの|outdated|antiquated laws|時代遅れの法律|h
+apartheid|名|人種隔離政策||the end of apartheid|アパルトヘイトの終わり|h
+appendix|名|付録；虫垂|supplement|see the appendix|付録を参照する|m
+appraisal|名|評価|assessment|a performance appraisal|勤務評定|e
+apprehend|動|を逮捕する；を理解する|arrest|apprehend a suspect|容疑者を逮捕する|h
+apprehensive|形|不安な|anxious|be apprehensive about the future|将来を不安に思う|p
+arable|形|耕作に適した|cultivable|arable land|耕地|k
+ardent|形|熱烈な|passionate|an ardent supporter|熱烈な支持者|h
+assertive|形|自己主張の強い|confident|assertive behavior|はっきり主張する行動|p
+assortment|名|取り合わせ|variety|an assortment of goods|品物の取り合わせ|e
+astound|動|をびっくり仰天させる|amaze|be astounded by the result|結果に仰天する|
+astronomical|形|天文学的な；莫大な|enormous|astronomical costs|莫大な費用|re
+attributable|形|（to で）に起因する|due|be attributable to stress|ストレスに起因する|
+averse|形|嫌って|opposed|risk-averse investors|リスクを嫌う投資家|e
+avert|動|を回避する；をそらす|prevent|avert a crisis|危機を回避する|h
+avian|形|鳥の||avian influenza|鳥インフルエンザ|km
+babble|動名|ぺちゃくちゃしゃべる；喃語|chatter|a baby's babble|赤ん坊の喃語|p
+bandwidth|名|（通信の）帯域幅；処理能力|capacity|mental bandwidth|心の処理能力|t
+bankruptcy|名|破産|insolvency|file for bankruptcy|破産を申請する|e
+barge|名動|平底船；押し入る||barge into a room|部屋に押し入る|
+barrage|名|（質問などの）集中砲火|bombardment|a barrage of questions|質問の嵐|
+barrister|名|法廷弁護士|lawyer|a London barrister|ロンドンの法廷弁護士|h
+beget|動|を生じさせる|cause|Violence begets violence.|暴力は暴力を生む。|
+beneficent|形|慈悲深い|charitable|a beneficent ruler|慈悲深い統治者|h
+biblical|形|聖書の||a biblical story|聖書の物語|p
+bilateral|形|二国間の；両側の|two-sided|bilateral trade|二国間貿易|he
+biogenic|形|生物起源の||biogenic gases|生物起源のガス|kr
+bleach|動名|を漂白する；漂白剤|whiten|coral bleaching|サンゴの白化|k
+bloc|名|（国家間の）連合；圏|alliance|a trading bloc|貿易圏|he
+blunder|名動|大失敗（する）|mistake|a costly blunder|高くついた失敗|
+boisterous|形|騒々しい|noisy|a boisterous crowd|騒々しい群衆|
+brew|動|を醸造する；起ころうとしている||Trouble is brewing.|問題が起ころうとしている。|
+bribery|名|贈収賄|corruption|be accused of bribery|贈賄で訴えられる|h
+brute|名形|けだもの；力ずくの|beast|by brute force|力ずくで|
+budgetary|形|予算の|fiscal|budgetary constraints|予算の制約|e
+burgeon|動|急成長する|flourish|a burgeoning market|急成長する市場|e
+caloric|形|カロリーの||caloric intake|カロリー摂取量|m
+carbohydrate|名|炭水化物||cut carbohydrates|炭水化物を減らす|m
+caricature|名|風刺画；誇張した描写|parody|a caricature of reality|現実の戯画|p
+cautionary|形|警告となる|warning|a cautionary tale|教訓話|
+charisma|名|人を引きつける力|charm|personal charisma|個人的な魅力|p
+cheeky|形|生意気な|impudent|a cheeky grin|生意気な笑い|
+chemotherapy|名|化学療法||undergo chemotherapy|化学療法を受ける|m
+churn|動名|をかき混ぜる；激しく動く；解約率|stir|churn out products|製品を量産する|e
+clench|動|を固く握る；を食いしばる|clutch|clench one's fist|こぶしを握りしめる|
+climax|名|最高潮|peak|reach a climax|最高潮に達する|
+coherence|名|首尾一貫性|consistency|lack coherence|一貫性を欠く|p
+cohort|名|（同じ特性の）集団|group|an age cohort|同じ年代の集団|ms
+commotion|名|騒ぎ；動揺|turmoil|cause a commotion|騒ぎを起こす|
+commune|名動|共同体；心を通わせる|community|live in a commune|共同体で暮らす|s
+communism|名|共産主義||the fall of communism|共産主義の崩壊|h
+compulsion|名|強制；衝動|urge|a compulsion to buy|買わずにいられない衝動|pe
+conceivable|形|考えられる|imaginable|every conceivable way|考えうるあらゆる方法|
+concur|動|意見が一致する|agree|concur with the view|その見解に同意する|h
+confound|動|を困惑させる；を混同する|baffle|a confounding factor|交絡因子|r
+conscientious|形|良心的な；入念な|diligent|a conscientious worker|誠実な働き手|e
+consensual|形|合意に基づく|agreed|a consensual decision|合意による決定|h
+conservatism|名|保守主義||political conservatism|政治的保守主義|h
+consign|動|を追いやる；を委ねる|relegate|consign it to history|それを過去のものにする|
+consolidation|名|統合；強化|merger|industry consolidation|業界再編|e
+consternation|名|仰天；狼狽|dismay|to my consternation|仰天したことに|p
+contamination|名|汚染|pollution|soil contamination|土壌汚染|km
+contort|動|をゆがめる|twist|contort one's face|顔をゆがめる|
+contraption|名|奇妙な装置|gadget|a strange contraption|奇妙な装置|t
+convergence|名|収束；集中|meeting|economic convergence|経済格差の収束|er
+conversion|名|転換；改宗|transformation|energy conversion|エネルギー変換|r
+coral|名|サンゴ||a coral reef|サンゴ礁|k
+counterintuitive|形|直観に反する||a counterintuitive result|直観に反する結果|p
+counterpoint|名|対照的なもの；対位法|contrast|provide a counterpoint|対照をなす|p
+craze|名|一時的大流行|fad|the latest craze|最新の流行|se
+crutch|名|松葉づえ；支え|support|walk on crutches|松葉づえで歩く|m
+cuddle|動|を抱きしめる|hug|cuddle a baby|赤ん坊を抱きしめる|
+culmination|名|頂点；集大成|peak|the culmination of years of work|長年の努力の集大成|
+curtail|動|を削減する|reduce|curtail spending|支出を削減する|e
+cybersecurity|名|サイバーセキュリティ||a cybersecurity threat|サイバー上の脅威|t
+dangle|動|ぶら下がる；をちらつかせる|hang|dangle an incentive|報奨をちらつかせる|e
+decipher|動|を解読する|decode|decipher a code|暗号を解読する|pt
+deduction|名|推論；控除|inference|a tax deduction|税額控除|er
+deductive|形|演繹的な||deductive reasoning|演繹的推論|r
+defensible|形|弁護できる；防御できる|justifiable|a defensible position|擁護できる立場|h
+deference|名|敬意；服従|respect|in deference to elders|年長者に敬意を払って|s
+defiance|名|反抗|resistance|in defiance of the law|法律を無視して|h
+delimit|動|の境界を定める|define|delimit a territory|領土の境界を定める|h
+deluge|名動|大洪水；に殺到する|flood|a deluge of information|情報の洪水|k
+delusion|名|妄想；錯覚|illusion|under the delusion that|～と思い違いして|p
+democratization|名|民主化；大衆化||the democratization of information|情報の大衆化|h
+demographer|名|人口統計学者||according to demographers|人口統計学者によれば|s
+demography|名|人口統計（学）||changing demography|変わりゆく人口構成|s
+deplorable|形|嘆かわしい|disgraceful|deplorable conditions|嘆かわしい状況|h
+derivative|名形|派生物；金融派生商品；独創性のない|unoriginal|trade in derivatives|金融派生商品を取引する|e
+detract|動|（from で）を損なう|diminish|detract from its value|その価値を損なう|
+detriment|名|損害|harm|to the detriment of health|健康を害して|m
+dexterity|名|器用さ|skill|manual dexterity|手先の器用さ|m
+dignify|動|に威厳を与える|honor|a dignified manner|威厳のある態度|
+dilute|動|を薄める|weaken|dilute the acid|酸を薄める|r
+dispassionate|形|冷静な；公平な|impartial|a dispassionate analysis|冷静な分析|h
+dissatisfaction|名|不満|discontent|customer dissatisfaction|顧客の不満|e
+dissertation|名|（博士）論文|thesis|a doctoral dissertation|博士論文|
+dissuade|動|を思いとどまらせる|discourage|dissuade him from quitting|彼に辞めるのを思いとどまらせる|p
+dividend|名|配当；利益|payout|pay dividends|よい結果を生む|e
+drainage|名|排水||a drainage system|排水設備|k
+duality|名|二重性||the duality of human nature|人間の二面性|p
+duct|名|導管；ダクト|channel|an air duct|通気管|m
+dynamism|名|活力|vitality|economic dynamism|経済の活力|e
+dysfunctional|形|機能不全の||a dysfunctional family|機能不全の家庭|ms
+dystopian|形|暗黒世界の||a dystopian future|暗黒の未来|p
+edifice|名|（大きな）建物；体系|structure|an imposing edifice|堂々とした建物|
+egalitarian|形|平等主義の|equal|an egalitarian society|平等主義の社会|hs
+emanate|動|発する；生じる|originate|emanate from the sun|太陽から発する|r
+embellish|動|を飾る；を脚色する|decorate|embellish a story|話を脚色する|p
+emphatic|形|強調された；断固とした|forceful|an emphatic no|断固とした「ノー」|
+enactment|名|（法律の）制定|passage|the enactment of a law|法律の制定|h
+engender|動|を生み出す|generate|engender trust|信頼を生み出す|e
+enshrine|動|を（法などに）正式に記す||be enshrined in law|法律に明記されている|h
+entirety|名|全体|whole|in its entirety|全部そのまま|
+equinox|名|春分；秋分||the spring equinox|春分|r
+equivalence|名|同等|equality|moral equivalence|道徳的等価|r
+esoteric|形|難解な；秘伝の|obscure|esoteric knowledge|一部の人だけの知識|p
+euphoric|形|幸福感に満ちた|ecstatic|feel euphoric|有頂天になる|p
+evaporation|名|蒸発||water evaporation|水の蒸発|r
+eventuality|名|起こりうる事態|contingency|prepare for every eventuality|あらゆる事態に備える|
+evocative|形|呼び起こす|suggestive|evocative of childhood|子ども時代を思い出させる|p
+exasperate|動|をいら立たせる|infuriate|be exasperated by delays|遅れにいら立つ|p
+excruciating|形|耐えがたい|agonizing|excruciating pain|激痛|m
+exigency|名|緊急事態；切迫|urgency|the exigencies of war|戦争の緊急性|h
+exponentially|副|急激に|rapidly|grow exponentially|急激に増える|r
+extraction|名|抽出；採取|removal|resource extraction|資源採掘|kr
+extrapolate|動|推定する|infer|extrapolate from the data|データから推定する|r
+facet|名|側面|aspect|every facet of life|生活のあらゆる側面|
+fallout|名|悪影響；放射性降下物|consequence|the economic fallout|経済への悪影響|e
+fanatic|名|狂信者；熱狂者|enthusiast|a religious fanatic|宗教的狂信者|p
+fiscal|形|財政の；会計の|financial|fiscal policy|財政政策|e
+flamboyant|形|派手な|showy|flamboyant clothes|派手な服|
+flick|動|を軽くはじく；を素早く動かす||flick a switch|スイッチを入れる|
+fling|動|を投げつける|hurl|fling the door open|戸を勢いよく開ける|
+flop|名動|失敗作；大失敗する|failure|a box-office flop|興行の失敗|e
+flora|名|植物相|vegetation|flora and fauna|動植物|k
+flout|動|を公然と無視する|defy|flout the law|法を無視する|h
+folly|名|愚かさ|foolishness|the folly of war|戦争の愚かさ|p
+foothill|名|山のふもとの丘||the foothills of the Alps|アルプスのふもと|k
+forefront|名|最前線|vanguard|at the forefront of research|研究の最前線で|t
+foreground|名動|前景；を前面に出す||in the foreground|前景に|p
+forethought|名|先の見通し|foresight|lack forethought|先見性を欠く|
+fret|動|思い悩む|worry|fret over money|お金のことで悩む|p
+frugal|形|質素な；倹約する|thrifty|a frugal lifestyle|質素な生活|e
+fumble|動|手探りする；しくじる|grope|fumble for keys|鍵を手探りする|
+gateway|名|入り口；手段|entrance|a gateway to success|成功への入り口|
+genesis|名|起源|origin|the genesis of an idea|着想の起源|p
+geographer|名|地理学者||a human geographer|人文地理学者|s
+glacial|形|氷河の；非常に遅い|icy|at a glacial pace|きわめてゆっくりと|k
+glean|動|を少しずつ集める|gather|glean information|情報を拾い集める|
+gloom|名|憂うつ；暗がり|darkness|economic gloom|経済の先行き不安|pe
+gregarious|形|社交的な；群れをなす|sociable|a gregarious animal|群れで暮らす動物|kp
+groan|動名|うめく；うめき声|moan|groan in pain|痛みでうめく|
+grope|動|手探りする|fumble|grope in the dark|暗闇で手探りする|
+groundbreaking|形|画期的な|innovative|groundbreaking research|画期的な研究|t
+habitation|名|居住|residence|unfit for habitation|居住に適さない|k
+hamper|動|を妨げる|hinder|hamper growth|成長を妨げる|e
+hassle|名動|面倒；を困らせる|trouble|avoid the hassle|面倒を避ける|
+havoc|名|大混乱；大被害|chaos|wreak havoc|大混乱を引き起こす|k
+heartfelt|形|心からの|sincere|heartfelt thanks|心からの感謝|
+hefty|形|多額の；重い|substantial|a hefty fine|多額の罰金|e
+hind|形|後ろの|rear|hind legs|後ろ足|k
+hitherto|副|これまで|previously|a hitherto unknown fact|これまで知られていなかった事実|
+hominid|名|ヒト科の動物||early hominids|初期の人類|k
+homogeneity|名|均質性|uniformity|cultural homogeneity|文化的均質性|s
+hospitable|形|もてなしのよい；快適な|welcoming|a hospitable climate|過ごしやすい気候|
+hype|名動|誇大宣伝（する）|publicity|media hype|メディアの誇大宣伝|e
+hysteria|名|集団的興奮；ヒステリー|frenzy|mass hysteria|集団ヒステリー|p
+idiosyncrasy|名|特異性；癖|quirk|a personal idiosyncrasy|個人の癖|p
+imbue|動|に吹き込む|infuse|be imbued with meaning|意味に満ちている|p
+impart|動|を伝える；を授ける|convey|impart knowledge|知識を授ける|
+impasse|名|行き詰まり|deadlock|reach an impasse|行き詰まる|h
+impediment|名|障害|obstacle|an impediment to growth|成長の妨げ|e
+implore|動|に懇願する|beg|implore him to stay|彼に残るよう懇願する|
+impoverishment|名|貧困化|deprivation|cultural impoverishment|文化の貧困化|e
+inculcate|動|を教え込む|instill|inculcate values|価値観を教え込む|p
+indefensible|形|弁解できない|inexcusable|morally indefensible|道徳的に擁護できない|h
+ineffectual|形|効果のない；無能な|weak|an ineffectual leader|無能な指導者|h
+inequity|名|不公平|injustice|social inequity|社会的不公平|hs
+inexorably|副|容赦なく；止めようもなく|relentlessly|move inexorably forward|止めようもなく進む|
+infancy|名|乳児期；初期段階|babyhood|in its infancy|初期段階にある|m
+infatuation|名|夢中|obsession|an infatuation with fame|名声への熱中|p
+inflammatory|形|炎症性の；扇動的な|provocative|inflammatory remarks|扇動的な発言|m
+inflection|名|屈折；抑揚；転換|modulation|an inflection point|転換点|p
+inscrutable|形|不可解な|enigmatic|an inscrutable smile|不可解なほほえみ|p
+insidious|形|知らぬ間に進む；油断ならない|stealthy|an insidious disease|気づかぬうちに進む病気|m
+insulate|動|を隔離する；を断熱する|shield|insulate a house|家を断熱する|r
+insurmountable|形|克服できない|overwhelming|an insurmountable obstacle|乗り越えられない障害|
+intertwine|動|をからみ合わせる|interlace|be closely intertwined|密接にからみ合っている|
+intractable|形|手に負えない|stubborn|an intractable problem|解決困難な問題|h
+inundate|動|に殺到する；を水浸しにする|flood|be inundated with emails|メールが殺到する|k
+invincibility|名|無敵||an aura of invincibility|無敵の雰囲気|
