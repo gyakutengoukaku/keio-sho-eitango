@@ -1,4 +1,4 @@
-const {chromium,devices}=require('playwright');(async()=>{const b=await chromium.launch();const er=[];
+const {chromium,devices}=require('playwright');(async()=>{const b=await chromium.launch();const er=[];let AUTO=0;
 const c=await b.newContext({...devices['iPhone 13']});const p=await c.newPage();p.on('pageerror',e=>er.push(e.message));
 await p.goto('http://localhost:8123/');await p.waitForSelector('#fgo');await p.waitForTimeout(500);await p.screenshot({path:'/tmp/1.png'});
 await p.click('#fgo');await p.waitForTimeout(200);await p.screenshot({path:'/tmp/2.png'});
@@ -6,7 +6,7 @@ const fit=()=>p.evaluate(()=>{const s=document.querySelector('#stage');return[s.
 console.log('home',await p.evaluate(()=>{const s=document.querySelector('#v-home');return[s.scrollHeight,s.clientHeight]}));
 await p.click('#goMain');await p.waitForSelector('.ch:not(.hid)');await p.waitForTimeout(200);await p.screenshot({path:'/tmp/3.png'});console.log('fit',await fit());
 await p.click('#acts .idk');await p.waitForTimeout(100);await p.screenshot({path:'/tmp/4.png'});await p.click('.hdw .word');await p.waitForTimeout(100);console.log('tap-next',await p.textContent('#pn'));
-const ans=async good=>{await p.waitForSelector('.ch:not(.hid)');if(good){await p.evaluate(()=>{const w=document.querySelector('#stage .word').textContent;return fetch('words.json').then(r=>r.json()).then(W=>{const id=W.find(x=>x.w===w).id;document.querySelector(`.ch [data-c="${id}"]`).click()})});await p.waitForTimeout(600)}else{await p.click('#acts .idk');await p.click('#acts .pri')}};
+const ans=async good=>{await p.waitForSelector('.ch:not(.hid)');if(good){await p.evaluate(()=>{const w=document.querySelector('#stage .word').textContent;return fetch('words.json').then(r=>r.json()).then(W=>{const id=W.find(x=>x.w===w).id;document.querySelector(`.ch [data-c="${id}"]`).click()})});const a=await p.evaluate(()=>[document.querySelector('#stage .word').textContent,!!document.querySelector('#ask .memo')]);if(!a[1])er.push('no memo '+a[0]);if(!AUTO){AUTO=1;const t=Date.now();await p.waitForFunction(w=>document.querySelector('#stage .word')?.textContent!==w,a[0]);console.log('正解後の自動遷移ms',Date.now()-t)}else await p.click('#acts .pri')}else{await p.click('#acts .idk');await p.click('#acts .pri')}};
 const st=()=>p.evaluate(()=>document.querySelector('.res')?'res':document.querySelector('#cd')?'card':'q');
 let i=0;while(await st()==='q')await ans(i++%6);await p.screenshot({path:'/tmp/5.png'});await p.click('#acts .pri');await p.click('#cd');await p.waitForTimeout(100);await p.screenshot({path:'/tmp/6.png'});
 while(await st()==='card'){if(await p.$('#acts .yes'))await p.click('#acts .yes');else await p.click('#cd')}
