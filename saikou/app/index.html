@@ -170,13 +170,15 @@ const ac=()=>{try{AC=AC||new(window.AudioContext||window.webkitAudioContext)();i
 const pack=(k,n)=>PK[k+n]||(PK[k+n]=fetch(`a${k}/${pad(n)}.json`).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>{delete PK[k+n];return{}}));
 const bytes=b=>{const s=atob(b),u=new Uint8Array(s.length);for(let i=0;i<s.length;i++)u[i]=s.charCodeAt(i);return u.buffer};
 // [波形, 音の高さ(Hz)の並び, 間隔(秒), 余韻(秒), 音量, フィルター(開始Hz, 終わりHz)]
-const TONE={a:['sawtooth',[659.26,987.77,1318.51],.055,.34,.25,[7000,900]],b:['triangle',[392,587.33,783.99],.07,.42,.24,[3200,900]],c:['square',[783.99,1046.5,1567.98],.05,.2,.22,[9000,3500]]};
+const TONE={a:['sawtooth',[659.26,987.77,1318.51],.055,.34,.25,[7000,900]],b:['triangle',[392,587.33,783.99],.07,.42,.24,[3200,900]],c:['square',[783.99,1046.5,1567.98],.05,.2,.22,[9000,3500]],
+  // 不正解は低い2音で下がる。1文字目が同じ組どうしで対になる
+  ax:['sawtooth',[311.13,233.08],.11,.3,.3,[2400,500]],bx:['triangle',[329.63,246.94],.12,.36,.3,[1800,600]],cx:['square',[261.63,196],.09,.2,.24,[3000,1200]]};
 function synth(c,k,t){const [ty,fs,gap,dec,vol,[f0,f1]]=TONE[k],out=c.createGain(),lp=c.createBiquadFilter(),end=t+gap*(fs.length-1)+dec;
   lp.type='lowpass';lp.Q.value=k==='a'?4:1;lp.frequency.setValueAtTime(f0,t);lp.frequency.exponentialRampToValueAtTime(f1,end);lp.connect(out);out.connect(c.destination);
-  const d=c.createDelay(.3),g=c.createGain();d.delayTime.value=.11;g.gain.value=k==='c'?.12:.24;out.connect(d);d.connect(g);g.connect(c.destination);   // 軽いこだま
+  k=k[0];const d=c.createDelay(.3),g=c.createGain();d.delayTime.value=.11;g.gain.value=k==='c'?.12:.24;out.connect(d);d.connect(g);g.connect(c.destination);   // 軽いこだま
   fs.forEach((f,i)=>{const s=t+i*gap,e=c.createGain();e.gain.setValueAtTime(.0001,s);e.gain.exponentialRampToValueAtTime(vol,s+.008);e.gain.exponentialRampToValueAtTime(.0001,s+dec);e.connect(lp);
     for(const det of k==='c'?[0]:[-7,7]){const o=c.createOscillator();o.type=ty;o.frequency.value=f;o.detune.value=det;o.connect(e);o.start(s);o.stop(s+dec+.02)}})}
-const ding=()=>{if(!S.se)return;const c=ac();if(c)try{synth(c,S.se,c.currentTime+.005)}catch(e){}};
+const ding=(ok=true,wait=0)=>{if(!S.se)return;const c=ac();if(c)try{synth(c,S.se+(ok?'':'x'),c.currentTime+.005+wait)}catch(e){}};
 async function say(id,k='w',btn){const my=++sayNo,w=BY[id],key=k+id;$$('.spk.on').forEach(b=>b.classList.remove('on'));if(btn)btn.classList.add('on');
   const end=()=>btn&&btn.classList.remove('on');const b=(await pack(k,w.a))[id];if(my!==sayNo)return;
   if(!b){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(k==='w'?w.w:w.e);u.lang='en-US';u.onend=u.onerror=end;speechSynthesis.speak(u)}catch(e){end()}return}
@@ -263,7 +265,7 @@ function sets(){const c=[0,0,0,0];$('#fac2').textContent=facs1().map(f=>FN[f]).j
   const ds=[...Array(14)].map((_,i)=>{const d=new Date();d.setDate(d.getDate()-13+i);return d}),mx=Math.max(20,...ds.map(d=>(D[fmt(d)]||{n:0}).n));
   $('#week').innerHTML=ds.map(d=>{const n=(D[fmt(d)]||{n:0}).n;return `<div title="${fmt(d)} ${n}問"><i style="height:${n/mx*80}px"></i>${d.getDate()}</div>`}).join('');
   const o=(k,t,a)=>`<div class="opt"><span>${t}</span><div class="chips">${a.map(([v,l])=>`<button data-o="${k}" data-val='${JSON.stringify(v)}' aria-pressed="${S[k]===v}">${l}</button>`).join('')}</div></div>`;
-  $('#opts').innerHTML=o('tl','4択の制限時間',[[2,'2秒'],[3,'3秒'],[5,'5秒'],[0,'なし']])+o('hide','選択肢を出すタイミング',[[true,'1.5秒考えてから'],[false,'すぐ']])+o('nt','正解のあと次へ進むまで',[[.5,'0.5秒'],[.8,'0.8秒'],[1.2,'1.2秒'],[2,'2秒']])+o('se','正解の音（シンセサイザー）',[['a','きらめき'],['b','やわらか'],['c','レトロ'],[0,'なし']])+o('voice','単語の発音',[[true,'自動で流す'],[false,'押したときだけ']])}
+  $('#opts').innerHTML=o('tl','4択の制限時間',[[2,'2秒'],[3,'3秒'],[5,'5秒'],[0,'なし']])+o('hide','選択肢を出すタイミング',[[true,'1.5秒考えてから'],[false,'すぐ']])+o('nt','正解のあと次へ進むまで',[[.5,'0.5秒'],[.8,'0.8秒'],[1.2,'1.2秒'],[2,'2秒']])+o('se','正解・不正解の音',[['a','きらめき'],['b','やわらか'],['c','レトロ'],[0,'なし']])+o('voice','単語の発音',[[true,'自動で流す'],[false,'押したときだけ']])}
 function go(v){$$('.view').forEach(x=>x.classList.toggle('on',x.id==='v-'+v));$$('#nav button').forEach(b=>b.setAttribute('aria-current',b.dataset.v===v));$('#v-'+v).scrollTop=0;if(L.length)({home,map,list,set:sets})[v]()}
 
 /* ---------- 範囲えらび ---------- */
@@ -319,10 +321,10 @@ function next(){R.i++;ask()}
 function showMemo(w){const q=$('#ask');q.innerHTML=memo(w.k);const b=q.firstChild;for(let f=20;f>=13;f--){b.style.fontSize=f+'px';if(q.scrollHeight<=q.clientHeight&&b.offsetHeight<=q.clientHeight)break}}
 function pick(id,out){if(ph!=='q')return;const w=BY[R.ids[R.i]],ok=id===w.id;ph='a';$('.ch').classList.remove('hid');
   const b=$('.tb i');b.style.width=getComputedStyle(b).width;b.style.transition='none';
-  $$('.ch button').forEach(x=>{x.disabled=true;if(+x.dataset.c===w.id)x.classList.add('ok');else if(+x.dataset.c===id)x.classList.add('ng')});showMemo(w);if(ok)ding();
+  $$('.ch button').forEach(x=>{x.disabled=true;if(+x.dataset.c===w.id)x.classList.add('ok');else if(+x.dataset.c===id)x.classList.add('ng')});showMemo(w);ding(ok);
   mark(w,ok,performance.now()-shown);const my=qNo;
   if(ok)setTimeout(()=>{if(my===qNo&&ph==='a'&&!$('#sheet').classList.contains('on'))next()},S.nt*1000);setActs(ok?[]:[['くわしく','',()=>wordSheet(w.id)],['次へ','pri',next]])}
-function typed(v){if(ph!=='q')return;const w=BY[R.ids[R.i]];v=v.trim().toLowerCase();const ok=v===w.w.toLowerCase();ph='a';mark(w,ok,0);if(ok)ding();
+function typed(v){if(ph!=='q')return;const w=BY[R.ids[R.i]];v=v.trim().toLowerCase();const ok=v===w.w.toLowerCase();ph='a';mark(w,ok,0);ding(ok);
   stage(`<div class="hdw"><p class="big" style="color:var(--${ok?'ok':'ng'})">${ok?'正解':'不正解'}</p>${!ok&&v?`<p class="en ja">あなたの答え　${esc(v)}</p>`:''}${head(w)}<p class="mean" style="margin-top:10px">${esc(w.m)}</p><p class="ja">${esc(w.fam)}</p></div>`);
   if(S.voice)say(w.id);setActs([['くわしく','',()=>wordSheet(w.id)],['次へ','pri',next]])}
 
@@ -352,7 +354,7 @@ document.addEventListener('click',e=>{const t=e.target,b=t.closest('button');
   if(d.say){say(+d.say,d.k,b);return}if('close'in d)closeSheet();
   else if(d.v)go(d.v);else if(d.s)stageSheet(+d.s);else if(d.m)rangeSheet(d.m);else if(d.rg){RG[d.rg]=JSON.parse(d.val);rangeSheet(d.mode)}
   else if(d.start)start(d.start);else if(d.play){closeSheet();play(+d.play)}else if(d.w)wordSheet(+d.w);else if(d.c)pick(+d.c);else if(d.a)acts[+d.a]();
-  else if(d.o){S[d.o]=JSON.parse(d.val);saveLocal();sets();if(d.o==='se')ding()}
+  else if(d.o){S[d.o]=JSON.parse(d.val);saveLocal();sets();if(d.o==='se'){ding();ding(false,.7)}}
   else if(d.fc){const f=+d.fc;FP=FP.includes(f)?FP.filter(x=>x!==f):[...FP,f];facDraw()}else if(b.id==='fgo')facSave();else if(b.id==='fac'||b.id==='fac2'){if(W.length)facSheet()}
   else if(b.id==='goMain')due().length?review():play(cur());else if(b.id==='x')closeStudy();else if(b.id==='more'){LN+=200;list()}
   else if(b.id==='reset')openSheet('<h2>記録をすべて消しますか？</h2><p style="margin-top:8px">覚えた語、ステージ、日ごとの記録が消えます。ほかの端末の記録も消え、元に戻せません。</p><div class="btns"><button class="btn" data-close>やめる</button><button class="btn" id="resetGo" style="color:var(--ng)">消す</button></div>');

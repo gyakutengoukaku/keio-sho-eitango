@@ -186,7 +186,7 @@ r("""</div><button class="idk" data-c="-1">わからない</button>`);
   setActs([['わからない','idk',()=>pick(-1)]]);""")
 r("const ik=$('.idk');if(ik){ik.disabled=true;ik.textContent=out?'時間切れ':ok?'正解':id<0?'わからない':'不正解'}","showMemo(w)")
 r("if(ok)setTimeout(()=>{if(my===qNo&&ph==='a')next()},550);else setActs(","if(ok)setTimeout(()=>{if(my===qNo&&ph==='a'&&!$('#sheet').classList.contains('on'))next()},S.nt*1000);setActs(ok?[]:")
-r("+o('voice',","+o('nt','正解のあと次へ進むまで',[[.5,'0.5秒'],[.8,'0.8秒'],[1.2,'1.2秒'],[2,'2秒']])+o('se','正解の音（シンセサイザー）',[['a','きらめき'],['b','やわらか'],['c','レトロ'],[0,'なし']])+o('voice',")
+r("+o('voice',","+o('nt','正解のあと次へ進むまで',[[.5,'0.5秒'],[.8,'0.8秒'],[1.2,'1.2秒'],[2,'2秒']])+o('se','正解・不正解の音',[['a','きらめき'],['b','やわらか'],['c','レトロ'],[0,'なし']])+o('voice',")
 r("const head=w=>`${posB(w)}<div","const head=(w,q)=>`${posB(w)}<div");r('<div class="ipa"><span','<div class="ipa">${q?posB(w):""}<span')
 r('${head(w)}<p class="ask" id="ask">','${head(w,1)}<p class="ask" id="ask">');r('stage(`<div class="hdw">${head(w,1)}','stage(`<div class="hdw qz">${head(w,1)}');r("S={tl:3,","S={tl:3,nt:.8,")
 r("ST[k]=Math.max(ST[k]||0,star);save();","save();")
@@ -207,18 +207,20 @@ r("<p class=\"tip\">タップで意味を見る</p>","<p class=\"tip\">タップ
 r("`入試まで<b>${l}</b>日`","`入試まで<br><b>${l}</b> 日`")
 # ---- 正解音: 音源ファイルは使わず、その場でシンセサイザーの波形を合成する
 r("async function say(","""// [波形, 音の高さ(Hz)の並び, 間隔(秒), 余韻(秒), 音量, フィルター(開始Hz, 終わりHz)]
-const TONE={a:['sawtooth',[659.26,987.77,1318.51],.055,.34,.25,[7000,900]],b:['triangle',[392,587.33,783.99],.07,.42,.24,[3200,900]],c:['square',[783.99,1046.5,1567.98],.05,.2,.22,[9000,3500]]};
+const TONE={a:['sawtooth',[659.26,987.77,1318.51],.055,.34,.25,[7000,900]],b:['triangle',[392,587.33,783.99],.07,.42,.24,[3200,900]],c:['square',[783.99,1046.5,1567.98],.05,.2,.22,[9000,3500]],
+  // 不正解は低い2音で下がる。1文字目が同じ組どうしで対になる
+  ax:['sawtooth',[311.13,233.08],.11,.3,.3,[2400,500]],bx:['triangle',[329.63,246.94],.12,.36,.3,[1800,600]],cx:['square',[261.63,196],.09,.2,.24,[3000,1200]]};
 function synth(c,k,t){const [ty,fs,gap,dec,vol,[f0,f1]]=TONE[k],out=c.createGain(),lp=c.createBiquadFilter(),end=t+gap*(fs.length-1)+dec;
   lp.type='lowpass';lp.Q.value=k==='a'?4:1;lp.frequency.setValueAtTime(f0,t);lp.frequency.exponentialRampToValueAtTime(f1,end);lp.connect(out);out.connect(c.destination);
-  const d=c.createDelay(.3),g=c.createGain();d.delayTime.value=.11;g.gain.value=k==='c'?.12:.24;out.connect(d);d.connect(g);g.connect(c.destination);   // 軽いこだま
+  k=k[0];const d=c.createDelay(.3),g=c.createGain();d.delayTime.value=.11;g.gain.value=k==='c'?.12:.24;out.connect(d);d.connect(g);g.connect(c.destination);   // 軽いこだま
   fs.forEach((f,i)=>{const s=t+i*gap,e=c.createGain();e.gain.setValueAtTime(.0001,s);e.gain.exponentialRampToValueAtTime(vol,s+.008);e.gain.exponentialRampToValueAtTime(.0001,s+dec);e.connect(lp);
     for(const det of k==='c'?[0]:[-7,7]){const o=c.createOscillator();o.type=ty;o.frequency.value=f;o.detune.value=det;o.connect(e);o.start(s);o.stop(s+dec+.02)}})}
-const ding=()=>{if(!S.se)return;const c=ac();if(c)try{synth(c,S.se,c.currentTime+.005)}catch(e){}};
+const ding=(ok=true,wait=0)=>{if(!S.se)return;const c=ac();if(c)try{synth(c,S.se+(ok?'':'x'),c.currentTime+.005+wait)}catch(e){}};
 async function say(""")
 r("S={tl:3,","S={tl:3,se:'a',")
-r("showMemo(w)\n","showMemo(w);if(ok)ding();\n")
-r("ph='a';mark(w,ok,0);","ph='a';mark(w,ok,0);if(ok)ding();")
-r("else if(d.o){S[d.o]=JSON.parse(d.val);saveLocal();sets()}","else if(d.o){S[d.o]=JSON.parse(d.val);saveLocal();sets();if(d.o==='se')ding()}")
+r("showMemo(w)\n","showMemo(w);ding(ok);\n")
+r("ph='a';mark(w,ok,0);","ph='a';mark(w,ok,0);ding(ok);")
+r("else if(d.o){S[d.o]=JSON.parse(d.val);saveLocal();sets()}","else if(d.o){S[d.o]=JSON.parse(d.val);saveLocal();sets();if(d.o==='se'){ding();ding(false,.7)}}")
 # ---- 銀杏の葉(全画面で使う印)と、夕暮れの並木
 i=js.index("// 銀杏並木。");j=js.index("function home()")
 js=js[:i]+"""const leaf=(c='',st='',p)=>`<svg class="leaf ${c}" style="${st}" viewBox="0 0 48 44" aria-hidden="true">${p?`<defs><linearGradient id="${p[0]}" x1="0" y1="1" x2="0" y2="0"><stop offset="${p[1]}" stop-color="#f1c400"/><stop offset="${p[1]}" stop-color="transparent"/></linearGradient></defs>`:''}<path d="M24 32C17 30 7 28 1.500 17C4 8 13 2.500 22 3Q23 5 24 9Q25 5 26 3C35 2.500 44 8 46.500 17C41 28 31 30 24 32z"/>${p?`<path style="fill:url(#${p[0]});stroke:none" d="M24 32C17 30 7 28 1.500 17C4 8 13 2.500 22 3Q23 5 24 9Q25 5 26 3C35 2.500 44 8 46.500 17C41 28 31 30 24 32z"/>`:''}<path d="M24 31Q24 38 28 42"/></svg>`;
