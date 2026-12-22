@@ -187,8 +187,10 @@ function mergeMeta(m){if(!m)return;
   if(m.fac&&(m.ft||0)>(S.ft||0)){S.fac=m.fac;S.ft=m.ft;if(W.length)setFac()}}
 function mergeP(p){for(const[k,v]of Object.entries(p||{}))if((v.t||0)>=RST&&(!P[k]||(v.t||0)>(P[k].t||0)))P[k]={...v}}
 async function pull(){const q=await db.collection('data/users/'+uid).get();const m=q.docs.find(d=>d.id==='meta');mergeMeta(m&&m.data());
-  const seen=new Set();q.docs.forEach(d=>{seen.add(d.id);if(d.id!=='meta')mergeP(d.data().p)});
-  Object.keys(P).forEach(k=>{const c='p'+(k%10);if(!seen.has(c))dirty.add(c)});if(Object.keys(P).length&&!m)dirty.add('meta');saveLocal()}
+  const C={};q.docs.forEach(d=>{if(d.id!=='meta'){const p=d.data().p||{};Object.assign(C,p);mergeP(p)}});
+  // 圏外や保存の途中で閉じて、この端末にだけ残っている記録はクラウドへ上げ直す
+  for(const k in P)if(!C[k]||(P[k].t||0)>(C[k].t||0))dirty.add('p'+(k%10));
+  const c=m&&m.data()||{},cd=c.D||{},cs=c.ST||{};if(Object.keys(D).some(d=>D[d].n>((cd[d]||{}).n||0))||Object.keys(ST).some(k=>ST[k]>(cs[k]||0))||(S.ft||0)>(c.ft||0)||RST>(c.rst||0))dirty.add('meta');saveLocal()}
 async function flush(){if(!db||!ready||busy)return;busy=true;let k;
   try{while(dirty.size){k=[...dirty][0];dirty.delete(k);const ref=db.doc('data/users/'+uid+'/'+k),sn=await ref.get();
       if(k==='meta'){if(sn.exists)mergeMeta(sn.data());const ds={};Object.keys(D).sort().slice(-90).forEach(d=>ds[d]=D[d]);await ref.set({D:ds,ST,rst:RST,fac:S.fac||[0],ft:S.ft||0})}
