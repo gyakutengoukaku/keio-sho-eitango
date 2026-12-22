@@ -71,6 +71,22 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card)
 .fs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:12px}.fs button{background:var(--soft);border-radius:16px;text-align:left;font:600 18px/1.3 var(--mi);padding:7px 12px}.fs small{display:block;font:400 14px/1.3 var(--ja);color:var(--sub)}.fs [aria-pressed=true]{background:var(--nv);color:#fff;box-shadow:inset 0 0 0 2px light-dark(#001e62,#f1c400)}.fs [aria-pressed=true] small{color:#fff}
 .err{background:var(--ngb);padding:14px;border-radius:12px;margin:14px}
 #typ{font:600 24px var(--en);text-align:center;letter-spacing:.04em;margin-top:10px}
+/* 起動の演出「門が開く」: 夜の門の前に入試までの日数 → 合わせ目に光 → 扉が開いて銀杏並木。動かすのは位置・回転・拡大・透明度だけ(スマホで滑らか) */
+#op{position:absolute;inset:0;z-index:60;color:#fff;overflow:hidden;cursor:pointer;perspective:900px;--so:cubic-bezier(.16,1,.3,1)}
+#op .dr{position:absolute;top:0;bottom:0;width:50.2%;background:linear-gradient(#000d2c,#001a55 46%,#000f35);backface-visibility:hidden}#op .l{left:0;transform-origin:0 50%}#op .r{right:0;transform-origin:100% 50%}
+#op .dr::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,#ffffff00 0 26px,#ffffff0d 26px 27px,#00061c66 27px 29px)}#op .dr::after{content:"";position:absolute;top:0;bottom:0;width:46%;opacity:.0;background:linear-gradient(90deg,#f1b82f00,#f1b82f6b);animation:og 1s .55s ease-out both}#op .l::after{right:0}#op .r::after{left:0;transform:scaleX(-1)}
+#op .sm{position:absolute;left:50%;top:0;bottom:0;width:2px;margin-left:-1px;background:linear-gradient(#ffd84a00,#ffe9b0 30%,#fff6d8 50%,#ffe9b0 70%,#ffd84a00);animation:os .95s .4s cubic-bezier(.6,0,.2,1) both}
+#op .tx{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;padding-top:25vh;text-align:center}#op .tx>*{position:relative}
+#op .tx::before{content:"";position:absolute;left:50%;top:calc(25vh - 40px);width:340px;height:330px;margin-left:-170px;background:radial-gradient(closest-side,#001a55 55%,#001a5500)}
+#op h2{font:600 24px/1.4 var(--mi);letter-spacing:.06em;animation:oc .7s .05s var(--so) both}#op p{font-size:16px;letter-spacing:.1em;color:#cfd8f0;margin-top:6px;animation:oc .7s .15s var(--so) both}
+#op b{display:block;font:600 148px/.92 var(--ga);color:var(--gd);margin-top:30px;font-variant-numeric:tabular-nums;position:relative;animation:on .9s .1s var(--so) both}#op b i{position:absolute;left:100%;bottom:.55em;margin-left:8px;font:600 22px/1 var(--mi);color:#fff}#op b.t{font:600 40px/1.4 var(--mi);margin-top:44px;color:#fff}#op small{font:600 18px/1.4 var(--mi);letter-spacing:.1em;margin-top:14px;animation:oc .7s .25s var(--so) both}
+#op.out{pointer-events:none}#op.out .tx{animation:oq .24s ease-in forwards}#op.out .sm{animation:ob .34s ease-out forwards}#op.out .l{animation:odl 1.2s .06s cubic-bezier(.5,0,.15,1) forwards}#op.out .r{animation:odr 1.2s .06s cubic-bezier(.5,0,.15,1) forwards}#op.out .dr::after{animation:none;opacity:1}
+@keyframes og{to{opacity:1}}@keyframes os{from{opacity:0;transform:scaleY(0)}}@keyframes oc{from{opacity:0;transform:translateY(12px)}}@keyframes on{from{opacity:0;transform:scale(1.14)}}
+@keyframes oq{to{opacity:0;transform:scale(1.05)}}@keyframes ob{to{opacity:0;transform:scaleX(26)}}@keyframes odl{to{transform:rotateY(-96deg)}}@keyframes odr{to{transform:rotateY(96deg)}}
+.hero::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 70%,#fff3cf,#ffe2a0aa 30%,#ffe2a000 75%);opacity:0;pointer-events:none}.in .hero::after{animation:ofs 1.25s .1s ease-out}@keyframes ofs{from{opacity:1}to{opacity:0}}
+.in #av{animation:oa 1.9s cubic-bezier(.16,1,.3,1) both}@keyframes oa{from{transform:scale(1.34)}}.in :is(.hero .t,.pg,.go,.modes,nav){animation:ou .8s var(--d) cubic-bezier(.16,1,.3,1) both}.in .hero .t{--d:.5s}.in .pg{--d:.56s}.in .go{--d:.62s}.in .modes{--d:.68s}.in nav{--d:.74s}@keyframes ou{from{opacity:0;transform:translateY(26px)}}
+#av{transform-origin:50% 70%}.fl{position:absolute;inset:0;pointer-events:none;overflow:hidden}.fl svg{position:absolute;top:24%;animation:ofl linear both}@keyframes ofl{0%{opacity:0;transform:translate(0,0) rotate(0)}12%{opacity:1}80%{opacity:1}to{opacity:0;transform:translate(var(--x),var(--y)) rotate(var(--r))}}
+@media(prefers-reduced-motion:reduce){#op,.fl{display:none}.in *{animation:none!important}}
 #rot{display:none}@media(orientation:landscape) and (max-height:480px) and (pointer:coarse){#rot{display:grid;place-items:center;position:fixed;inset:0;z-index:50;background:var(--nv);color:#fff;font:600 20px/1.5 var(--mi)}}
 @media(max-height:700px){.ch button{min-height:52px;font-size:18px}.go{min-height:68px}.hero{min-height:170px}}
 @media(max-height:600px){.word,.word.l{font-size:33px}.ch button{min-height:46px;font-size:16px}.ch{gap:6px}.rh h3 b{font-size:58px}#stage{padding-top:4px}.days b{font-size:46px}.hero{min-height:130px}}
@@ -79,6 +95,7 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card)
 IC={'home':'<path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/>','map':'<path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/>','list':'<path d="M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2zM9 9h6M9 13h6"/>','set':'<path d="M5 20v-7h3v7zM10.500 20V9h3v11zM16 20V4h3v16z"/>'}
 BODY='''
 <div id="app">
+<div id="op" aria-hidden="true"><div class="dr l"></div><div class="dr r"></div><div class="sm"></div><div class="tx" id="opt"></div></div>
 <section class="view on" id="v-home">
 <div class="hero"><svg id="av" preserveAspectRatio="xMidYMax slice" viewBox="0 0 390 420" role="img" aria-label="銀杏並木。覚えた割合だけ木が黄色くなる"></svg>
 <div class="t"><div><h1>最高水準英単語</h1><button id="fac" aria-label="志望学部を変える">商学部</button></div><div class="days" id="days"></div></div></div>
@@ -253,6 +270,23 @@ r("<h3>わかった語 ${ids.length-r.bad.length} / ${ids.length}</h3>","<h3>わ
 r("<h3>${ok} / ${n} 正解</h3>","<h3>正解<b>${ok}<small> / ${n}</small></b></h3>")
 r("<h3>あと${r.bad.length}語</h3>","<h3>クリアまで<b>${r.bad.length}<small> 語</small></b></h3>")
 r("$('#q').addEventListener","document.addEventListener('touchstart',()=>{},{passive:true});   // iOSで:active(押した反応)を効かせる\n$('#q').addEventListener")
+# ---- 起動の演出
+r("function setFac()","""let OPT=0;const T0=performance.now();
+// 門の前の文字。受験する学部・試験日・残り日数。数字は大きい方から数え下ろして、残り日数で止める
+function opening(){const o=$('#op');if(!S.op||matchMedia('(prefers-reduced-motion:reduce)').matches){o.remove();return}
+  const l=S.fac&&S.fac.length?left():-1,f=l>=0&&facs1().find(f=>Math.round((new Date(2027,1,FD[f])-pd(today()))/864e5)===l);o.onclick=()=>openUp(true);
+  if(l<0){$('#opt').innerHTML='<b class="t">最高水準英単語</b><small>慶應合格のための単語帳</small>';return}
+  $('#opt').innerHTML=`<h2>慶應義塾大学 ${FN[f]}</h2><p>2027年2月${FD[f]}日の入試${l?'まで':'当日'}</p><b><span>${l}</span><i>日</i></b>`;
+  const b=$('#opt b span'),n=Math.min(45,Math.max(8,l)),t0=T0+120;const st=()=>{if(!b.isConnected)return;const q=Math.min(1,Math.max(0,(performance.now()-t0)/850));b.textContent=l+Math.round(n*(1-q)**3);if(q<1)requestAnimationFrame(st)};st()}
+function openUp(now){const o=$('#op');if(!o||o.classList.contains('out')||(!L.length&&!now))return;clearTimeout(OPT);if(now&&!L.length){o.remove();return}
+  o.classList.add('out');const a=$('#app');a.classList.add('in');
+  const f=document.createElement('div');f.className='fl';f.innerHTML=[...Array(9)].map((_,i)=>{const s=12+Math.random()*13;return leaf('g',`left:${5+i*10+Math.random()*6}%;width:${s}px;height:${s*.92}px;--x:${(Math.random()*90-45)|0}px;--y:${(260+Math.random()*170)|0}px;--r:${(Math.random()*560-280)|0}deg;animation-duration:${(2.2+Math.random()*1.5).toFixed(2)}s;animation-delay:${(.25+Math.random()*.7).toFixed(2)}s`)}).join('');$('.hero').append(f);
+  setTimeout(()=>o.remove(),1300);setTimeout(()=>a.classList.remove('in'),2400);setTimeout(()=>f.remove(),4800)}
+function setFac()""")
+r("setFac();go('home');if(!S.fac)facSheet(true);","setFac();go('home');if(!S.fac)facSheet(true);if($('#op')){clearTimeout(OPT);OPT=setTimeout(openUp,Math.max(0,1450-performance.now()+T0))}")
+r("loadLocal();\nfetch","loadLocal();opening();\nfetch")
+r("+o('voice',","+o('op','起動の演出',[[1,'あり'],[0,'なし']])+o('voice',")
+r("S={tl:3,","S={tl:3,op:1,")
 head=s[:s.index('<style>')]
 head=re.sub(r'<meta name="claude:search"[^>]*>','<meta name="claude:search" content="慶應義塾大学を受ける人のための英単語アプリ。志望学部を選ぶと、その学部の過去問に出た難しい語を大事な順に並べた単語帳になる。スマホの縦画面専用で、復習とステージを1つのボタンから始め、4択・言い換え・つづり・カードで覚える。紺と黄と赤、覚えるほど色づく銀杏並木の画面。難単語アプリ、学部別単語帳、フラッシュカード。">',head)
 head=re.sub(r'<link[^>]*fonts\.g[^>]*>\n?','',head)   # フォントは外から取らず、下で中に埋め込む
