@@ -56,9 +56,9 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card)
 .memo{margin:10px 0;padding:.75em .8em;border-left:5px solid var(--gd);background:var(--soft);border-radius:10px;text-align:left;font-size:18px;color:var(--ink)}.memo h4{margin:0 0 6px;font-size:14px;color:var(--sub)}.memo p{margin:0;line-height:1.55;font-weight:500}
 .mp{display:flex;flex-wrap:wrap;align-items:center;gap:.3em .35em;margin-bottom:.45em}.mp>span{background:var(--card);border:1.5px solid var(--line);border-radius:.45em;padding:.2em .55em;text-align:center;line-height:1.3}.mp b{display:block;font:800 1.2em/1.2 Inter,sans-serif}.mp small{display:block;font-size:.85em;font-weight:700;color:var(--sub)}.mp i{font-style:normal;font-weight:900;color:var(--sub)}
 .memo .mc{font-size:1.15em;font-weight:900;line-height:1.4;margin-top:.2em}.memo .mc::before{content:'→ '}.memo .mn{font-size:.85em;color:var(--sub);margin-top:.35em}
-.qz{flex:1;min-height:0;margin:0;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center}.qz>*{flex:none}.qz .ipa .pos{display:none}
+.qz{flex:1;min-height:0;margin:0;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center}.qz>*{flex:none}.qz .word,.qz .ipa{animation:fi .12s ease-out}.qz .ipa .pos{display:none}
 .qz #ask{flex:1 1 0;min-height:0;max-height:250px;width:100%;margin:10px 0 4px;overflow:hidden;display:flex;flex-direction:column;justify-content:center;background:var(--soft);border-left:5px solid var(--gd);border-radius:10px;font-size:16px}
-#ask .memo{margin:0;padding:.4em .7em;border:0;background:none;animation:fi .25s ease-out}#ask .memo h4,#ask .mn{display:none}@keyframes fi{from{opacity:0}}@media(prefers-reduced-motion:reduce){#ask .memo{animation:none}}
+#ask .memo{margin:0;padding:.4em .7em;border:0;background:none;animation:fi .12s ease-out}#ask .memo h4,#ask .mn{display:none}@keyframes fi{from{opacity:0}}@media(prefers-reduced-motion:reduce){#ask .memo,.qz .word,.qz .ipa{animation:none}}
 @media(max-height:700px){.qz>.pos,.qz .dots{display:none}.qz .ipa .pos{display:inline-flex}.qz .word{margin-top:0}.qz~.ch{gap:7px}.qz~.ch button{min-height:50px;padding:5px 12px}}
 @media(max-height:600px){.qz #ask{margin:6px 0 0}.qz .word{margin-bottom:0}.qz~.tb{margin:5px 0 6px}.qz~.ch{gap:5px}.qz~.ch button{min-height:42px;padding:3px 10px}}
 .mean{font-size:22px;font-weight:900;line-height:1.45}.row{border-top:1px solid var(--line);padding:9px 0;text-align:left}.row h4{margin:0 0 2px;font-size:13px;color:var(--sub)}.row p{line-height:1.5}.row .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}
@@ -185,15 +185,15 @@ r("""</div><button class="idk" data-c="-1">わからない</button>`);
   setActs([]);""","""</div>`);
   setActs([['わからない','idk',()=>pick(-1)]]);""")
 r("const ik=$('.idk');if(ik){ik.disabled=true;ik.textContent=out?'時間切れ':ok?'正解':id<0?'わからない':'不正解'}","showMemo(w)")
-r("if(ok)setTimeout(()=>{if(my===qNo&&ph==='a')next()},550);else setActs(","if(ok)setTimeout(()=>{if(my===qNo&&ph==='a'&&!$('#sheet').classList.contains('on'))next()},(S.nx||2)*1000);setActs(")
-r("+o('voice',","+o('nx','正解のあと次へ進むまで',[[1,'1秒'],[2,'2秒'],[3,'3秒']])+o('voice',")
+r("if(ok)setTimeout(()=>{if(my===qNo&&ph==='a')next()},550);else setActs(","if(ok)setTimeout(()=>{if(my===qNo&&ph==='a'&&!$('#sheet').classList.contains('on'))next()},S.nt*1000);setActs(ok?[]:")
+r("+o('voice',","+o('nt','正解のあと次へ進むまで',[[.5,'0.5秒'],[.8,'0.8秒'],[1.2,'1.2秒'],[2,'2秒']])+o('voice',")
 r("const head=w=>`${posB(w)}<div","const head=(w,q)=>`${posB(w)}<div");r('<div class="ipa"><span','<div class="ipa">${q?posB(w):""}<span')
-r('${head(w)}<p class="ask" id="ask">','${head(w,1)}<p class="ask" id="ask">');r('stage(`<div class="hdw">${head(w,1)}','stage(`<div class="hdw qz">${head(w,1)}');r("S={tl:3,","S={tl:3,nx:2,")
+r('${head(w)}<p class="ask" id="ask">','${head(w,1)}<p class="ask" id="ask">');r('stage(`<div class="hdw">${head(w,1)}','stage(`<div class="hdw qz">${head(w,1)}');r("S={tl:3,","S={tl:3,nt:.8,")
 r("ST[k]=Math.max(ST[k]||0,star);save();","save();")
 r("[['閉じる','',closeStudy],...(c>=0?","[['今日はここまで','',closeStudy],...(c>=0?")
 r("more?[`続けて復習（${more}）`,'pri',review]:['閉じる','pri',closeStudy]","...(more?[[`続けて復習（${more}）`,'pri',review]]:r.redo&&cur()>=0?[[`ステージ${cur()+1}へ`,'pri',()=>play(cur())]]:[['閉じる','pri',closeStudy]])")
 r("[...(r.bad.length?[['苦手をカードで','',","[...(r.redo&&!r.bad.length?[['今日はここまで','',closeStudy]]:[]),...(r.bad.length?[['苦手をカードで','',")
-r("""if(t.id==='sheet')closeSheet();else if(t.closest('#cd'))flip();return}""","""if(t.id==='sheet'){if(!$('#fgo')||FE)closeSheet()}else if(t.closest('#cd')){if(Date.now()-SW>400)flip()}else if(ph==='a'&&t.closest('#stage')&&$('#acts .pri'))next();return}""")
+r("""if(t.id==='sheet')closeSheet();else if(t.closest('#cd'))flip();return}""","""if(t.id==='sheet'){if(!$('#fgo')||FE)closeSheet()}else if(t.closest('#cd')){if(Date.now()-SW>400)flip()}else if(ph==='a'&&t.closest('#stage')&&($('#acts .pri')||$('.ch .ok')))next();return}""")
 r("else if(b.id==='goRev')review();else if(b.id==='goStage')play(cur());","else if(d.fc){const f=+d.fc;FP=FP.includes(f)?FP.filter(x=>x!==f):[...FP,f];facDraw()}else if(b.id==='fgo')facSave();else if(b.id==='fac'||b.id==='fac2'){if(W.length)facSheet()}\n  else if(b.id==='goMain')due().length?review():play(cur());")
 r("ST[k]?`クリア済み。最初のテストの最高は${ST[k]-1}語正解`:CH[chapOf(k)][1]","(cleared(k)?'クリア済み・':'')+CH[chapOf(k)]+'語'")
 r("${ST[k]?'もう一度':'はじめる'}","${cleared(k)?'もう一度':'はじめる'}")
