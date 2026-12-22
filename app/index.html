@@ -113,6 +113,8 @@ b,strong{font-weight:600}
 .hero2 .ltn{color:#ecdcb4!important}
 header{background:#010718!important}
 </style>
+<style id="bkcss">.bkl{display:grid;gap:6px;margin-top:8px}.bkl label{display:flex!important;align-items:center;gap:10px;min-height:48px;padding:0 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);font-size:15px;font-weight:600;flex-direction:row!important}
+.bkl input{width:22px;height:22px;accent-color:var(--kb);flex:none;margin:0}.bkl em{margin-left:auto;font-style:normal;font-weight:400;font-size:12px;color:var(--sub);white-space:nowrap}.bkn{font-size:13px;color:var(--sub);margin:6px 2px 0}</style>
 </head>
 <body>
 <div id="op" aria-hidden="true"><div class="cam"><picture><source media="(orientation:landscape)" srcset="op/ha.webp"><img src="op/a.webp" alt=""></picture><picture class="b"><source media="(orientation:landscape)" srcset="op/h.webp"><img src="op/b.webp" alt=""></picture></div>
@@ -504,6 +506,7 @@ button.ng{border-color:var(--C)!important;background:color-mix(in srgb,var(--C) 
 <label>テストの形式<select id="sTest"><option value="ej">英語→意味</option><option value="je">意味→英語</option><option value="mix">ミックス</option></select></label>
 <label>発音<select id="sVoice"><option value="auto">問題やカードが出たらすぐ読む</option><option value="tap">ボタンを押したときだけ</option></select></label>
 
+<div class="grp" id="bkg">終えた単語帳<span>チェックした単語帳に載っている語は、覚えた語として扱い、新しく出したり復習に出したりしません（網羅率には入ります）。ミス帳と過去問で登録した語は出ます。</span><div id="bkl" class="bkl"></div></div>
 <label>学年<span>入試までの日数と1日の目安がこの学年に合わせて変わります（入試日は2/14ごろで計算）。</span><select id="sGr"><option value="1">高1</option><option value="2">高2</option><option value="3">高3・既卒</option></select></label>
 <label>起動時の演出<span>アプリを開いたときの約4秒の演出。タップで省略できます。</span><select id="sOp"><option value="1">あり</option><option value="0">なし</option></select></label>
 <label>読み上げの速さ<select id="sRate"><option value="0.85">ゆっくり</option><option value="1">ふつう</option><option value="1.15">はやめ</option></select></label>
@@ -539,7 +542,9 @@ const fmt=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
 const today=()=>fmt(new Date());
 const parse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const daysBetween=(a,b)=>Math.round((parse(b)-parse(a))/864e5);
-const st=id=>P[id]||{r:'N'};
+let BOOKS={},DONE=new Set();const DONEP={r:'A',s:9999,l:'2999-01-01',f:'2999-01-01',dn:1};
+function setDone(){DONE=new Set();(S.done||[]).forEach(k=>((BOOKS[k]||{}).ids||[]).forEach(i=>DONE.add(i)))}
+const st=id=>DONE.has(id)?DONEP:(P[id]||{r:'N'});
 const first=m=>(m||'').split('；')[0];
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
 function toast(msg){const el=$('#toast');el.textContent=msg;el.classList.remove('on');void el.offsetWidth;el.classList.add('on');clearTimeout(toast.t);toast.t=setTimeout(()=>el.classList.remove('on'),2600)}
@@ -749,10 +754,10 @@ function record(id,correct,ms){
 }
 function plan(){
   const t=today(), d=parse(t);
-  const all=W.filter(w=>{const p=P[w.id];return p&&p.r!=='N'&&p.l&&p.l!==t&&daysBetween(p.l,t)>=ivl(p)}).map(w=>w.id).sort((a,b)=>R(P[a],t)-R(P[b],t));
+  const all=W.filter(w=>{const p=P[w.id];return p&&!DONE.has(w.id)&&p.r!=='N'&&p.l&&p.l!==t&&daysBetween(p.l,t)>=ivl(p)}).map(w=>w.id).sort((a,b)=>R(P[a],t)-R(P[b],t));
   const due=all.slice(0,+S.maxRev||200);
   const tm=fmt(new Date(d.getFullYear(),d.getMonth(),d.getDate()+1));
-  const tomorrow=W.filter(w=>{const p=P[w.id];return p&&p.r!=='N'&&p.l&&daysBetween(p.l,tm)>=ivl(p)}).length-due.length;
+  const tomorrow=W.filter(w=>{const p=P[w.id];return p&&!DONE.has(w.id)&&p.r!=='N'&&p.l&&daysBetween(p.l,tm)>=ivl(p)}).length-due.length;
   const learned=W.filter(w=>{const p=P[w.id];return p&&p.r!=='N'&&p.l});
   const avg=learned.length?learned.reduce((a,w)=>a+R(P[w.id],t),0)/learned.length:null;
   return {due,over:all.length-due.length,tomorrow:Math.max(0,tomorrow),avg};
@@ -767,7 +772,7 @@ const stageIds=k=>W.slice(k*SZ,k*SZ+SZ).map(w=>w.id);
 const floorOf=k=>Math.floor(k*FLOORS/NST);
 function floorStages(f){const ks=[];for(let k=0;k<NST;k++)if(floorOf(k)===f)ks.push(k);return ks}
 function curStage(){for(let k=0;k<NST;k++)if(!ST.stages[k])return k;return NST}
-function initStages(){for(let k=0;k<NST;k++)if(!ST.stages[k]&&stageIds(k).every(id=>P[id]&&P[id].r!=='N'&&P[id].l))ST.stages[k]=1}
+function initStages(){for(let k=0;k<NST;k++)if(!ST.stages[k]&&stageIds(k).every(id=>{const q=st(id);return q.r!=='N'&&q.l}))ST.stages[k]=1}
 const starTxt=n=>'★'.repeat(n)+'☆'.repeat(3-n);
 function lvMix(ids){const c={};ids.forEach(id=>{const l=RAW[id].lv;c[l]=(c[l]||0)+1});return Object.entries(c).sort((a,b)=>b[1]-a[1])}
 
@@ -783,7 +788,7 @@ function countdown(){const a=Math.round((new Date(...EXAM)-parse(today()))/864e5
 let AF=0;
 const known=()=>W.filter(w=>{const r=st(w.id).r;return r==='A'||r==='B'}).length;
 function streakN(){const t=today();let n=0;const d=parse(t);if(!ST.days[t])d.setDate(d.getDate()-1);while(ST.days[fmt(d)]){n++;d.setDate(d.getDate()-1)}return n}
-function render(){setExam();renderQuote();
+function render(){setExam();setDone();renderQuote();
   countdown();
   if(!W.length)return;
   const cur=curStage(), done=Object.keys(ST.stages).length, kn=known(), td=(ST.days[today()]||{n:0}).n;
@@ -952,7 +957,7 @@ function diagEnd(){
 
 /* ---------- flashcards ---------- */
 let FL=null;
-function flash(ids){preIds(ids);FL={q:[...ids],i:0,ok:[],ng:[],all:[...ids]};phase='flash';open();showFlash()}
+function flash(ids){if(DONE.size){ids=ids.filter(id=>!DONE.has(id));if(!ids.length){toast('終えた単語帳の語だけなので、出す語がありません');return}}preIds(ids);FL={q:[...ids],i:0,ok:[],ng:[],all:[...ids]};phase='flash';open();showFlash()}
 function flashHTML(w,flip){
   const je=S.rg&&S.rg.dir==='je';
   const front=je?`${tags(w)}<div class="mean" style="margin-top:28px;font-size:26px;text-align:center">${esc(w.m)}</div>`:head(w);
@@ -1029,7 +1034,7 @@ function cardAnswer(ok){
 }
 
 /* quiz */
-function quiz(ids,kind,label,done){preIds(ids);RUN={ids:shuffle(ids),i:0,ok:0,wrongs:[],kind,label,done};phase='test';open();showQ()}
+function quiz(ids,kind,label,done){if(DONE.size&&/^(diag|free|stage|exam)$/.test(kind)){ids=ids.filter(id=>!DONE.has(id));if(!ids.length){toast('終えた単語帳の語だけなので、出す語がありません');return}}preIds(ids);RUN={ids:shuffle(ids),i:0,ok:0,wrongs:[],kind,label,done};phase='test';open();showQ()}
 /* v14 */
 function lev(a,b){if(Math.abs(a.length-b.length)>2)return 9;const m=a.length,n=b.length;let pr=Array.from({length:n+1},(_,j)=>j);for(let i=1;i<=m;i++){const cu=[i];for(let j=1;j<=n;j++)cu[j]=Math.min(pr[j]+1,cu[j-1]+1,pr[j-1]+(a[i-1]===b[j-1]?0:1));pr=cu}return pr[n]}
 function bgr(s){const o=new Set();for(let i=0;i<s.length-1;i++)o.add(s.slice(i,i+2));return o}
@@ -1132,7 +1137,8 @@ async function aiFeedback(ids,out){
 /* ---------- flows ---------- */
 function playStage(k){
   $('#sheet').classList.remove('on');
-  const ids=stageIds(k); FLOW={k,first:null,prevFloor:floorOf(curStage()>=NST?NST-1:curStage())};
+  if(DONE.size&&stageIds(k).every(id=>DONE.has(id))){ST.stages[k]=ST.stages[k]||1;ST.skip[k]=1;saveMeta();render();toast('このステージは終えた単語帳の語だけなので、クリア済みにしました');return}
+  const ids=stageIds(k).filter(id=>!DONE.has(id)); FLOW={k,first:null,prevFloor:floorOf(curStage()>=NST?NST-1:curStage())};
   quiz(ids,'stage',`ステージ${k+1}`,r=>{
     FLOW.first={ok:r.ok,n:r.ids.length,wrongs:[...r.wrongs]};
     if(!r.wrongs.length)return stageClear();
@@ -1451,12 +1457,20 @@ function askGrade(){if(S.gr||document.getElementById('grq'))return;const d=new D
   el.innerHTML=`<div class="gb"><h3>いま何年生ですか？</h3><p>入試までの日数と、1日に進める語数の目安を合わせます。あとから設定で変えられます。</p>${['3','2','1'].map(g=>`<button data-g="${g}">${GRN[g]}<em>${ay+1+(3-g)}年2月の入試${g==='3'?'':'（目安）'}</em></button>`).join('')}</div>`;
   el.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;el.remove();setOpt('gr',b.dataset.g);syncControls()});
   document.body.appendChild(el)}
+
+function renderBooks(){const el=document.getElementById('bkl');if(!el)return;const on=new Set(S.done||[]);
+  el.innerHTML=Object.entries(BOOKS).map(([k,b])=>`<label><input type="checkbox" data-bk="${k}"${on.has(k)?' checked':''}><span>${esc(b.n)}</span><em>このアプリの${b.ids.length.toLocaleString()}語</em></label>`).join('')+`<p class="bkn" id="bkn"></p>`;
+  const n=DONE.size;$('#bkn').textContent=n?`合わせて ${n.toLocaleString()}語 を外しています（全${W.length.toLocaleString()}語中）`:'単語帳のつづりと完全に一致する語だけを外します。'}
+document.addEventListener('change',e=>{const c=e.target.closest&&e.target.closest('[data-bk]');if(!c)return;
+  const v=[...document.querySelectorAll('[data-bk]:checked')].map(x=>x.dataset.bk);S.done=v;S.mt=Date.now();setDone();initStages();saveMeta();render();renderBooks()});
+fetch('books.json').then(r=>r.ok?r.json():{}).then(j=>{BOOKS=j||{};setDone();if(W.length){initStages();render()}renderBooks()}).catch(()=>{});
 /* ---------- boot ---------- */
 loadLocal(); migrate(); syncControls(); render(); try{opening()}catch(e){const o=document.getElementById('op');if(o)o.remove()} askGrade();
 fetch('words.json').then(async r=>{
   RAW=JSON.parse(await r.text()); RAW.forEach((w,i)=>{if(w.id!==i)w.id=i}); W=RAW.filter(w=>!w.ex);
   {const LO={A:0,B:1,C:2,D:3};W.sort((a,b)=>(LO[a.lv]??4)-(LO[b.lv]??4)||(b.t||0)-(a.t||0)||a.id-b.id)}
   NST=Math.ceil(W.length/SZ); if(ST.ord!==2){ST.stages={};ST.skip={};ST.ord=2;initStages();saveMeta()}else initStages(); render();
+  setDone(); initStages(); render(); renderBooks();
   setSync(`${W.length}語・${NST}ステージを読み込みました`); connect();
 }).catch(()=>setSync('単語データを読み込めませんでした。再読み込みしてください'));
 }
