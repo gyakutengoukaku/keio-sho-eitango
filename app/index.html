@@ -73,38 +73,6 @@ b,strong{font-weight:600}
 .tcard.ans .q{display:block}
 @media(max-height:620px){.tcard .choices button,.tcard.ans .choices button,.tcard.ng1 .choices button{min-height:39px!important;padding-top:4px!important;padding-bottom:4px!important}.tcard .choices{gap:5px!important}.tcard .idk{margin-top:4px!important}.tcard .idk button{min-height:32px!important}.tcard .word{font-size:34px!important;margin:2px 0 0!important}.tcard .ipa{font-size:13px}.tcard .spk.pill{height:26px}.tcard .posb{margin:0!important}}
 </style>
-<style id="opcss">
-#op{position:fixed;inset:0;z-index:9999;cursor:pointer;-webkit-user-select:none;user-select:none;--g1:#eadbb2;--g2:#a98a52;--ez:cubic-bezier(.19,1,.22,1);--cut:cubic-bezier(.77,0,.18,1)}
-#op .oh{position:absolute;left:0;right:0;height:50.2%;display:flex;flex-direction:column;align-items:center;overflow:hidden;
- background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .07 0'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E"),radial-gradient(90% 60% at 50% 50%,#0b2459 0%,#04113a 46%,#000616 100%);background-repeat:repeat,no-repeat;background-size:160px,100% 100vh;will-change:transform;transition:transform 1s var(--cut)}
-#op .ot{top:0;justify-content:flex-end;padding-bottom:clamp(26px,3.4vh,44px);background-position:0 0,center top}
-#op .ob{bottom:0;justify-content:flex-start;padding-top:clamp(24px,3.2vh,42px);background-position:0 0,center bottom}
-#op .oey{font:600 clamp(9.5px,1.9vh,16px)/1 var(--en);letter-spacing:.46em;padding-left:.46em;color:var(--g2);margin-bottom:clamp(20px,2.6vh,32px);animation:opUp 1.2s .35s var(--ez) both}
-#op .oti{display:flex;font:600 clamp(30px,min(9.2vw,10.5vh),92px)/1.15 var(--mi);color:#f3eee3;letter-spacing:.16em;padding-left:.16em;overflow:hidden;padding-bottom:.08em}
-#op .oti i{font-style:normal;display:inline-block;animation:opRise 1.1s var(--ez) both}
-#op .oti i.sp{width:.45em}
-#op .oln{position:absolute;left:50%;top:50%;width:min(66vw,max(290px,64vh));height:1px;transform:translateX(-50%);z-index:2;overflow:hidden;transition:opacity .25s}
-#op .oln::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0000,var(--g2) 18%,var(--g1) 50%,var(--g2) 82%,#0000);animation:opLine 1.3s .12s var(--ez) both}
-#op .oln::after{content:"";position:absolute;top:0;bottom:0;width:25%;left:0;background:linear-gradient(90deg,#fff0,#fffbea,#fff0);animation:opGl 1.1s 1.25s cubic-bezier(.45,0,.2,1) both}
-#op .ocl{overflow:hidden;text-align:center}
-#op .ocl>div{animation:opDrop 1.1s .95s var(--ez) both}
-#op .ocs{font:400 clamp(11px,2.1vh,19px)/1 var(--ja);letter-spacing:.42em;padding-left:.42em;color:#8d98b8}
-#op .ocn{display:flex;align-items:baseline;justify-content:center;gap:6px;margin-top:clamp(12px,1.6vh,20px);color:var(--g1)}
-#op .ocn b{font:400 clamp(50px,min(15vw,17vh),150px)/.9 var(--ga);font-variant-numeric:lining-nums tabular-nums;letter-spacing:.02em}
-#op .ocn span{font:600 clamp(15px,2.8vh,28px)/1 var(--mi);color:#c9cfdf;letter-spacing:.1em}
-#op .omt{position:absolute;left:0;right:0;bottom:calc(9% + env(safe-area-inset-bottom));text-align:center;font:600 clamp(11px,2vh,18px)/1 var(--mi);letter-spacing:.6em;padding-left:.6em;color:#6c789c;animation:opFd 1.4s 1.45s both}
-#op.out{pointer-events:none}
-#op.out .ot{transform:translateY(-101%)}#op.out .ob{transform:translateY(101%)}
-#op.out .oln{opacity:0}
-#op.fast .oh{transition-duration:.45s}
-@keyframes opUp{from{opacity:0;transform:translateY(8px)}}
-@keyframes opRise{from{transform:translateY(105%)}}
-@keyframes opDrop{from{transform:translateY(-102%)}}
-@keyframes opLine{from{transform:scaleX(0)}}
-@keyframes opGl{from{transform:translateX(-100%)}to{transform:translateX(400%)}}
-@keyframes opFd{from{opacity:0}}
-@media(prefers-reduced-motion:reduce){#op{display:none}}
-</style>
 <style id="grcss">
 #grq{position:fixed;inset:0;z-index:9000;display:flex;align-items:flex-end;justify-content:center;background:#000a22b3;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);animation:opFd .3s both}
 #grq .gb{width:100%;max-width:520px;background:var(--card,#fff);color:var(--ink,#111);border-radius:18px 18px 0 0;padding:26px 22px calc(22px + env(safe-area-inset-bottom));box-sizing:border-box}
@@ -112,13 +80,43 @@ b,strong{font-weight:600}
 #grq button{display:flex;justify-content:space-between;align-items:center;width:100%;min-height:56px;margin-top:10px;padding:0 18px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:inherit;font:600 17px/1 var(--ja)}
 #grq button em{font:400 13px/1 var(--ja);font-style:normal;color:var(--sub)}
 </style>
+<style id="opcss">
+@font-face{font-family:SSerifL;font-weight:300;font-display:block;src:url(data:font/woff2;base64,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) format("woff2")}
+#op{position:fixed;inset:0;z-index:9999;overflow:hidden;background-color:#010612;color:#f4ecd8;cursor:pointer;-webkit-user-select:none;user-select:none;transition:background-color .5s .45s}
+#op .cam,#op img{position:absolute;inset:0;width:100%;height:100%}#op img{object-fit:cover;object-position:50% 60%}
+#op .cam{transform-origin:48% 62%;opacity:0;will-change:transform,opacity}
+#op.opg .cam{animation:ocI .7s ease-out both,ocZ 3.4s cubic-bezier(.25,.5,.6,1) both}
+#op .b{opacity:0}#op.opg .b{animation:ocI 1.3s .6s cubic-bezier(.5,0,.3,1) both}
+#op::after{content:"";position:absolute;inset:0;background:linear-gradient(#010718d6,#0107185c 30%,#01071800 50%);pointer-events:none;transition:opacity .4s}
+#op .tx{position:absolute;inset:0;z-index:2;opacity:0;transition:opacity .3s}#op.opg .tx{opacity:1}
+#op .dn{position:absolute;left:28px;top:calc(12vh + env(safe-area-inset-top))}
+#op .dn p{margin:0;font:400 12px/1.6 var(--ja);letter-spacing:.08em;color:#f4ecd8c4}
+#op .dn b{display:inline-block;font:300 clamp(84px,min(25vw,13vh),150px)/1 SSerifL,var(--ga);letter-spacing:-.03em;margin:6px 0 0 -4px}
+#op .dn i{font:600 17px/1 var(--mi);font-style:normal;margin-left:8px}
+#op .nm{position:absolute;right:26px;top:calc(12vh + env(safe-area-inset-top));writing-mode:vertical-rl;display:flex;gap:12px}
+#op .nm h2{margin:0;font:600 clamp(27px,4.2vh,40px)/1 var(--mi);letter-spacing:.2em}
+#op .nm span{font:600 13px/1 var(--mi);letter-spacing:.34em;color:#f4ecd8c4;padding-top:4px}
+#op.opg .nm{animation:ocI 1.1s .2s ease-out both}#op.opg .dn{animation:ocI 1.1s .6s ease-out both}
+#op.out{pointer-events:none;background-color:#01061200}
+#op.out .cam{animation:ocX 1.05s cubic-bezier(.55,0,.35,1) forwards}
+#op.out .tx{opacity:0}#op.out::after{opacity:0}
+#op.fast{transition-delay:0s;transition-duration:.3s}#op.fast .cam{animation-duration:.45s}
+@keyframes ocI{from{opacity:0}to{opacity:1}}
+@keyframes ocZ{from{transform:scale(1.03)}to{transform:scale(1.13)}}
+@keyframes ocX{from{transform:scale(1.13);opacity:1}15%{opacity:1}to{transform:scale(1.75);opacity:0}}
+@media(prefers-reduced-motion:reduce){#op{display:none}}
+/* ホーム上部: 同じ机の絵 */
+.hero2{background:#020a1f url(op/h.webp) 50% 62%/cover no-repeat!important}
+.hero2::before{inset:0!important;border:0!important;border-radius:0!important;background:linear-gradient(180deg,#010718eb 0%,#010718ad 50%,#010718e6 100%)}
+.hero2 .s3 b,.hero2 .covt b{font-family:SSerifL,var(--ga)!important;font-weight:300!important;color:#ecdcb4!important;letter-spacing:-.01em}
+.hero2 .all97{background:#01071866!important;border-color:#ecdcb455!important}.hero2 .all97 b{color:#ecdcb4!important}
+.hero2 .ltn{color:#ecdcb4!important}
+header{background:#010718!important}
+</style>
 </head>
 <body>
-<div id="op" aria-hidden="true">
-<div class="oh ot"><div class="oey">ENTRANCE EXAMINATION · <span class="exY">2027</span></div><div class="oti" id="opT"></div></div>
-<div class="oln"></div>
-<div class="oh ob"><div class="ocl"><div><div class="ocs" id="opS">入試まで</div><div class="ocn" id="opN"></div></div></div><div class="omt">独立自尊</div></div>
-</div>
+<div id="op" aria-hidden="true"><div class="cam"><picture><source media="(orientation:landscape)" srcset="op/ha.webp"><img src="op/a.webp" alt=""></picture><picture class="b"><source media="(orientation:landscape)" srcset="op/h.webp"><img src="op/b.webp" alt=""></picture></div>
+<div class="tx"><div class="dn" id="opD"></div><div class="nm"><h2>慶應商英単語</h2><span>独立自尊</span></div></div></div>
 
 <style>
 header{background:var(--deep);color:#fff;position:sticky;top:0;z-index:12}
@@ -507,7 +505,7 @@ button.ng{border-color:var(--C)!important;background:color-mix(in srgb,var(--C) 
 <label>発音<select id="sVoice"><option value="auto">問題やカードが出たらすぐ読む</option><option value="tap">ボタンを押したときだけ</option></select></label>
 
 <label>学年<span>入試までの日数と1日の目安がこの学年に合わせて変わります（入試日は2/14ごろで計算）。</span><select id="sGr"><option value="1">高1</option><option value="2">高2</option><option value="3">高3・既卒</option></select></label>
-<label>起動時の演出<span>アプリを開いたときの約3秒の演出。タップで省略できます。</span><select id="sOp"><option value="1">あり</option><option value="0">なし</option></select></label>
+<label>起動時の演出<span>アプリを開いたときの約4秒の演出。タップで省略できます。</span><select id="sOp"><option value="1">あり</option><option value="0">なし</option></select></label>
 <label>読み上げの速さ<select id="sRate"><option value="0.85">ゆっくり</option><option value="1">ふつう</option><option value="1.15">はやめ</option></select></label>
 <div class="msg" id="setMsg"></div>
 <p id="sync" style="margin:0">データを読み込み中…</p>
@@ -534,7 +532,7 @@ const AREA=[['日吉','協生館'],['日吉','第2校舎'],['日吉','第3校舎
 const FLOORS=AREA.length, MITA=14;
 const an=f=>AREA[Math.max(0,Math.min(FLOORS-1,f))][1], ac=f=>AREA[Math.max(0,Math.min(FLOORS-1,f))][0];
 let W=[], RAW=[], P={}, S={rg:{sel:'b0',tgt:'all',n:'20',ord:'rand',dir:'ej'},order:'freq',test:'ej',voice:'auto',rate:1,mode:'fast',target:.9,maxRev:200,hide:true,tl:3,engine:'device',op:'1'}, ST={days:{},bins:{},g:1,stages:{},miss:[],skip:{}};
-let db=null, uid=null, tts=null, sampleFn=null, dirty=new Set(), saving=false, NST=0;
+let db=null, uid=null, tts=null, sampleFn=null, dirty=new Set(), saving=false, NST=0, cloudOK=false;
 
 const pad=n=>String(n).padStart(2,'0');
 const fmt=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());
@@ -555,12 +553,16 @@ function markDirty(id){dirty.add(chunkOf(id));dirty.add('meta');saveLocal();flus
 function saveMeta(){dirty.add('meta');saveLocal();flush()}
 function trimDays(d){const ks=Object.keys(d).sort().slice(-180);const o={};ks.forEach(k=>o[k]=d[k]);return o}
 async function flush(){
-  if(!db||!uid||saving)return; saving=true;
+  if(!db||!uid||saving||!cloudOK)return; saving=true;
   try{
     while(dirty.size){
       const k=[...dirty][0]; dirty.delete(k); let data;
-      if(k==='meta')data={S,ST:{days:trimDays(ST.days),bins:ST.bins,g:ST.g,stages:ST.stages,skip:ST.skip,miss:ST.miss.slice(0,300),fb:ST.fb||null,diag:ST.diag||null,ord:ST.ord||0,kako:ST.kako||{}},at:Date.now()};
-      else{const n=parseInt(k.slice(1));data={p:{}};for(let i=n*100;i<n*100+100;i++)if(P[i])data.p[i]=P[i]}
+      if(k==='meta')data={S,ST:{days:trimDays(ST.days),bins:ST.bins,g:ST.g,stages:ST.stages,skip:ST.skip,miss:ST.miss.slice(0,300),fb:ST.fb||null,diag:ST.diag||null,ord:ST.ord||0,kako:ST.kako||{},rst:ST.rst||0},at:Date.now()};
+      else{const n=parseInt(k.slice(1)),R0=ST.rst||0;let cp={};
+        try{const cur=await db.doc('data/users/'+uid+'/'+k).get();if(cur.exists)cp=(cur.data()||{}).p||{}}catch(e){dirty.add(k);throw e}
+        let grew=false;for(const [id,v] of Object.entries(cp)){if(!v||(v.t||0)<R0)continue;const l=P[id];if(!l||(v.t||0)>(l.t||0)){P[id]=v;grew=true}}
+        if(grew)saveLocal();
+        data={p:{}};for(let i=n*100;i<n*100+100;i++)if(P[i])data.p[i]=P[i]}
       await db.doc('data/users/'+uid+'/'+k).set(data);
     }
     setSync('記録はクラウドに保存済み（どの端末でも続きから）');
@@ -670,7 +672,11 @@ async function connect(){
     if(snap.docs.length){
       const cloudP={};let meta=null;
       snap.docs.forEach(d=>{const v=d.data();if(d.id==='meta')meta=v;else if(v&&v.p)Object.assign(cloudP,v.p)});
-      for(const [k,v] of Object.entries(cloudP)){const l=P[k];if(!l||(v.t||0)>=(l.t||0))P[k]=v}
+      const rr=(meta&&meta.ST&&meta.ST.rst)||0;
+      if(rr>(ST.rst||0)){for(const k of Object.keys(P))if((P[k].t||0)<rr)delete P[k];ST.rst=rr}
+      const R0=ST.rst||0;
+      for(const [k,v] of Object.entries(cloudP)){if(!v||(v.t||0)<R0)continue;const l=P[k];if(!l||(v.t||0)>=(l.t||0))P[k]=v}
+      for(const [k,l] of Object.entries(P)){const v=cloudP[k];if(!v||(l.t||0)>(v.t||0))dirty.add(chunkOf(+k))}
       if(meta){
         const loc={...S};Object.assign(S,meta.S||{});if((loc.mt||0)>(S.mt||0)){Object.assign(S,loc);dirty.add('meta')}
         const m=meta.ST||{};
@@ -682,8 +688,8 @@ async function connect(){
         ST.kako=ST.kako||{};for(const [y,v] of Object.entries(m.kako||{})){if(!ST.kako[y]||(v.at||0)>(ST.kako[y].at||0))ST.kako[y]=v}
         if(m.fb&&(!ST.fb||m.fb.d>ST.fb.d))ST.fb=m.fb;if(m.diag&&(!ST.diag||m.diag>ST.diag))ST.diag=m.diag;
       }
-      migrate(); initStages(); saveLocal(); render(); syncControls();
-    }else if(Object.keys(P).length){Object.keys(P).forEach(k=>dirty.add(chunkOf(+k)));dirty.add('meta');flush()}
+      migrate(); initStages(); saveLocal(); render(); syncControls(); dirty.add('meta'); cloudOK=true; flush();
+    }else{cloudOK=true;if(Object.keys(P).length){Object.keys(P).forEach(k=>dirty.add(chunkOf(+k)));dirty.add('meta');flush()}}
     setSync('記録はクラウドに保存されます（どの端末でも続きから）');
   }catch(e){setSync('この端末にだけ保存しています');ghStart()}
 }
@@ -1429,17 +1435,17 @@ function syncControls(){CTL.forEach(([id,k])=>{$('#'+id).value=S[k]})}
 CTL.forEach(([id,k,f])=>$('#'+id).addEventListener('change',e=>{setOpt(k,f?f(e.target.value):e.target.value);$('#setMsg').textContent='保存しました。'}));
 
 
-/* ---------- opening (v20) ---------- */
+/* ---------- opening (v22) ---------- */
 let OPT=[];
 function opening(){const o=document.getElementById('op');if(!o)return;
   if(S.op==='0'||matchMedia('(prefers-reduced-motion:reduce)').matches){o.remove();return}
-  $('#opT').innerHTML=[...'慶應商 英単語'].map((c,i)=>c===' '?'<i class="sp"></i>':`<i style="animation-delay:${(.42+i*.055).toFixed(3)}s">${c}</i>`).join('');
-  const a=Math.round((new Date(...EXAM)-parse(today()))/864e5);
-  if(a>0)$('#opN').innerHTML=`${exApprox()?'<span>約</span>':''}<b>${a}</b><span>日</span>`;else{$('#opS').textContent=a===0?'本日':String(EXAM[0]);$('#opN').innerHTML=`<span>${a===0?'入試':'おつかれさまでした'}</span>`}
+  const a=Math.round((new Date(...EXAM)-parse(today()))/864e5),dt=`${EXAM[0]}年2月14日${exApprox()?'ごろ':''}`;
+  $('#opD').innerHTML=a>0?`<p>${dt}<br>入試まで${exApprox()?'（約）':''}</p><b>${a}</b><i>日</i>`:a===0?`<p>${dt}</p><b>入試</b>`:`<p>${dt}</p><b>✓</b>`;
   o.addEventListener('click',()=>opClose(true));
-  OPT.push(setTimeout(()=>opClose(false),2450))}
+  let st=0;const go=()=>{if(st||!o.isConnected)return;st=1;o.classList.add('opg');OPT.push(setTimeout(()=>opClose(false),3300))};
+  Promise.allSettled([...o.querySelectorAll('img')].map(i=>i.decode())).then(go);OPT.push(setTimeout(go,1500))}
 function opClose(now){const o=document.getElementById('op');if(!o||o.classList.contains('out'))return;OPT.forEach(clearTimeout);OPT=[];
-  if(now)o.classList.add('fast');o.classList.add('out');setTimeout(()=>o.remove(),now?500:1050)}
+  if(now)o.classList.add('fast');o.classList.add('out');setTimeout(()=>o.remove(),now?500:1100)}
 function askGrade(){if(S.gr||document.getElementById('grq'))return;const d=new Date(),ay=d.getMonth()>=3?d.getFullYear():d.getFullYear()-1;
   const el=document.createElement('div');el.id='grq';
   el.innerHTML=`<div class="gb"><h3>いま何年生ですか？</h3><p>入試までの日数と、1日に進める語数の目安を合わせます。あとから設定で変えられます。</p>${['3','2','1'].map(g=>`<button data-g="${g}">${GRN[g]}<em>${ay+1+(3-g)}年2月の入試${g==='3'?'':'（目安）'}</em></button>`).join('')}</div>`;
