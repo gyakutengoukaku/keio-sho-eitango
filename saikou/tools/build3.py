@@ -81,4 +81,7 @@ if __name__=='__main__':
     # 覚え方 (語|接頭辞・語根・イメージ)。残す語すべてに必要
     MEM=dict(l.rstrip('\n').split('|') for i in (1,2,3) for l in open(f'fac/k{i}.txt',encoding='utf8'))
     for o in W: o['k']=MEM[o['w']]
+    # 4択の誤答 (語|誤答/誤答/…)。意味の分野が近い語・つづりが似た語の意味を手で選んだもの
+    DIS=dict(l.rstrip('\n').split('|') for i in (1,2,3) for l in open(f'fac/x{i}.txt',encoding='utf8'))
+    for o in W: o['d']=DIS[o['w']].split('/')
     json.dump([{k:v for k,v in o.items() if k!='src' and k!='g' and not(k in('f',) and v==o['w'])} for o in W],open('words.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
