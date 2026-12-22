@@ -56,7 +56,11 @@ input,select{font:inherit;font-size:16px;color:var(--ink);background:var(--card)
 .memo{margin:10px 0;padding:.75em .8em;border-left:5px solid var(--gd);background:var(--soft);border-radius:10px;text-align:left;font-size:18px;color:var(--ink)}.memo h4{margin:0 0 6px;font-size:14px;color:var(--sub)}.memo p{margin:0;line-height:1.55;font-weight:500}
 .mp{display:flex;flex-wrap:wrap;align-items:center;gap:.3em .35em;margin-bottom:.45em}.mp>span{background:var(--card);border:1.5px solid var(--line);border-radius:.45em;padding:.2em .55em;text-align:center;line-height:1.3}.mp b{display:block;font:800 1.2em/1.2 Inter,sans-serif}.mp small{display:block;font-size:.85em;font-weight:700;color:var(--sub)}.mp i{font-style:normal;font-weight:900;color:var(--sub)}
 .memo .mc{font-size:1.15em;font-weight:900;line-height:1.4;margin-top:.2em}.memo .mc::before{content:'→ '}.memo .mn{font-size:.85em;color:var(--sub);margin-top:.35em}
-#ask .memo{margin:0;padding:.55em .7em}#ask .memo h4,#ask .mn{display:none}.ans .tb{display:none}.ans .hdw{padding:0}.ans .ch{gap:6px;margin-top:8px}.ans .ch button{min-height:44px;padding:5px 12px}@media(max-height:600px){.ans .ch{gap:5px;margin-top:6px}.ans .ch button{min-height:40px;padding:3px 10px}}
+.qz{flex:1;min-height:0;margin:0;padding:0;display:flex;flex-direction:column;align-items:center;justify-content:center}.qz>*{flex:none}.qz .ipa .pos{display:none}
+.qz #ask{flex:1 1 0;min-height:0;max-height:250px;width:100%;margin:10px 0 4px;overflow:hidden;display:flex;flex-direction:column;justify-content:center;background:var(--soft);border-left:5px solid var(--gd);border-radius:10px;font-size:16px}
+#ask .memo{margin:0;padding:.4em .7em;border:0;background:none;animation:fi .25s ease-out}#ask .memo h4,#ask .mn{display:none}@keyframes fi{from{opacity:0}}@media(prefers-reduced-motion:reduce){#ask .memo{animation:none}}
+@media(max-height:700px){.qz>.pos,.qz .dots{display:none}.qz .ipa .pos{display:inline-flex}.qz .word{margin-top:0}.qz~.ch{gap:7px}.qz~.ch button{min-height:50px;padding:5px 12px}}
+@media(max-height:600px){.qz #ask{margin:6px 0 0}.qz .word{margin-bottom:0}.qz~.tb{margin:5px 0 6px}.qz~.ch{gap:5px}.qz~.ch button{min-height:42px;padding:3px 10px}}
 .mean{font-size:22px;font-weight:900;line-height:1.45}.row{border-top:1px solid var(--line);padding:9px 0;text-align:left}.row h4{margin:0 0 2px;font-size:13px;color:var(--sub)}.row p{line-height:1.5}.row .in{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:center}
 .ja{font-size:14px;color:var(--sub)}mark{white-space:nowrap;background:none;color:light-dark(#b32719,#ffd84a);font-weight:700}
 .fc{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px 3px;margin-top:6px;text-align:center;font-size:13px;line-height:1.3}.fc div{padding:4px 0;border-radius:6px;background:var(--soft)}.fc b{display:block;font:600 20px/1.1 var(--ga)}.fc .z{opacity:.5}.fc .me{background:var(--gd);color:#001e62;opacity:1}
@@ -161,9 +165,8 @@ r("scrollTo(0,0);if(W.length)({home,list,set:sets})[v]()","$('#v-'+v).scrollTop=
 r("let r=W.filter(w=>s==='all'","let r=L.filter(w=>s==='all'")
 r("chapOf(Math.floor(W.indexOf(w)/SZ))===+s[1]","TI.get(w.id)-1===+s[1]")
 r("['c0','第1章'],['c1','第2章'],['c2','第3章'],['c3','第4章']","['c0','2回以上'],['c1','1回'],['c2','慶應で1回だけ'],['c3','関連語']")
-r("$('#stage').innerHTML=h;","$('#stage').classList.remove('ans');$('#stage').innerHTML=h;")
 r("function next(){R.i++;ask()}","""function next(){R.i++;ask()}
-function showMemo(w){const s=$('#stage'),q=$('#ask');s.classList.add('ans');q.innerHTML=memo(w.k);const b=q.firstChild;for(let f=20;f>=13;f--){b.style.fontSize=f+'px';if(s.scrollHeight<=s.clientHeight)break}}""")
+function showMemo(w){const q=$('#ask');q.innerHTML=memo(w.k);const b=q.firstChild;for(let f=20;f>=13;f--){b.style.fontSize=f+'px';if(q.scrollHeight<=q.clientHeight&&b.offsetHeight<=q.clientHeight)break}}""")
 # 覚え方(接頭辞・語根・イメージ)を意味のすぐ下、例文より上に
 r("function detail(w){return `<div class=\"mean\">${esc(w.m)}</div>`","""// 覚え方を「部品 / イメージ / 意味 / 補足」に分けて見せる
 function memo(k){const T="[A-Za-zÀ-ÿ'()/-]+(?:（[^）]*）)?";let parts=[],m=k.match(new RegExp('^('+T+'(?:＋'+T+')+)([。→]|$)')),r=k;
@@ -181,8 +184,11 @@ r("""${syn?'<p class="ask">いちばん近い意味の語は？</p>':''}</div>""
 r("""</div><button class="idk" data-c="-1">わからない</button>`);
   setActs([]);""","""</div>`);
   setActs([['わからない','idk',()=>pick(-1)]]);""")
-r("const ik=$('.idk');if(ik){ik.disabled=true;ik.textContent=out?'時間切れ':ok?'正解':id<0?'わからない':'不正解'}","if(!ok)showMemo(w)")
-r("if(ok)setTimeout(","if(ok){$('#acts').innerHTML='';setTimeout(");r("next()},550);else","next()},450)}else")
+r("const ik=$('.idk');if(ik){ik.disabled=true;ik.textContent=out?'時間切れ':ok?'正解':id<0?'わからない':'不正解'}","showMemo(w)")
+r("if(ok)setTimeout(()=>{if(my===qNo&&ph==='a')next()},550);else setActs(","if(ok)setTimeout(()=>{if(my===qNo&&ph==='a'&&!$('#sheet').classList.contains('on'))next()},(S.nx||2)*1000);setActs(")
+r("+o('voice',","+o('nx','正解のあと次へ進むまで',[[1,'1秒'],[2,'2秒'],[3,'3秒']])+o('voice',")
+r("const head=w=>`${posB(w)}<div","const head=(w,q)=>`${posB(w)}<div");r('<div class="ipa"><span','<div class="ipa">${q?posB(w):""}<span')
+r('${head(w)}<p class="ask" id="ask">','${head(w,1)}<p class="ask" id="ask">');r('stage(`<div class="hdw">${head(w,1)}','stage(`<div class="hdw qz">${head(w,1)}');r("S={tl:3,","S={tl:3,nx:2,")
 r("ST[k]=Math.max(ST[k]||0,star);save();","save();")
 r("[['閉じる','',closeStudy],...(c>=0?","[['今日はここまで','',closeStudy],...(c>=0?")
 r("more?[`続けて復習（${more}）`,'pri',review]:['閉じる','pri',closeStudy]","...(more?[[`続けて復習（${more}）`,'pri',review]]:r.redo&&cur()>=0?[[`ステージ${cur()+1}へ`,'pri',()=>play(cur())]]:[['閉じる','pri',closeStudy]])")
