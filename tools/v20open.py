@@ -11,22 +11,22 @@ CSS='''<style id="opcss">
 #op{position:fixed;inset:0;z-index:9999;cursor:pointer;-webkit-user-select:none;user-select:none;--g1:#eadbb2;--g2:#a98a52;--ez:cubic-bezier(.19,1,.22,1);--cut:cubic-bezier(.77,0,.18,1)}
 #op .oh{position:absolute;left:0;right:0;height:50.2%;display:flex;flex-direction:column;align-items:center;overflow:hidden;
  background-image:GRAIN,radial-gradient(90% 60% at 50% 50%,#0b2459 0%,#04113a 46%,#000616 100%);background-repeat:repeat,no-repeat;background-size:160px,100% 100vh;will-change:transform;transition:transform 1s var(--cut)}
-#op .ot{top:0;justify-content:flex-end;padding-bottom:26px;background-position:0 0,center top}
-#op .ob{bottom:0;justify-content:flex-start;padding-top:24px;background-position:0 0,center bottom}
-#op .oey{font:600 9.5px/1 var(--en);letter-spacing:.46em;padding-left:.46em;color:var(--g2);margin-bottom:20px;animation:opUp 1.2s .35s var(--ez) both}
-#op .oti{display:flex;font:600 clamp(30px,9.2vw,40px)/1.15 var(--mi);color:#f3eee3;letter-spacing:.16em;padding-left:.16em;overflow:hidden;padding-bottom:.08em}
+#op .ot{top:0;justify-content:flex-end;padding-bottom:clamp(26px,3.4vh,44px);background-position:0 0,center top}
+#op .ob{bottom:0;justify-content:flex-start;padding-top:clamp(24px,3.2vh,42px);background-position:0 0,center bottom}
+#op .oey{font:600 clamp(9.5px,1.9vh,16px)/1 var(--en);letter-spacing:.46em;padding-left:.46em;color:var(--g2);margin-bottom:clamp(20px,2.6vh,32px);animation:opUp 1.2s .35s var(--ez) both}
+#op .oti{display:flex;font:600 clamp(30px,min(9.2vw,10.5vh),92px)/1.15 var(--mi);color:#f3eee3;letter-spacing:.16em;padding-left:.16em;overflow:hidden;padding-bottom:.08em}
 #op .oti i{font-style:normal;display:inline-block;animation:opRise 1.1s var(--ez) both}
 #op .oti i.sp{width:.45em}
-#op .oln{position:absolute;left:50%;top:50%;width:min(66vw,290px);height:1px;transform:translateX(-50%);z-index:2;overflow:hidden;transition:opacity .25s}
+#op .oln{position:absolute;left:50%;top:50%;width:min(66vw,max(290px,64vh));height:1px;transform:translateX(-50%);z-index:2;overflow:hidden;transition:opacity .25s}
 #op .oln::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0000,var(--g2) 18%,var(--g1) 50%,var(--g2) 82%,#0000);animation:opLine 1.3s .12s var(--ez) both}
-#op .oln::after{content:"";position:absolute;top:0;bottom:0;width:70px;left:0;background:linear-gradient(90deg,#fff0,#fffbea,#fff0);animation:opGl 1.1s 1.25s cubic-bezier(.45,0,.2,1) both}
+#op .oln::after{content:"";position:absolute;top:0;bottom:0;width:25%;left:0;background:linear-gradient(90deg,#fff0,#fffbea,#fff0);animation:opGl 1.1s 1.25s cubic-bezier(.45,0,.2,1) both}
 #op .ocl{overflow:hidden;text-align:center}
 #op .ocl>div{animation:opDrop 1.1s .95s var(--ez) both}
-#op .ocs{font:400 11px/1 var(--ja);letter-spacing:.42em;padding-left:.42em;color:#8d98b8}
-#op .ocn{display:flex;align-items:baseline;justify-content:center;gap:6px;margin-top:12px;color:var(--g1)}
-#op .ocn b{font:400 clamp(50px,15vw,64px)/.9 var(--ga);font-variant-numeric:lining-nums tabular-nums;letter-spacing:.02em}
-#op .ocn span{font:600 15px/1 var(--mi);color:#c9cfdf;letter-spacing:.1em}
-#op .omt{position:absolute;left:0;right:0;bottom:calc(9% + env(safe-area-inset-bottom));text-align:center;font:600 11px/1 var(--mi);letter-spacing:.6em;padding-left:.6em;color:#6c789c;animation:opFd 1.4s 1.45s both}
+#op .ocs{font:400 clamp(11px,2.1vh,19px)/1 var(--ja);letter-spacing:.42em;padding-left:.42em;color:#8d98b8}
+#op .ocn{display:flex;align-items:baseline;justify-content:center;gap:6px;margin-top:clamp(12px,1.6vh,20px);color:var(--g1)}
+#op .ocn b{font:400 clamp(50px,min(15vw,17vh),150px)/.9 var(--ga);font-variant-numeric:lining-nums tabular-nums;letter-spacing:.02em}
+#op .ocn span{font:600 clamp(15px,2.8vh,28px)/1 var(--mi);color:#c9cfdf;letter-spacing:.1em}
+#op .omt{position:absolute;left:0;right:0;bottom:calc(9% + env(safe-area-inset-bottom));text-align:center;font:600 clamp(11px,2vh,18px)/1 var(--mi);letter-spacing:.6em;padding-left:.6em;color:#6c789c;animation:opFd 1.4s 1.45s both}
 #op.out{pointer-events:none}
 #op.out .ot{transform:translateY(-101%)}#op.out .ob{transform:translateY(101%)}
 #op.out .oln{opacity:0}
@@ -35,7 +35,7 @@ CSS='''<style id="opcss">
 @keyframes opRise{from{transform:translateY(105%)}}
 @keyframes opDrop{from{transform:translateY(-102%)}}
 @keyframes opLine{from{transform:scaleX(0)}}
-@keyframes opGl{from{transform:translateX(-80px)}to{transform:translateX(300px)}}
+@keyframes opGl{from{transform:translateX(-100%)}to{transform:translateX(400%)}}
 @keyframes opFd{from{opacity:0}}
 @media(prefers-reduced-motion:reduce){#op{display:none}}
 </style>'''.replace('GRAIN',GRAIN)
