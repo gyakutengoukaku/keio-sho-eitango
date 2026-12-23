@@ -519,7 +519,7 @@ button.ng{border-color:var(--C)!important;background:color-mix(in srgb,var(--C) 
 <label>テストの形式<select id="sTest"><option value="ej">英語→意味</option><option value="je">意味→英語</option><option value="mix">ミックス</option></select></label>
 <label>発音<select id="sVoice"><option value="auto">問題やカードが出たらすぐ読む</option><option value="tap">ボタンを押したときだけ</option></select></label>
 
-<div class="grp" id="bkg">終えた単語帳<span>チェックした単語帳に載っている語は、覚えた語として扱い、新しく出したり復習に出したりしません（網羅率には入ります）。ミス帳と過去問で登録した語は出ます。</span><div id="bkl" class="bkl"></div></div>
+<div class="grp" id="bkg">終えた単語帳<span>チェックした単語帳に載っている語とその派生語は、覚えた語として扱い、新しく出したり復習に出したりしません（網羅率には入ります）。ミス帳と過去問で登録した語は出ます。</span><div id="bkl" class="bkl"></div></div>
 <label>学年<span>入試までの日数と1日の目安がこの学年に合わせて変わります（入試日は2/14ごろで計算）。</span><select id="sGr"><option value="1">高1</option><option value="2">高2</option><option value="3">高3・既卒</option></select></label>
 <label>起動時の演出<span>アプリを開いたときの約4秒の演出。タップで省略できます。</span><select id="sOp"><option value="1">あり</option><option value="0">なし</option></select></label>
 <label>読み上げの速さ<select id="sRate"><option value="0.85">ゆっくり</option><option value="1">ふつう</option><option value="1.15">はやめ</option></select></label>
@@ -556,7 +556,7 @@ const today=()=>fmt(new Date());
 const parse=s=>{const [y,m,d]=s.split('-').map(Number);return new Date(y,m-1,d)};
 const daysBetween=(a,b)=>Math.round((parse(b)-parse(a))/864e5);
 let BOOKS={},DONE=new Set();const DONEP={r:'A',s:9999,l:'2999-01-01',f:'2999-01-01',dn:1};
-function setDone(){if(W.length&&!BOOKS.jh){BOOKS={jh:{n:'中学英単語（このアプリの中学基本レベル）',ids:W.filter(w=>w.lv==='A').map(w=>w.id)},...BOOKS};setTimeout(()=>typeof renderBooks==='function'&&renderBooks(),0)}DONE=new Set();(S.done||[]).forEach(k=>((BOOKS[k]||{}).ids||[]).forEach(i=>DONE.add(i)))}
+function setDone(){if(W.length&&!BOOKS.jh){BOOKS={jh:{n:'中学英単語（このアプリの中学基本レベル）',ids:W.filter(w=>w.lv==='A').map(w=>w.id)},...BOOKS};setTimeout(()=>typeof renderBooks==='function'&&renderBooks(),0)}DONE=new Set();(S.done||[]).forEach(k=>{const b=BOOKS[k]||{};(b.ids||[]).forEach(i=>DONE.add(i));(b.dv||[]).forEach(i=>DONE.add(i))})}
 const st=id=>DONE.has(id)?DONEP:(P[id]||{r:'N'});
 const first=m=>(m||'').split('；')[0];
 const shuffle=a=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -1484,8 +1484,8 @@ function askGrade(){if(S.gr||document.getElementById('grq'))return;const d=new D
   document.body.appendChild(el)}
 
 function renderBooks(){const el=document.getElementById('bkl');if(!el)return;const on=new Set(S.done||[]);
-  el.innerHTML=Object.entries(BOOKS).map(([k,b])=>`<label><input type="checkbox" data-bk="${k}"${on.has(k)?' checked':''}><span>${esc(b.n)}</span><em>このアプリの${b.ids.length.toLocaleString()}語</em></label>`).join('')+`<p class="bkn" id="bkn"></p>`;
-  const n=DONE.size;$('#bkn').textContent=n?`合わせて ${n.toLocaleString()}語 を外しています（全${W.length.toLocaleString()}語中）`:'単語帳のつづりと完全に一致する語だけを外します。'}
+  el.innerHTML=Object.entries(BOOKS).map(([k,b])=>`<label><input type="checkbox" data-bk="${k}"${on.has(k)?' checked':''}><span>${esc(b.n)}</span><em>${b.ids.length.toLocaleString()}語${b.dv&&b.dv.length?`＋派生語${b.dv.length.toLocaleString()}`:''}</em></label>`).join('')+`<p class="bkn" id="bkn"></p>`;
+  const n=DONE.size;$('#bkn').textContent=n?`合わせて ${n.toLocaleString()}語 を外しています（全${W.length.toLocaleString()}語中）`:'単語帳の語に加えて、意味がそのままの派生語（produce→product、consume→consumer など）も外します。意味がずれる派生語は残します。'}
 document.addEventListener('change',e=>{const c=e.target.closest&&e.target.closest('[data-bk]');if(!c)return;
   const v=[...document.querySelectorAll('[data-bk]:checked')].map(x=>x.dataset.bk);S.done=v;S.mt=Date.now();setDone();initStages();saveMeta();render();renderBooks()});
 fetch('books.json').then(r=>r.ok?r.json():{}).then(j=>{BOOKS={...(BOOKS.jh?{jh:BOOKS.jh}:{}),...(j||{})};setDone();if(W.length){initStages();render()}renderBooks()}).catch(()=>{});
