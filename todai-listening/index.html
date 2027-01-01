@@ -413,14 +413,15 @@ const pack=id=>item(id).p||(id[0]==='s'?'S':'Q')+id[1];
 const envOf=id=>ses.env?.[id]??((ses.ev??={})[id]??=((e,x)=>x.r&&e.k==='clear'?resolve(x.r||'k900','b'):e)(resolve(st.env),item(id)));
 const lines=(x,hl)=>x.e.split(' // ').map(l=>{const m=x.d&&/^([FM]):(.*)/s.exec(l);return`<p class="en">${m?`<span class="sub">${m[1]==='F'?'女性':'男性'}</span> `:''}${E(m?m[2]:l).replace(/\*(.+?)\*/gs,hl?'<mark>$1</mark>':'$1').replace(/\*/g,'')}</p>`}).join('');
 function card(){if(!ses&&st.ses)ses=st.ses;if(!ses)return go('home');if(ses.i>=ses.ids.length){if(ses.end)ses.ids.push(...endless(ses.ids.slice(-6)));else return fin()}keepSes();
-  const id=ses.ids[ses.i],x=item(id),g=grp(id),isS=id[0]==='s',ord=isS?mix([0,1,2]):[0,1,2],A=isS?0:x.a;let done=false,hide=0,ja=false,gen=0,chosen=null,stg=0,tm=0,rep=0,to=0;const K=!isS&&x.k;
-  const spd=()=>`速さ ${st.cr}倍`;
+  const id=ses.ids[ses.i],x=item(id),g=grp(id),isS=id[0]==='s',ord=mix([0,1,2]),A=isS?0:x.a;let done=false,hide=0,ja=false,gen=0,chosen=null,stg=0,tm=0,rep=0,to=0;const K=!isS&&x.k;
+  // 2回正解した問題は少し速くして、答えを覚えていても聞く練習になるようにする。速さを選び直せば戻る
+  let up=!ses.env&&st.cr===1&&(st.c[id]?.box??-1)>=1?1.15:1;const spd=()=>up>1?`速さ ${up}倍（2回正解済み）`:`速さ ${st.cr}倍`;
   ses.ids.slice(ses.i,ses.i+6).forEach(i=>load(pack(i)).catch(()=>{}));const nx=ses.ids[ses.i+1];if(nx&&envOf(nx).k!=='clear')bit(pack(nx),envOf(nx),...item(nx).t).catch(()=>{});
   const star=()=>mkOn(id,0)>=0;
   app.innerHTML=`<div class="card"><div class="top"><div class="w"><button id="back" class="cl" aria-label="やめる">${ic('x')}</button><div class="prog"><i style="width:${ses.end?ses.i%10*10:ses.i/ses.ids.length*100}%"></i></div><span class="cnt">${ses.end?`${ses.i+1}問目`:`${ses.i+1} / ${ses.ids.length}`}</span><button id="mk" aria-label="あとで聞き返す" aria-pressed="${star()}" style="background:none;padding:0;width:44px;margin-right:-8px;display:grid;place-items:center;color:var(--blue)">${ic(star()?'starf':'star')}</button></div></div><div class="w mid" id="m"></div><div class="dock"><div class="w" id="dk"></div></div></div>`;
   const C=$('.card'),M=$('#m'),bars=()=>$$('.pk i');
   const hear=async(slow,part,tail)=>{clearTimeout(tm);const k=++gen,T=part?x.k:x.t;const ev=part||slow?{k:'clear'}:ses.env&&done&&hide===0?{k:'clear'}:envOf(id),cl=ev.k==='clear';let u;try{u=await(cl?load(pack(id)):bit(pack(id),ev,...T))}catch(e){msg('音声を読み込めませんでした。通信を確かめてください');return}if(k!==gen||!app.contains(M))return;const [a,b]=cl?T:[.1,.15+T[1]-T[0]];to=a;
-    const f=()=>{if(k!==gen)return;au.currentTime=Math.max(0,tail?b-3:a-.1);au.playbackRate=slow?.7:st.cr;play();onend=null;tick=()=>{const t=au.currentTime;bars().forEach((e,i,l)=>e.classList.toggle('d',t>=a&&i/l.length<=(t-a)/(b-a)));if(t>=b+(cl?.15:.6)){au.pause();tick=null}}};
+    const f=()=>{if(k!==gen)return;au.currentTime=Math.max(0,tail?b-3:a-.1);au.playbackRate=slow?.7:st.cr*up;play();onend=null;tick=()=>{const t=au.currentTime;bars().forEach((e,i,l)=>e.classList.toggle('d',t>=a&&i/l.length<=(t-a)/(b-a)));if(t>=b+(cl?.15:.6)){au.pause();tick=null}}};
     tick=null;if(au.src!==u){au.src=u;au.addEventListener('loadedmetadata',f,{once:true});au.load();au.play().catch(()=>{})}else f()};
   const b3=()=>{if(tick&&!au.paused)au.currentTime=Math.max(to-.1,au.currentTime-3);else hear(false,stg>0,true)};
   const RD=`<button class="rd" id="b3" aria-label="3秒戻る">3秒戻る</button>`;
@@ -446,7 +447,7 @@ function card(){if(!ses&&st.ses)ses=st.ses;if(!ses)return go('home');if(ses.i>=s
       if(!r&&K&&first&&!ses.env){stg=1;draw(i);scrollTo(0,0);hear(false,true);return}
       end(!r&&isS&&first?'s':null)});
     if($('#pk'))$('#pk').onclick=()=>hear();
-    if($('#rt'))$('#rt').onclick=()=>speed(st.cr,v=>{st.cr=v;au.playbackRate=v;save();if($('#rt'))$('#rt').textContent=spd()});
+    if($('#rt'))$('#rt').onclick=()=>speed(st.cr*up,v=>{st.cr=v;up=1;au.playbackRate=v;save();if($('#rt'))$('#rt').textContent=spd()});
     if($('#rm'))$('#rm').onclick=()=>{au.pause();pickEnv({done:k=>{st.env=k;save();ses.ev={};draw(chosen);hear()}})};
     if($('#tj'))$('#tj').onclick=()=>{ja=!ja;draw(pickd)};if($('#th'))$('#th').onclick=()=>{hide=hide===2?1:2;draw(pickd)};};
   const go1=()=>{clearTimeout(tm);if(M.isConnected)$('#nx').click()};
