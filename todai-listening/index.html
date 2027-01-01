@@ -148,6 +148,10 @@ p,.why,.sub{text-wrap:pretty;}
 @media(min-width:900px){.bigl{display:grid;grid-template-columns:1fr 1fr;gap:30px 56px;margin-top:40px}.bigl .li b{font-size:34px}}
 @media(min-width:900px){html:not(.paper) .box>.main{width:auto!important;min-width:340px}}
 @media(min-width:700px){body:has(.dr) .qq{font-size:28px!important}body:has(.dr) .o .en{font-size:23px}body:has(.dr) .o .en:first-child{width:auto}body:has(.dr) .o>*{font-size:23px}body:has(.dr) .o .why{font-size:16px}}
+/* 書き取り(押すだけ): 語の長さの下線だけを見せ、あとで開く */
+.dh{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:10px 0 6px}.dh button{background:none;padding:0;font-size:13px;font-weight:400;min-height:44px;text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:1px;white-space:nowrap}
+.dw{margin:6px 0 12px;line-height:1}.dw button{background:none;padding:0;min-height:40px;border-radius:0;font-size:22px;font-weight:400;margin-right:2px}.dw button span{color:transparent;display:block;line-height:1.3;border-bottom:1.3px solid var(--sub)}.dw.on button span{color:inherit;border-color:transparent}.dw button:disabled{opacity:1}.dw.on [aria-pressed=true] span{color:var(--pen);border-bottom:2px solid var(--pen)}
+@media(min-width:700px){.dw button{font-size:25px;min-height:46px}}
 </style></head><body><main id="app"><p class="w" style="padding-top:40px">読み込んでいます</p></main><div id="msg" role="status"></div>
 <script>{
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],app=$('#app');
@@ -180,7 +184,7 @@ const put=(id,v)=>{if(db&&uid)db.doc(`data/users/${uid}/${id}`).set(v).catch(()=
 // ---- 音 ----
 const au=new Audio();au.preload='auto';const TA=new Audio();
 // iPhoneは、指で押した瞬間に一度鳴らした再生器だけを後から鳴らせる。最初の一押しで2つとも無音を鳴らしておく
-addEventListener('click',()=>{for(const x of[au,TA])if(x.paused&&!x.src){x.src=silence(1);x.play().catch(()=>{x.removeAttribute('src')})}},true);const blobs={};
+addEventListener('click',()=>{for(const x of[au,TA])if(x.paused&&!x.src){x.src=silence(1);x.play().catch(()=>{if(x.src===silence(1))x.removeAttribute('src')})}},true);const blobs={};
 const load=id=>blobs[id]??=fetch(`audio/${id}.mp3`).then(r=>{if(!r.ok)throw 0;return r.blob()}).then(b=>URL.createObjectURL(new Blob([b],{type:'audio/mpeg'}))).catch(e=>{delete blobs[id];throw e});
 const sil={};const silence=s=>sil[s]??=(()=>{const n=s*8000,b=new Uint8Array(44+n).fill(128),v=new DataView(b.buffer),w=(o,t)=>[...t].forEach((c,i)=>b[o+i]=c.charCodeAt(0));
   w(0,'RIFF');v.setUint32(4,36+n,true);w(8,'WAVEfmt ');v.setUint32(16,16,true);v.setUint16(20,1,true);v.setUint16(22,1,true);v.setUint32(24,8000,true);v.setUint32(28,8000,true);v.setUint16(32,1,true);v.setUint16(34,8,true);w(36,'data');v.setUint32(40,n,true);return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))})();
@@ -610,7 +614,13 @@ function result(at,foc,sg){const r=st.a[at];if(!r)return go('home');const s=r.se
   bindWhy((i,c)=>{r.w??={};if(c)r.w[i]=c;else{delete r.w[i];(r.sk??={})[i]=1}save();put('a'+r.at,{k:'a',...r})});load(s+XS[0]).catch(()=>{})}
 
 // ---- 復習 ----
-const norm=s=>s.toLowerCase().replace(/[’‘]/g,"'").replace(/[-–—]/g,' ').replace(/[^a-z0-9' ]/g,' ').split(/\s+/).map(x=>x.replace(/^'+|'+$/g,'')).filter(Boolean);
+// 書き取りの照合: 数字と綴りの書き方(20とtwenty、colourとcolor)は同じものとして扱う
+const N1='zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' '),N10='x x twenty thirty forty fifty sixty seventy eighty ninety'.split(' '),
+  nw=n=>n<20?[N1[n]]:n<100?[N10[n/10|0],...(n%10?[N1[n%10]]:[])]:n<1000?[N1[n/100|0],'hundred',...(n%100?nw(n%100):[])]:n>1099&&n<2000?[...nw(n/100|0),...(n%100?n%100<10?['oh',N1[n%100]]:nw(n%100):['hundred'])]:n>2009&&n<2100?['twenty',...nw(n%100)]:n<1e6?[...nw(n/1000|0),'thousand',...(n%1000?nw(n%1000):[])]:[String(n)],
+  ORD={one:'first',two:'second',three:'third',five:'fifth',eight:'eighth',nine:'ninth',twelve:'twelfth'},
+  nord=n=>{const a=nw(n),z=a.pop();return[...a,ORD[z]||(z.endsWith('y')?z.slice(0,-1)+'ieth':z+'th')]},
+  sp=w=>w==='okay'?'ok':w==='grey'?'gray':w.replace(/^(.{3,})our(s|ed|ing|ite|ites|ful|)$/,'$1or$2').replace(/^(.{3,})is(e|es|ed|ing|ation)$/,'$1iz$2').replace(/(met|cent|theat|lit)re(s?)$/,'$1er$2').replace(/ll(ed|ing|er|ers)$/,'l$1').replace(/^tyre/,'tire').replace(/^programme/,'program');
+const norm=s=>s.toLowerCase().replace(/[’‘]/g,"'").replace(/(\d),(?=\d{3})/g,'$1').replace(/%/g,' percent ').replace(/[-–—]/g,' ').replace(/[^a-z0-9' ]/g,' ').split(/\s+/).map(x=>x.replace(/^'+|'+$/g,'')).filter(Boolean).flatMap(x=>/^\d+$/.test(x)?nw(+x):/^\d+(st|nd|rd|th)$/.test(x)?nord(parseInt(x)):[sp(x)]);
 function match(a,b){const m=a.length,n=b.length,L=Array.from({length:m+1},()=>new Uint16Array(n+1));for(let i=m-1;i>=0;i--)for(let j=n-1;j>=0;j--)L[i][j]=a[i]===b[j]?1+L[i+1][j+1]:Math.max(L[i+1][j],L[i][j+1]);const hit=Array(m).fill(false);for(let i=0,j=0;i<m&&j<n;)if(a[i]===b[j]){hit[i]=true;i++;j++}else L[i+1][j]>=L[i][j+1]?i++:j++;return hit}
 const WHO=p=>{const m={},n={'1B':{H:'司会',D:'クラーク博士'},'2B':{H:'司会',M:'マヤ',T:'トム'},'3B':{H:'司会',S:'サンドラ',K:'ケネス'},'4B':{H:'司会',P:'メータ教授',G:'グレッグ'},'5B':{H:'司会',C:'コリン',N:'ナディア'}}[p.id]||m;return n};
 function study(id){const p=P[id];if(!p)return go('home');let ev=resolve(st.env),tab='script',en=true,ja=false,loop=-1,cur=-1,di=Math.max(0,p.s.findIndex((_,i)=>(st.d[id]?.[i]??0)<90)),ready=null;const who=WHO(p);
@@ -619,13 +629,13 @@ function study(id){const p=P[id];if(!p)return go('home');let ev=resolve(st.env),
   const bars=$$('#sc i');const get=()=>sound(id,ev);get().then(u=>{ready=u}).catch(()=>msg('音声を読み込めませんでした。通信を確かめてください'));
   const at=()=>au.src===ready&&ready?au.currentTime:0;
   const idx=t=>{let r=0;p.s.forEach((x,i)=>{if(t>=x.t[0]-.15)r=i});return r};
-  const paint=()=>{if(!$('#sc'))return;const t=at();bars.forEach((b,i)=>b.classList.toggle('d',i/bars.length<=t/p.len&&t>0));$('#tm').textContent=mmss(t)+' / '+mmss(p.len);$('#pp').textContent=au.paused?'再生':'停止';$('#sc').setAttribute('aria-valuenow',Math.round(t));
+  const paint=()=>{if(!$('#sc'))return;const t=at();bars.forEach((b,i)=>b.classList.toggle('d',i/bars.length<=t/p.len&&t>0));$('#tm').textContent=mmss(t)+' / '+mmss(p.len);$('#pp').textContent=au.paused||au.src!==ready?'再生':'停止';$('#sc').setAttribute('aria-valuenow',Math.round(t));
     const c=t>0?idx(t):-1;if(c!==cur){cur=c;if(tab==='script'){$$('.s').forEach((e,i)=>e.classList.toggle('now',i===c));const e=$$('.s')[c];if(e&&!au.paused){const r=e.getBoundingClientRect();if(r.top<120||r.bottom>innerHeight-200)scrollTo({top:scrollY+r.top-innerHeight*.3,behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'})}}}};
   const tk=()=>{if(loop>=0&&!au.paused&&au.currentTime>=p.s[loop].t[1]+.2)au.currentTime=Math.max(0,p.s[loop].t[0]-.12);paint()};
   async function from(t){if(!ready){try{ready=await get()}catch(e){msg('音声を読み込めませんでした');return}}onend=()=>{au.currentTime=0;paint()};
     if(au.src!==ready){au.src=ready;au.addEventListener('loadedmetadata',()=>{if(t!=null)au.currentTime=t;au.playbackRate=st.rate},{once:true})}else if(t!=null)au.currentTime=t;au.playbackRate=st.rate;tick=tk;play()}
   const seek=i=>{if(loop>=0)loop=i;from(Math.max(0,p.s[i].t[0]-.12))};
-  $('#pp').onclick=()=>{if(au.paused)from(null);else{au.pause();paint()}};$('#bk').onclick=()=>{const t=at(),i=idx(t);seek(t-p.s[i].t[0]>1.5?i:Math.max(0,i-1))};
+  $('#pp').onclick=()=>{if(au.paused||au.src!==ready)from(null);else{au.pause();paint()}};$('#bk').onclick=()=>{const t=at(),i=idx(t);seek(t-p.s[i].t[0]>1.5?i:Math.max(0,i-1))};
   $('#lp').onclick=e=>{loop=loop>=0?-1:idx(at());e.target.setAttribute('aria-pressed',loop>=0)};
   $('#rt').onclick=()=>speed(st.rate,v=>{st.rate=v;au.playbackRate=v;save();$('#rt').textContent=`${v}倍`});
   $('#rm').onclick=()=>pickEnv({done:k=>{st.env=k;ev=resolve(k);save();$('#rm').textContent=envLab();const t=at();au.pause();ready=null;if(k!=='clear')msg('教室の音を作っています');from(t||null)}});
@@ -634,12 +644,14 @@ function study(id){const p=P[id];if(!p)return go('home');let ev=resolve(st.env),
   const body=()=>{$$('#tb button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===tab));const B=$('#bd');
     if(tab==='script'){B.innerHTML=`<div class="row" style="margin:16px 0"><button class="sel" id="te" aria-pressed="${en}">英文</button><button class="sel" id="tj" aria-pressed="${ja}">和訳</button><span class="sub">文を押すとそこから再生します</span></div>${p.s.map((x,i)=>`<button class="s${x.g?' gap':''}" data-i="${i}">${who[x.w]&&(i===0||p.s[i-1].w!==x.w)?`<span class="who">${who[x.w]}</span>`:''}${en?`<span class="en">${E(x.e)}</span>${x.q.map(n=>`<span class="qn">${n+5}</span>`).join('')}`:'<span class="blank"></span>'}${ja?`<span class="ja">${E(x.j)}</span>`:''}</button>`).join('')}<p class="sub" style="margin-top:16px">赤い番号は、その設問の根拠になる文です。</p>`;
       $$('.s').forEach(b=>b.onclick=()=>seek(+b.dataset.i));$('#te').onclick=()=>{en=!en;body()};$('#tj').onclick=()=>{ja=!ja;body()};cur=-2;paint()}
-    if(tab==='dict'){const x=p.s[di],done=Object.values(st.d[id]||{}).filter(v=>v>=90).length;
-      B.innerHTML=`<p class="sub" style="margin:18px 0 8px">${di+1} / ${p.s.length}文目　9割以上書けた文 ${done}</p><div class="row" style="margin-bottom:12px"><button class="fill" id="dp">この文を聞く</button></div><textarea id="dt" aria-label="聞こえた英文" placeholder="聞こえた英文を書く" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false"></textarea><div class="row" style="margin-top:12px"><button class="fill" id="dc">答え合わせ</button><button id="dv"${di?'':' disabled'}>前の文</button><button id="dn"${di<p.s.length-1?'':' disabled'}>次の文</button></div><div id="dr"></div>`;
+    if(tab==='dict'){const x=p.s[di],done=Object.values(st.d[id]||{}).filter(v=>v>=90).length,raw=x.e.split(/\s+/),typ=st.dm==='k',sv=pc=>{if(pc>(st.d[id]?.[di]??-1)){(st.d[id]??={})[di]=pc;save();put('d'+id,{k:'d',p:id,s:st.d[id]})}},mv=k=>{di+=k;au.pause();body();$('#dp').click()};
+      B.innerHTML=`<div class="dh"><p class="sub">${di+1} / ${p.s.length}文目　9割以上聞き取れた文 ${done}</p><button id="dm">${typ?'打たずに押す':'文字で打つ'}</button></div>${typ?'':`<div class="dw" id="dw">${raw.map((w,i)=>`<button class="en" data-w="${i}" aria-label="${i+1}語目" disabled><span>${E(w)}</span></button>`).join(' ')}</div>`}${typ?'<textarea id="dt" aria-label="聞こえた英文" placeholder="聞こえた英文を書く" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false"></textarea>':'<p class="sub" id="dq">聞こえた文を声に出してから、英文を見ます。</p>'}<div class="row" style="margin-top:14px"><button class="fill" id="dp">この文を聞く</button><button id="dc">${typ?'答え合わせ':'英文を見る'}</button></div><div class="row" style="margin-top:8px"><button id="dv"${di?'':' disabled'}>前の文</button><button id="dn"${di<p.s.length-1?'':' disabled'}>次の文</button></div><div id="dr"></div>`;
       $('#dp').onclick=()=>{const t=Math.max(0,x.t[0]-.12);loop=-1;$('#lp').setAttribute('aria-pressed',false);from(t).then(()=>{tick=()=>{if(au.currentTime>=x.t[1]+.15){au.pause();tick=tk}paint()}})};
-      $('#dv').onclick=()=>{di--;body()};$('#dn').onclick=()=>{di++;body()};
-      $('#dc').onclick=()=>{const raw=x.e.split(/\s+/),a=[],own=[];raw.forEach((w,i)=>norm(w).forEach(z=>{a.push(z);own.push(i)}));const h=match(a,norm($('#dt').value)),bad=new Set(own.filter((_,i)=>!h[i])),pc=Math.round(h.filter(Boolean).length/a.length*100);
-        $('#dr').innerHTML=`<div class="diff"><b>${pc}% 聞き取れました</b><p class="en" style="margin-top:6px">${raw.map((w,i)=>bad.has(i)?`<u>${E(w)}</u>`:E(w)).join(' ')}</p><p class="sub">${E(x.j)}</p></div>`;if(pc>(st.d[id]?.[di]??-1)){(st.d[id]??={})[di]=pc;save();put('d'+id,{k:'d',p:id,s:st.d[id]})}}}
+      $('#dv').onclick=()=>mv(-1);$('#dn').onclick=()=>mv(1);$('#dm').onclick=()=>{st.dm=typ?'':'k';save();body()};
+      if(typ)$('#dc').onclick=()=>{const a=[],own=[];raw.forEach((w,i)=>norm(w).forEach(z=>{a.push(z);own.push(i)}));const h=match(a,norm($('#dt').value)),bad=new Set(own.filter((_,i)=>!h[i])),pc=Math.round(h.filter(Boolean).length/a.length*100);
+        $('#dr').innerHTML=`<div class="diff"><b>${pc}% 聞き取れました</b><p class="en" style="margin-top:6px">${raw.map((w,i)=>bad.has(i)?`<u>${E(w)}</u>`:E(w)).join(' ')}</p><p class="sub">${E(x.j)}</p></div>`;sv(pc)};
+      else $('#dc').onclick=()=>{const W=$('#dw');if(!W.classList.contains('on')){W.classList.add('on');$$('button',W).forEach((b,i)=>{b.disabled=false;b.setAttribute('aria-label',raw[i]);b.setAttribute('aria-pressed',false);b.onclick=()=>b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')});$('#dq').textContent='聞き取れなかった語を押して、赤くします。';$('#dr').innerHTML=`<p class="sub" style="margin-top:14px">${E(x.j)}</p>`;$('#dc').textContent=di<p.s.length-1?'記録して次へ':'記録する';$('#dc').className='fill';$('#dp').className='';$('#dn').hidden=true;return}
+        const k=$$('[aria-pressed=true]',W).length;sv(Math.round((raw.length-k)/raw.length*100));if(di<p.s.length-1)mv(1);else{msg('この話の最後の文です');body()}}}
     if(tab==='qa'){B.innerHTML=notes(p)+`<p class="sub" style="margin-top:16px">答えと解説がすべて見えます。</p>`+p.q.map(q=>expl(p,q)).join('');bindEv();$$('[data-ev]').forEach(b=>b.addEventListener('click',()=>{loop=-1;$('#lp').setAttribute('aria-pressed',false)}))}
     if(tab==='words')B.innerHTML=`<section><h3>聞き取りの要点</h3><ol class="tips">${p.p.map(x=>`<li>${E(x)}</li>`).join('')}</ol></section><section><h3>語句</h3><dl>${[...p.n,...p.v].map(v=>`<dt class="en">${E(v[0])}</dt><dd>${E(v[1])}</dd>`).join('')}</dl></section>`};
   $$('#tb button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;body();scrollTo(0,0)});body();paint();au.onpause=au.onplay=()=>paint();
