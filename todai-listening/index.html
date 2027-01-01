@@ -156,7 +156,7 @@ const put=(id,v)=>{if(db&&uid)db.doc(`data/users/${uid}/${id}`).set(v).catch(()=
   for(const t in st.a)if(!seen['a'+t])put('a'+t,{k:'a',...st.a[t]});
   for(const p in st.d)if(JSON.stringify(seen['d'+p]?.s)!==JSON.stringify(st.d[p]))put('d'+p,{k:'d',p,s:st.d[p]});
   if(JSON.stringify(seen.c?.m)!==JSON.stringify(st.c)&&Object.keys(st.c).length)put('c',{k:'c',m:st.c});
-  if(st.mr||st.pr?.length)putR();save();if(ch&&['','#home','#mock','#log','#again'].includes(location.hash))route();
+  if(st.mr||st.pr?.length)putR();save();if(ch&&!$('dialog[open]')&&['','#home','#mock','#log','#again'].includes(location.hash))route();
 }catch(e){}})();
 
 // ---- 音 ----
@@ -341,7 +341,7 @@ function mark(id,ok,ev){const o=st.c[id]||{n:0,c:0,box:-1,due:0},t=today(),b=ok?
 const sync=()=>put('c',{k:'c',m:st.c});
 const okn=(k,g)=>keys(k).filter(i=>(g==null||parseInt(i[1],36)===g)&&st.c[i]?.ok).length;
 const startExam=s=>{if(st.draft?.set===s)return go('exam-'+s);pickEnv({title:`第${s}回の会場`,note:'始めた後は変えられません。会場は結果と一緒に残ります。',ok:'始める',done:k=>{st.draft={set:s,ans:Array(15).fill(null),step:0,t:0,env:resolve(k)};save();go('exam-'+s)}})};
-const binds=()=>{$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));$$('[data-s]').forEach(b=>b.onclick=()=>{startExam(b.dataset.s)});
+const binds=()=>{$$('[data-go]').forEach(b=>b.onclick=()=>go(b.dataset.go));$$('[data-s]',app).forEach(b=>b.onclick=()=>{startExam(b.dataset.s)});
   $$('[data-p]').forEach(b=>b.onclick=()=>go('study-'+b.dataset.p.toLowerCase()));$$('[data-r]').forEach(b=>b.onclick=()=>go('result-'+b.dataset.r))};
 const nav=c=>`<nav class="nav" aria-label="画面"><div class="w">${[['home','練習','home'],['ear','流しっぱ','loop'],['mock','模試','exam'],['log','記録','log']].map(([k,n,i])=>`<button data-go="${k}"${k===c?' aria-current="page"':''}>${ic(i)}${n}</button>`).join('')}</div></nav>`;
 // リスニングは2日目の外国語(2027年2月26日)
@@ -402,7 +402,7 @@ function card(){if(!ses&&st.ses)ses=st.ses;if(!ses)return go('home');if(ses.i>=s
     tick=null;if(au.src!==u){au.src=u;au.addEventListener('loadedmetadata',f,{once:true});au.load();au.play().catch(()=>{})}else f()};
   const b3=()=>{if(tick&&!au.paused)au.currentTime=Math.max(to-.1,au.currentTime-3);else hear(false,stg>0,true)};
   const RD=`<button class="rd" id="b3" aria-label="3秒戻る">3秒戻る</button>`;
-  const dock=()=>{const ok=chosen===A,D=$('.dock');D.className='dock'+(done?ok?' y':' n':'');C.classList.toggle('dn',done);
+  const dock=()=>{const ok=chosen===A,D=$('.dock');if(!D)return;D.className='dock'+(done?ok?' y':' n':'');C.classList.toggle('dn',done);
     $('#dk').innerHTML=(done||stg===2?'':SHEET([[null,null]],ord.length,stg===1?ord.indexOf(chosen):-1))+(done?`<p class="ver${ok?'':' ng'}"><span>${ok?'正解':'不正解'}</span>${isS&&!ses.env?`<button class="sb" id="am" aria-pressed="${st.auto!==0}" style="font-size:13px;min-height:44px">${st.auto===0?'手で進む':'自動で次へ'}</button>`:''}</p><div class="dr"><button class="sb" id="re">${isS?'もう一度聞く':rep===0?'英文を見て聞く':rep===1?'英文を隠して聞く':'もう一度聞く'}</button><button class="main" id="nx">次へ</button></div>`
       :stg===2?`<p style="font-weight:700;margin-bottom:8px">意味は分かりましたか</p><div class="two"><button data-rd="s">読めば分かる</button><button data-rd="v">意味が取れない</button></div>`
       :`<div class="dr">${RD}<button class="main ic" id="re">${stg===1?'決め手を聞く':'もう一度聞く'}</button>${stg===1?'<button id="gu">分からない</button>':''}</div>`);$$('[data-m1]').forEach(b=>b.onclick=()=>{const o=$$('.op .o')[+b.dataset.m1];b.setAttribute('aria-pressed',true);setTimeout(()=>o?.click(),140)});
@@ -615,7 +615,7 @@ function study(id){const p=P[id];if(!p)return go('home');let ev=resolve(st.env),
 }
 const go=h=>{if(location.hash==='#'+h)route();else location.hash=h};
 function log2(){const b=$('#cp'),c=$('#pa');if(!b)return;b.onclick=async()=>{const t='TL1'+btoa(unescape(encodeURIComponent(JSON.stringify({a:st.a,d:st.d,c:st.c,mk:st.mk,ka:st.ka,mr:st.mr,pr:st.pr}))));try{await navigator.clipboard.writeText(t);msg('コピーしました。もう一方の版の同じ画面で貼り付けてください')}catch(e){msg('コピーできませんでした')}};c.onclick=()=>{const d=document.createElement('dialog');d.className='pick';d.innerHTML='<div class="ph"><h2>記録を貼り付ける</h2></div><div class="ek"><textarea aria-label="コピーした記録"></textarea></div><div class="pf"><button>やめる</button><button class="main">取り込む</button></div>';document.body.append(d);const[x,y]=$$('.pf button',d);x.onclick=()=>d.close();d.onclose=()=>d.remove();y.onclick=()=>{try{const v=$('textarea',d).value.trim();if(v.slice(0,3)!=='TL1')throw 0;const o=JSON.parse(decodeURIComponent(escape(atob(v.slice(3)))));for(const k in o.a)st.a[k]??=o.a[k];for(const k in o.c)if((st.c[k]?.at??0)<o.c[k].at)st.c[k]=o.c[k];for(const p in o.d)for(const i in o.d[p])if((st.d[p]?.[i]??-1)<o.d[p][i])(st.d[p]??={})[i]=o.d[p][i];for(const m of o.mk||[])if(mkOn(m.id,m.i)<0)st.mk.push(m);st.ka??=o.ka;mrg(o);save();sync();d.close();log();msg('記録を取り込みました')}catch(e){msg('この文字は取り込めません。もう一度コピーしてください')}};d.showModal()}}
-function route(){const pp=/^#(exam|study|pre|mq|card|result|diag|mine)/.test(location.hash),nt=matchMedia('(prefers-color-scheme:dark)').matches;document.documentElement.classList.toggle('paper',pp);$('meta[name=theme-color]')?.setAttribute('content',pp?(nt?'#17181a':'#ffffff'):(nt?'#16222c':'#8aa9bd'));try{for(const k of['play','pause','previoustrack','nexttrack','seekbackward','seekto'])navigator.mediaSession.setActionHandler(k,null)}catch(e){}stop();$("#msg").textContent="";au.onpause=au.onplay=null;const [k,a]=(location.hash.slice(1)||'home').split('-');scrollTo(0,0);
+function route(){$$('dialog[open]').forEach(d=>d.close());const pp=/^#(exam|study|pre|mq|card|result|diag|mine)/.test(location.hash),nt=matchMedia('(prefers-color-scheme:dark)').matches;document.documentElement.classList.toggle('paper',pp);$('meta[name=theme-color]')?.setAttribute('content',pp?(nt?'#17181a':'#ffffff'):(nt?'#16222c':'#8aa9bd'));try{for(const k of['play','pause','previoustrack','nexttrack','seekbackward','seekto'])navigator.mediaSession.setActionHandler(k,null)}catch(e){}stop();$("#msg").textContent="";au.onpause=au.onplay=null;const [k,a]=(location.hash.slice(1)||'home').split('-');scrollTo(0,0);
   if(k==='exam'&&/^[1-5][abc]?$/.test(a||''))exam(a[0],a[1]?.toUpperCase());else if(k==='study')study((a||'').toUpperCase());else if(k==='result')result(a);else if(k==='card')card();else ({ear,types,mock,log,diag,mine,more,again,day,pre,mq}[k]||home)()}
 addEventListener('hashchange',()=>{if(!document.startViewTransition||document.hidden||matchMedia('(prefers-reduced-motion:reduce)').matches)return route();const t=document.startViewTransition(route);t.ready.catch(()=>{});t.finished.catch(()=>{})});
 try{navigator.audioSession.type='playback'}catch(e){}
