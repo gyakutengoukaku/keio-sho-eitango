@@ -1,5 +1,5 @@
-plexR.woff2, plexB.woff2: subsets of IBM Plex Sans JP. Copyright 2017 IBM Corp.
-tinos.woff2: subset of Tinos. Copyright Google / Steve Matteson.
+plexR.woff2, plexB.woff2: subsets of IBM Plex Sans JP. Copyright 2018 IBM Corp.
+tinos.woff2: subset of Tinos. Copyright 2026 The Tinos Project Authors (https://github.com/googlefonts/tinos)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
