@@ -1,4 +1,4 @@
-const V='tl-shell-3aebaa1748',A='tl-audio',S=['./','data.json','short.json','manifest.webmanifest','icon-192.png'];
+const V='tl-shell-eab6af3caf',A='tl-audio',S=['./','data.json','short.json','manifest.webmanifest','icon-192.png'];
 addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(S.map(u=>new Request(u,{cache:'reload'})))).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n.startsWith('tl-shell-')&&n!==V).map(n=>caches.delete(n)))).then(()=>clients.claim())));
 addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin)return;
