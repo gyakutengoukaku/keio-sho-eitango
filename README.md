@@ -14,3 +14,6 @@
 
 ## 音声
 単語・例文の音声は [Piper](https://github.com/rhasspy/piper)（音声モデル en-us-lessac-medium）で生成したものです。音声モデルの元データ（Blizzard 2013 / Lessac）は非商用利用に限られるため、この音声は個人の学習用です。
+
+## 東大リスニング演習
+`todai-listening/` は東大英語のリスニング練習アプリです。https://gyakutengoukaku.github.io/keio-sho-eitango/todai-listening/
