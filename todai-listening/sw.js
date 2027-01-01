@@ -1,4 +1,4 @@
-const V='tl-shell-e6dd3b0078',A='tl-audio2',S=["./", "data.json", "short.json", "manifest.webmanifest", "icon-192.png", "font/LICENSE.txt", "font/plexB.woff2", "font/plexR.woff2", "font/tinos.woff2", "img/d.webp", "img/n.webp"];
+const V='tl-shell-dc72b55e4b',A='tl-audio2',S=["./", "data.json", "short.json", "manifest.webmanifest", "icon-192.png", "font/LICENSE.txt", "font/plexB.woff2", "font/plexR.woff2", "font/tinos.woff2", "img/d.webp", "img/n.webp"];
 addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(S.map(u=>new Request(u,{cache:'reload'})))).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n==='tl-audio'||n.startsWith('tl-shell-')&&n!==V).map(n=>caches.delete(n)))).then(()=>clients.claim())));
 addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin)return;

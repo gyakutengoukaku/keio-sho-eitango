@@ -147,6 +147,7 @@ p,.why,.sub{text-wrap:pretty;}
 .bigl{margin-top:14px}.bigl .li{padding-block:14px}.bigl .li b{font-size:24px;letter-spacing:.01em}.bigl .sub{margin-top:2px}
 @media(min-width:900px){.bigl{display:grid;grid-template-columns:1fr 1fr;gap:30px 56px;margin-top:40px}.bigl .li b{font-size:34px}}
 @media(min-width:900px){html:not(.paper) .box>.main{width:auto!important;min-width:340px}}
+@media(min-width:700px){body:has(.dr) .qq{font-size:28px!important}body:has(.dr) .o .en{font-size:23px}body:has(.dr) .o .en:first-child{width:auto}body:has(.dr) .o>*{font-size:23px}body:has(.dr) .o .why{font-size:16px}}
 </style></head><body><main id="app"><p class="w" style="padding-top:40px">読み込んでいます</p></main><div id="msg" role="status"></div>
 <script>{
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],app=$('#app');
@@ -422,7 +423,7 @@ function card(){if(!ses&&st.ses)ses=st.ses;if(!ses)return go('home');if(ses.i>=s
   const dock=()=>{const ok=chosen===A,D=$('.dock');if(!D)return;D.className='dock'+(done?ok?' y':' n':'');C.classList.toggle('dn',done);
     $('#dk').innerHTML=(done||stg===2?'':SHEET([[null,null]],ord.length,stg===1?ord.indexOf(chosen):-1))+(done?`<p class="ver${ok?'':' ng'}"><span>${ok?'正解':'不正解'}</span>${isS&&!ses.env?`<button class="sb" id="am" aria-pressed="${st.auto!==0}" style="font-size:13px;min-height:44px">${st.auto===0?'手で進む':'自動で次へ'}</button>`:''}</p><div class="dr"><button class="sb" id="re">${isS?'もう一度聞く':rep===0?'英文を見て聞く':rep===1?'英文を隠して聞く':'もう一度聞く'}</button><button class="main" id="nx">次へ</button></div>`
       :stg===2?`<p style="font-weight:700;margin-bottom:8px">意味は分かりましたか</p><div class="two"><button data-rd="s">読めば分かる</button><button data-rd="v">意味が取れない</button></div>`
-      :`<div class="dr">${RD}<button class="main ic" id="re">${stg===1?'決め手を聞く':'もう一度聞く'}</button>${stg===1?'<button id="gu">分からない</button>':''}</div>`);$$('[data-m1]').forEach(b=>b.onclick=()=>{const o=$$('.op .o')[+b.dataset.m1];b.setAttribute('aria-pressed',true);setTimeout(()=>o?.click(),140)});
+      :`<div class="dr">${RD}<button class="main ic" id="re">${stg===1?'根拠を聞く':'もう一度聞く'}</button>${stg===1?'<button id="gu">分からない</button>':''}</div>`);$$('[data-m1]').forEach(b=>b.onclick=()=>{const o=$$('.op .o')[+b.dataset.m1];b.setAttribute('aria-pressed',true);setTimeout(()=>o?.click(),140)});
     if($('#b3'))$('#b3').onclick=b3;if($('#gu'))$('#gu').onclick=()=>{stg=2;au.pause();draw(chosen);scrollTo(0,0)};$$('[data-rd]').forEach(b=>b.onclick=()=>end(b.dataset.rd));
     if($('#re'))$('#re').onclick=()=>{hear(false,stg>0&&!done);if(!done||isS)return;rep++;if(rep===2&&hide===0){hide=2;draw(chosen)}else dock()};
     if($('#am'))$('#am').onclick=()=>{clearTimeout(tm);st.auto=st.auto===0?1:0;save();dock()};
