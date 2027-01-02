@@ -1,5 +1,5 @@
-seedR.woff2, seedB.woff2: subsets of LINE Seed JP. Copyright LY Corporation (https://seed.line.me/)
-interR.woff2, interM.woff2: modified subsets of Inter. Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+nj5.woff2, nj9.woff2: subsets of Noto Sans JP. Copyright 2014-2021 Adobe (http://www.adobe.com/) (https://github.com/notofonts/noto-cjk)
+num.woff2: subset of Saira Extra Condensed. Copyright 2016 The Saira Project Authors (https://github.com/Omnibus-Type/Saira)
 serif.woff2: modified subset of Source Serif 4. Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
