@@ -360,6 +360,7 @@ button.main,button.fill{background:var(--key);color:var(--onkey);box-shadow:none
 @media(min-width:700px){.ways,.home .ways{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}.ways b{white-space:nowrap}.ways>button:last-child:nth-child(odd){grid-column:auto}}
 .pf button:not(.main),.spd button,.pf button:is(*):not(.main){box-shadow:none!important;background:var(--tint)}
 #pt button,#pt button:is(*){background:none!important}
+.pf .sg button:is(*):not(.main){background:none}.pf .sg button[aria-pressed=true]:is(*):not(.main){background:var(--sel);color:var(--sek);box-shadow:inset 0 0 0 2px var(--ink)!important}
 </style></head><body><main id="app"><p class="w" style="padding-top:40px">読み込んでいます</p></main><div id="msg" role="status"></div>
 <script>{
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],app=$('#app');
