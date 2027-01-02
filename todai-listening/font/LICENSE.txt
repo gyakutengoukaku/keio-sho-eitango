@@ -1,5 +1,6 @@
-plexR.woff2, plexB.woff2: subsets of IBM Plex Sans JP. Copyright 2018 IBM Corp.
-tinos.woff2: subset of Tinos. Copyright 2026 The Tinos Project Authors (https://github.com/googlefonts/tinos)
+noto.woff2: modified subset of Noto Sans JP. Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
+inter.woff2: modified subset of Inter. Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+serif.woff2: modified subset of Source Serif 4. Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
 This license is copied below, and is also available with a FAQ at:
