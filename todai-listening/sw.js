@@ -1,4 +1,4 @@
-const V='tl-shell-50a7a1a9c2',A='tl-audio2',S=["./", "data.json", "short.json", "manifest.webmanifest", "icon-192.png", "font/LICENSE.txt", "font/interM.woff2", "font/interR.woff2", "font/serif.woff2", "font/zenM.woff2", "font/zenR.woff2", "img/d.webp", "img/n.webp"];
+const V='tl-shell-5912366f3a',A='tl-audio2',S=["./", "data.json", "short.json", "manifest.webmanifest", "icon-192.png", "font/LICENSE.txt", "font/interM.woff2", "font/interR.woff2", "font/seedB.woff2", "font/seedR.woff2", "font/serif.woff2", "img/d.webp", "img/n.webp"];
 addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(S.map(u=>new Request(u,{cache:'reload'})))).then(()=>skipWaiting())));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(n=>n==='tl-audio'||n.startsWith('tl-shell-')&&n!==V).map(n=>caches.delete(n)))).then(()=>clients.claim())));
 addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET'||u.origin!==location.origin)return;
