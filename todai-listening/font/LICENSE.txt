@@ -1,4 +1,4 @@
-zenR.woff2, zenM.woff2: modified subsets of Zen Kaku Gothic New (palt feature added). Copyright 2022 The Zen Kaku Gothic Project Authors (https://github.com/googlefonts/zen-kakugothic)
+seedR.woff2, seedB.woff2: subsets of LINE Seed JP. Copyright LY Corporation (https://seed.line.me/)
 interR.woff2, interM.woff2: modified subsets of Inter. Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
 serif.woff2: modified subset of Source Serif 4. Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
 
