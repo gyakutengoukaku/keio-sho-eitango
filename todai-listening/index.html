@@ -220,6 +220,27 @@ h1,h2,h3,b,button,.main{font-weight:500}.nav button{font-weight:400}
 /* 小さい字は詰めない。詰めるのは16px以上の見出しとボタンだけ */
 .sub,.hint,.ways span,.opts :is(b,span),.nav span,.o .why,.why b,.ch button,.sg button,.tabs button,.stu button,.keys span,.seg small,.cnt,.sb,#grade,.ek .sub{font-feature-settings:"kern";letter-spacing:.02em}
 .sub,.ways span,.opts span,.hint{font-weight:500}.o .why{line-height:1.75}
+
+/* 解説: 色は3つだけで、意味を固定する。緑=正解、赤=誤り、黄の線=根拠 */
+:root{--ok:#0a6b4a;--okb:#e9f4ee;--ngb:#fbeceb;--mk:#ffe27a}@media(prefers-color-scheme:dark){:root{--ok:#6fd3a5;--okb:#1c2f28;--ngb:#352322;--mk:#6b5610}}
+.xv{font-size:20px;font-weight:500;margin:14px 0 0;letter-spacing:.04em}.xv.g,.ver:not(.ng):not(.ink){color:var(--ok)}.xv.r{color:var(--pen)}
+.xp{padding:6px 0 18px!important}.xp h3{display:none}.xl{font-size:20px;line-height:1.65;font-weight:500}
+.xs{padding:14px 16px 16px!important;border-radius:12px;background:var(--tint);margin-bottom:10px}.xs h3{font-size:14px;letter-spacing:.06em;margin-bottom:6px;color:var(--sub)}
+.xs.g{background:var(--okb)}.xs.g h3{color:var(--ok)}.xs.r{background:var(--ngb)}.xs.r h3{color:var(--pen)}
+.xo{display:grid;grid-template-columns:38px minmax(0,1fr);align-items:center;font-size:18px;line-height:1.45}.xo .ov{display:grid;place-items:center;width:26px;height:36px;border:1.4px solid currentColor;border-radius:50%;font-size:16px;line-height:1;padding-bottom:2px}
+.xo.yes .ov{background:var(--ok);border-color:var(--ok);color:var(--bg)}.xs.r .xo .ov{background:var(--pen);border-color:var(--pen);color:var(--bg)}
+.xw{font-size:16px;margin:6px 0 0}.xw .tt1{display:block;margin:0;font-weight:500}.xs.r .xw .tt1{color:var(--pen)}
+.xs.y .en+.en{margin-top:8px}.xj{font-size:14px;line-height:1.75;margin:4px 0 12px;color:var(--sub);font-weight:500}.xs.y button{background:var(--bg);width:100%;min-height:52px;display:flex;justify-content:center;align-items:center;gap:8px;margin-top:10px}.xs.y button svg{width:16px;height:16px}
+.xm{grid-template-columns:5em minmax(0,1fr)!important;gap:6px 10px!important;margin:12px 0 0!important}.xm dt{font-size:14px;color:var(--sub);align-self:baseline}.xm dd{font-size:17px;line-height:1.4}
+.xd{margin:0 0 4px}.xd>summary{font-size:16px;font-weight:500;min-height:54px}.xd .xo{margin-top:12px}.xd .xw{padding-left:38px}.xd .xo:first-of-type{margin-top:0}.xd>button{width:100%;margin-top:6px}.xd .en+.en{margin-top:8px}
+.xq mark,.xs mark,.xd mark{text-decoration:none;color:inherit;background:linear-gradient(transparent 58%,var(--mk) 58%,var(--mk) 94%,transparent 94%);-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.coa{margin-top:16px;padding-top:0}.coa b{margin-bottom:2px}.card .fin .qq,.xq>.en{font-size:18px!important}.xr{margin-top:12px}
+.xq.st{padding-bottom:36px}.xq.st .xp{padding-top:10px!important}
+.o.ok>span:first-child::after,.o.ok>span.ov:first-child::after{background:var(--ok)}.fillin b:not(.e){color:var(--ok)}
+.rg button:not(.x) i{color:var(--ok)}
+@media(min-width:700px){.xl{font-size:22px}.xo{font-size:20px}.xs .en{font-size:20px}}
+.xn{font-size:14px;line-height:1.7;margin:8px 0 0 38px;color:var(--sub)}.xt{font-size:14px;line-height:1.75;margin:0 0 4px;color:var(--sub);padding-top:10px;border-top:1px solid color-mix(in srgb,currentColor 18%,transparent)}.xe>summary{font-size:14px!important;min-height:44px!important}
+.xj,.xt{text-wrap:wrap!important}
 </style></head><body><main id="app"><p class="w" style="padding-top:40px">読み込んでいます</p></main><div id="msg" role="status"></div>
 <script>{
 const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)],app=$('#app');
@@ -489,11 +510,11 @@ function card(){if(!ses&&st.ses)ses=st.ses;if(!ses)return go('home');if(ses.i>=s
   const b3=()=>{if(tick&&!au.paused)au.currentTime=Math.max(to-.1,au.currentTime-3);else hear(false,stg>0,true)};
   const RD=`<button class="rd" id="b3" aria-label="3秒戻る">${ic('back')}3秒</button>`;
   const dock=()=>{const ok=chosen===A,D=$('.dock');if(!D)return;D.className='dock'+(done?ok?' y':' n':'');C.classList.toggle('dn',done);
-    $('#dk').innerHTML=(done?`<p class="ver${ok?'':' ng'}"><span>${ok?'正解':'不正解'}</span>${isS&&!ses.env?`<button class="sb" id="am" aria-pressed="${st.auto!==0}" style="font-size:14px;min-height:44px">${st.auto===0?'手で進む':'自動で次へ'}</button>`:''}</p><div class="dr"><button class="sb" id="re">${isS?'もう一度聞く':rep===0?'英文を見て聞く':rep===1?'英文を隠して聞く':'もう一度聞く'}</button><button class="main" id="nx">次へ</button></div>`
+    $('#dk').innerHTML=(done?`${isS?'':'<!--'}<p class="ver${ok?'':' ng'}"><span>${ok?'正解':'不正解'}</span>${isS&&!ses.env?`<button class="sb" id="am" aria-pressed="${st.auto!==0}" style="font-size:14px;min-height:44px">${st.auto===0?'手で進む':'自動で次へ'}</button>`:''}</p>${isS?'':'-->'}<div class="dr"><button class="sb" id="re">${isS?'もう一度聞く':rep===0?'英文を見て聞く':rep===1?'英文を隠して聞く':'もう一度聞く'}</button><button class="main" id="nx">次へ</button></div>`
       :stg===2?`<p style="font-weight:700;margin-bottom:8px">意味は分かりましたか</p><div class="two"><button data-rd="s">読めば分かる</button><button data-rd="v">意味が取れない</button></div>`
       :`<div class="dr">${RD}<button class="main ic" id="re">${stg===1?'根拠を聞く':'もう一度聞く'}</button>${stg===1?'<button id="gu">分からない</button>':''}</div>`);
     if($('#b3'))$('#b3').onclick=b3;if($('#gu'))$('#gu').onclick=()=>{stg=2;au.pause();draw(chosen);scrollTo(0,0)};$$('[data-rd]').forEach(b=>b.onclick=()=>end(b.dataset.rd));
-    if($('#re'))$('#re').onclick=()=>{hear(false,stg>0&&!done);if(!done||isS)return;rep++;if(rep===2&&hide===0){hide=2;draw(chosen)}else dock()};
+    if($('#re'))$('#re').onclick=()=>{hear(false,stg>0&&!done);if(!done||isS)return;rep++;if(rep===2&&hide===0){hide=2;draw(chosen)}else dock();const d=$('#full');if(d){d.open=true;d.scrollIntoView({block:'center',behavior:'smooth'})}};
     if($('#am'))$('#am').onclick=()=>{clearTimeout(tm);st.auto=st.auto===0?1:0;save();dock()};
     if($('#nx'))$('#nx').onclick=()=>{clearTimeout(tm);ses.i++;if(!ses.end&&ses.i===ses.ids.length&&ses.again.length&&!ses.re){ses.re=true;ses.ids.push(...ses.again)}if(ses.i%5===0)sync();stop();card();scrollTo(0,0)}};
   const draw=pickd=>{const ok=pickd===A;dock();
@@ -502,7 +523,7 @@ function card(){if(!ses&&st.ses)ses=st.ses;if(!ses)return go('home');if(ses.i>=s
     const opt=`<div class="op">${ord.map((i,n)=>{const out=stg===1&&i===pickd,say=done&&(i===A?'':isS?'':x.w[i]);return done&&isS&&i!==A&&i!==pickd?'':`<button class="o en${done?i===A?' ok':i===pickd?' ng':'':out?' ng':''}" data-i="${i}"${done||out?' disabled style="opacity:1"':''}><span class="ov">${LT[n]}</span><span>${E(x.o[i])}</span>${say?`<span class="why">${isS?'':trT(x,i)}${E(say)}</span>`:''}</button>`}).join('')}</div>`;
     M.className='w mid'+(done?' fin':'');M.innerHTML=isS?`${wave}${chp}<p class="en fillin">${E(x.e).replace(/\[(.*?)\]/,done?'<b>$1</b>':'<b class="e"></b>')}</p>${done?`<p class="sub">${E(x.j)}</p>`:''}${done?opt+`<div class="scr">${E(x.x)}</div><div class="row" style="margin-top:10px"><button id="sl">ゆっくり聞く</button></div>`:opt}`
       :stg===1?`<p class="ver ng">不正解</p><p>根拠の文だけを流します。選び直せます。</p><p class="en qq">${E(x.q)}</p>${opt}`
-      :`${done?'':wave+chp}<p class="en qq">${E(x.q)}</p>${opt}${done?`<dl class="pair"><dt>放送</dt><dd class="en">${E(x.m[0])}</dd><dt>選択肢</dt><dd class="en">${E(x.m[1])}</dd></dl><p style="margin-top:12px;font-size:16px">${E(x.x)}</p>${coach(x,chosen)}${ok||!st.c[id]?.w?'':why5(id,st.c[id].w)}<div class="scr"><div class="${hide===2?'hid':''}">${ja?`<p style="font-size:16px">${E(x.j)}</p>`:lines(x,true)}</div></div><div class="row" style="margin-top:10px"><button id="tj" class="sel" aria-pressed="${ja}">和訳</button><button id="th" class="sel" aria-pressed="${hide===2}">英文を隠す</button></div>${ok||st.c[id]?.w?'':why5(id)}`:''}`;
+      :!done?`${wave+chp}<p class="en qq">${E(x.q)}</p>${opt}`:`<p class="en qq">${E(x.q)}</p><p class="xv ${ok?'g':'r'}">${ok?'正解':'不正解'}</p>${exB({x:{...x,tr:x.tr&&ord.map(i=>x.tr[i])},o:ord.map(i=>x.o[i]),w:ord.map(i=>x.w[i]),a:ord.indexOf(A),mine:ord.indexOf(chosen),pt:x.pt||x.x,m:x.m,ev:`${lines({...x,e:keyOf(x)},false)}${x.kj?`<p class="xj">${E(x.kj)}</p><p class="xt">${E(x.x)}</p>`:''}<button id="kp" class="ic">${ic('play')}根拠の文を聞く</button>`})}<details class="xd" id="full"${rep||hide===2?' open':''}><summary>全文と和訳</summary><div class="${hide===2?'hid':''}">${lines(x,true)}</div><p class="xj">${E(x.j)}</p><button id="th" aria-pressed="${hide===2}">${hide===2?'英文を出す':'英文を隠す'}</button></details>${coach(x,chosen)}${ok?'':why5(id,st.c[id]?.w)}`;
     if($('#sl'))$('#sl').onclick=()=>hear(true);bindWhy((i,c)=>{if(c)st.c[i].w=c;else delete st.c[i].w;st.c[i].at=Date.now();save()});
     if(!done)$$('.o:not(:disabled)').forEach(b=>b.onclick=()=>{const i=+b.dataset.i,r=i===A;
       if(stg===1){if(r)end('m');else{stg=2;au.pause();draw(chosen);scrollTo(0,0)}return}
@@ -512,7 +533,7 @@ function card(){if(!ses&&st.ses)ses=st.ses;if(!ses)return go('home');if(ses.i>=s
     if($('#pk'))$('#pk').onclick=()=>hear();
     if($('#rt'))$('#rt').onclick=()=>speed(st.cr*up,v=>{st.cr=v;up=1;au.playbackRate=v;save();if($('#rt'))$('#rt').textContent=spd()});
     if($('#rm'))$('#rm').onclick=()=>{au.pause();pickEnv({done:k=>{st.env=k;save();ses.ev={};draw(chosen);hear()}})};
-    if($('#tj'))$('#tj').onclick=()=>{ja=!ja;draw(pickd)};if($('#th'))$('#th').onclick=()=>{hide=hide===2?1:2;draw(pickd)};};
+    if($('#kp'))$('#kp').onclick=()=>hear(false,true);if($('#th'))$('#th').onclick=()=>{hide=hide===2?1:2;draw(pickd)};};
   const go1=()=>{clearTimeout(tm);if(M.isConnected)$('#nx').click()};
   function end(c){stg=0;done=true;if(c){st.c[id].w=c;save()}draw(chosen);scrollTo(0,0);if(isS&&chosen===A&&st.auto!==0&&!ses.env){tm=setTimeout(go1,1400);M.addEventListener('pointerdown',()=>clearTimeout(tm),{once:true})}}
   draw();
@@ -650,10 +671,15 @@ async function one(p,i,after){let u;try{u=await load(p.id)}catch(e){msg('音声�
   tick=null;if(au.src!==u){au.src=u;au.addEventListener('loadedmetadata',f,{once:true});au.load();au.play().catch(()=>{})}else f()}
 
 // ---- 結果 ----
-// 1問の解説: 選択肢は全部見せ、理由は正解と自分の答えだけ先に出す。根拠の文と言い換えをその直後に置く
-const expl=(p,q,mine)=>{const near=i=>i===q.a||i===mine,n=q.o.filter((_,i)=>!near(i)).length;return`<div class="q${mine===undefined?' all':''}" id="q${q.no}"><p class="sub">${E(q.t)}${mine===undefined?'':mine===q.a?'　正解':mine==null?'　未回答':'　不正解'}</p><p class="en">(${q.no+5}) ${E(q.q)}</p>${q.o.map((o,i)=>`<div class="o${i===q.a?' ok':mine===i?' ng':''}${near(i)?'':' far'}"><span class="en">${LT[i]})</span><span class="en">${E(o[0])}</span><span class="why">${i===q.a?'<span class="tag">正解</span>':mine===i?'<span class="tag">あなたの答え</span>':''}${trT(q,i)}${E(o[1])}</span></div>`).join('')}${mine===undefined?'':`<button class="more5" aria-expanded="false">ほかの${n}つが違う理由</button>`}${pairT(q)}
-  <div class="ev"><b>根拠</b><button data-ev="${p.id}" data-q="${q.no}">${ic('play')}根拠の文を聞く</button>${p.s.map(x=>x.q.includes(q.no)?`<div><span class="en">${evT(x,q)}</span><br><span class="sub" style="color:inherit">${E(x.j)}</span></div>`:'').join('')}</div>${coach(q,mine)}${q.rd==null?'':`<p class="sub" style="margin-top:12px">先読みの目安: ${q.rd?'選択肢まで読んでおく型':'設問だけ読めば、待つ内容が決まる型'}</p>`}</div>`};
-document.addEventListener('click',e=>{const x=e.target.closest?.('.px');if(x)return x.closest('dialog').close();const b=e.target.closest?.('.more5');if(!b)return;const on=b.closest('.q').classList.toggle('all');b.setAttribute('aria-expanded',on);b.textContent=on?'ほかの理由を閉じる':`ほかの${$$('.far',b.closest('.q')).length}つが違う理由`});
+// 解説の並び: 要点、正解、根拠(英文と訳)、自分の答え。残りは畳む。緑=正解、赤=誤り、黄=根拠
+const exO=(i,t,c='')=>`<p class="en xo ${c}"><span class="ov">${LT[i]}</span><span>${E(t)}</span></p>`;
+const exB=({o,w,a,mine,pt,ev,m,x,vo})=>{const T=i=>trT(x,i),R=i=>`${exO(i,o[i],'no')}<p class="xw">${T(i)}${E(w[i])}</p>`,ot=o.map((_,i)=>i).filter(i=>i!==a&&i!==mine),bad=mine!=null&&mine!==a;
+  return`<section class="xp"><h3>要点</h3><p class="xl">${E(pt)}</p></section><section class="xs g"><h3>正解</h3>${exO(a,o[a],'yes')}${vo?`<p class="xn">${E(vo)}</p>`:''}</section><section class="xs y"><h3>根拠</h3>${ev}${m?`<dl class="xm"><dt>放送</dt><dd class="en">${E(m[0])}</dd><dt>言い換え</dt><dd class="en">${E(m[1])}</dd></dl>`:''}</section>${bad?`<section class="xs r"><h3>選んだ答え</h3>${R(mine)}</section>`:''}${ot.length?`<details class="xd"><summary>ほかの選択肢が違う理由</summary>${ot.map(R).join('')}</details>`:''}`};
+// 根拠が4文以上なら、黄の線の文と前後だけを出し、残りは畳む
+const evS=(S,q)=>{const H=S.map(x=>`<p class="en">${evT(x,q)}</p><p class="xj">${E(x.j)}</p>`),k=H.findIndex(h=>h.includes('<mark>'));if(S.length<4||k<0||/NOT|FALSE|TRUE/.test(q.q))return H.join('');const a=Math.max(0,Math.min(k-1,S.length-3));return H.slice(a,a+3).join('')+`<details class="xd xe"><summary>根拠をすべて読む（${S.length}文）</summary>${H.join('')}</details>`};
+const expl=(p,q,mine)=>{const S=p.s.filter(x=>x.q.includes(q.no)),st0=mine===undefined;return`<div class="q xq${st0?' st':''}" id="q${q.no}"><p class="sub">${E(q.t)}</p><p class="en">(${q.no+5}) ${E(q.q)}</p>${st0?'':`<p class="xv ${mine===q.a?'g':'r'}">${mine===q.a?'正解':mine==null?'未回答':'不正解'}</p>`}
+  ${exB({x:q,o:q.o.map(o=>o[0]),w:q.o.map(o=>o[1]),a:q.a,mine,pt:q.pt||q.o[q.a][1],vo:(q.o[q.a][1].match(/〔(.+?)〕/)||[])[1],m:q.m,ev:`${evS(S,q)}<button data-ev="${p.id}" data-q="${q.no}" class="ic">${ic('play')}根拠の文を聞く</button>`})}${coach(q,mine)}${q.rd==null?'':`<p class="sub xr">先読みの目安: ${q.rd?'選択肢まで読んでおく型':'設問だけ読めば、待つ内容が決まる型'}</p>`}</div>`};
+document.addEventListener('click',e=>{const x=e.target.closest?.('.px');if(x)x.closest('dialog').close()});
 function bindEv(){let k=0;$$('[data-ev]').forEach(b=>b.onclick=()=>{const p=P[b.dataset.ev],l=p.s.map((x,i)=>x.q.includes(+b.dataset.q)?i:-1).filter(i=>i>=0),g=++k;const f=()=>{if(g===k&&l.length&&b.isConnected)one(p,l.shift(),f)};f()})}
 const redo=(p,q,mine,sg)=>`<div class="q" id="q${q.no}"><p class="sub">${E(q.t)}　${mine==null?'未回答':'不正解'}</p><p class="en">(${q.no+5}) ${E(q.q)}</p>${sg===2?`<div class="ev">${p.s.map(x=>x.q.includes(q.no)?`<p class="en">${E(x.e)}</p>`:'').join('')}</div><div data-z="${q.no}">${READ}</div>`:`<p class="sub">解説の前に、根拠の文だけを聞いて選び直します。</p><div class="row" style="margin:8px 0"><button class="fill" data-ev="${p.id}" data-q="${q.no}">根拠の文を聞く</button></div>${q.o.map((o,i)=>`<button class="o en${i===mine?' ng':''}" data-y="${q.no}" data-i="${i}"${i===mine?' disabled style="opacity:1"':''}><span>${LT[i]})</span><span>${E(o[0])}</span></button>`).join('')}<div class="two" style="margin-top:12px"><button data-y="${q.no}" data-i="-1">まだ分からない</button><button data-sk="${q.no}">すぐ解説を見る</button></div>`}</div>`;
 function result(at,foc,sg){const r=st.a[at];if(!r)return go('home');const s=r.set,all=qsOf(s),XS=r.only||'ABC',cnt=r.score/2;
