@@ -1,5 +1,5 @@
-noto.woff2: modified subset of Noto Sans JP. Copyright 2014-2021 Adobe (http://www.adobe.com/), with Reserved Font Name 'Source'
-inter.woff2: modified subset of Inter. Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+zenR.woff2, zenM.woff2: modified subsets of Zen Kaku Gothic New (palt feature added). Copyright 2022 The Zen Kaku Gothic Project Authors (https://github.com/googlefonts/zen-kakugothic)
+interR.woff2, interM.woff2: modified subsets of Inter. Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
 serif.woff2: modified subset of Source Serif 4. Copyright 2014 The Source Serif 4 Project Authors (https://github.com/adobe-fonts/source-serif)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
